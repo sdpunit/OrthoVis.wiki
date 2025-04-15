@@ -5,7 +5,7 @@
   * [Features](Features)
 * **Frontend**
   * [Overview](Frontend-Overview)
-  * [Setup](Frontend-Setup)
+  * [Setup info](Frontend-Setup)
 * **Backend**
   * [API](Backend-API)
   * [Database](Backend-Database)
