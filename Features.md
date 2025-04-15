@@ -38,6 +38,6 @@ Ruohua
 - Auto save drafts
 - Customize keyboard shortcut support
 
-  Avery 
+Avery 
 
 - Real-time message and status bar that shows backend status (”Processing <task>”, or detailed error message with potential fix)
