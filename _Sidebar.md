@@ -1,4 +1,8 @@
 * [Home](Home)
+  * [Personas](Personas)
+  * [Scenarios](Scenarios)
+  * [User stories](User stories)
+  * [Features](Features)
 * **Frontend**
   * [Overview](Frontend-Overview)
   * [Setup](Frontend-Setup)
