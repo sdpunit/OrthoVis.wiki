@@ -30,7 +30,7 @@ For medical researchers and clinicians who need an accurate and efficient way to
 - **CT Visualization:**
     - [3D Slicer](https://www.slicer.org/) 
     - [Synopsis](https://www.synopsys.com/simpleware.html) (paid - we have a licence)
-- Team account info
+- **Team account info**
     - Gmail
         - [orthovis2@gmail.com](mailto:orthovis2@gmail.com)
         - OrthoVis2025!
