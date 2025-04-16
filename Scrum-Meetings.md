@@ -139,7 +139,7 @@ Absence: Zhiyuan (medical reason)
 
 - Punit suggested using GitHub in addition to Notion—Notion will remain the internal collaboration tool, while GitHub will serve as the public-facing platform for the project.
 
-→ Everyone agreed.
+    → Everyone agreed.
 
 - Avery tried SimpleWare for a session and shared positive feedback:
 
@@ -151,6 +151,157 @@ Absence: Zhiyuan (medical reason)
 
     - Processes images in 2–3 minutes
 
+### Stand-up
+
+- Murph
+
+    ✅ Completed all tasks from last week
+
+    🔜 Finalizing: risk log, MVP document, Figma storyboard
+
+    🚫 No blockers
+
+- Roxy
+
+    ✅ Checked 3D slicer
+
+    🔜 Working on UML diagram and storyboard
+
+    🚫 No blockers
+
+- Hanna
+
+    ✅ done the same thing with everyone, researched on 3D slicer
+
+    🔜 will continue with testing 3D slicer
+
+    🚫 No blockers
+
+- Aung
+
+    🔜 UML diagram, Use Case diagram
+
+    ⛔ Blocker: Needs help with SimpleWare setup
+
+- Punit
+
+    ✅ Completed same tasks as others
+
+    🔜 Testing 3D slicers
+
+    🚫 No blockers
+
+- Avery
+
+    ✅ Explored SimpleWare
+
+    🔜 Testing 3D slicers, collaborating with Aung on UML
+
+    🚫 No blockers
+
+### Technical Notes
+1. Navigation: Need functionality to navigate back and forth between stages of the workflow.
+
+2. CT Data: CT is in DICOM format with 3 planes.
+
+3. Calibration:
+
+- No bone is involved in calibration.
+
+- CT provides known resolution.
+
+- Fluoroscopy (flouro) resolution is unknown, but system can be told its dimensions.
+
+- Calibration aligns flouro with CT.
+
+- CT box contains beads on 2 planes/grids—used for alignment.
+
+- Refer to paper (sent by Joe, ~2010) explaining axes and angle calibration process.
+
+4. Identification: Possibly working with hip parts.
+
+5. Organization: Each person will have their own folder for work/assets.
+
+
+## Action Items
+
+|Action |Responsible |Deadline |
+|------ |----------- |-------- |
+|Setting up GitHub project |Punit, Aung, Avery | |
+|Playing around with TotalSegmentator | Avery, Punit | |
+|Doing research on IDE, language (python), tools for software development |Aung, Avery, Hanna, Zhiyuan | |
+|Doing research on local database |Zhiyuan, Roxy | |
+|Doing research on front-end part |Murph, Hanna, Roxy | |
+|Read MATLAB codebase |Everyone | |
+|Read Papers (by Joe, Catherine, Mark) |Everyone | |
+
+***
+
+# 16/04
+
+Location: HIVE
+
+Attendance: whole team
+
+## Discussion Points
+
+### Stand-up
+
+- Aung
+
+    ✅ got the video of how orthovis worked
+
+    🚫 totally forgot what I was doing, need time to familiarize again with everything
+
+- Punit
+
+    ✅ figuring out the github project
+
+    🚫 getting started, setting milestones for this sprint
+
+- Murph
+
+    ✅ working on the front-end part of the project
+
+    🚫  had quite a busy break
+
+- Zhiyuan
+
+    ✅ did research on the local database
+
+    🚫 I wasn’t here for the last meeting
+
+- Roxy
+
+    ✅ have done the front-end, learnt from the figma tutorial to make the prototype interactive
+
+    🚫 no hurdle
+
+- Avery
+
+    ✅ managed to make the source code work
+
+    🚫 no hurdle
+
+- Hanna
+
+    ✅ researched on python ides, tools for development, front-end frameworks, practiced Python coding
+
+    🚫 a lot of assignments going on
+
+### GitHub Project Setup
+- Punit showed the team the template for Issue Creation on GitHub
+    - state labels are compulsory (consideration, refinement, implementation)
+    - story points are not added up to 100, velocity tracking is done by the milestone
+    - should we keep the implementation plan?
+        - it may make creating issues more time-consuming
+        - it is the same as the description that Erika mentioned, may consider changing the title
+    - tags
+        - decision log: anything that includes reasoning about something we chose
+    - ideally we want to create every issue in the “Projects” so that all the tags are accessible
+    - deadline: should it be a week or a specific date? → date
+    - the appearances of the tabs are still not finalized yet
+    - we can filter tasks by an assignee to find tasks assigned to us or assign a task to ourselves, work on it, and drag it tothe  corresponding status
 
 ## Action Items
 
