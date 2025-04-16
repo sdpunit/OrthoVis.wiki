@@ -27,7 +27,7 @@
 
 ### 📘 References from Joe
 
-#### 🔸 Current OrthoVis
+#### 🔸 OrthoVis (Old version)
 
 **2009**
 - **3D X-ray image reconstruction using a cone-beam CT approach**  
