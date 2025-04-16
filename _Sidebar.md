@@ -3,10 +3,15 @@
   * [Scenarios](Scenarios)
   * [User Stories](User-Stories)
   * [Features](Features)
-* [Minutes](Minutes)
-  * [Scrum Meetings](Scrum-Meetings)
+* **Minutes**
+  * [Scrum](Scrum)
   * [Client Meetings](Client-Meetings)
   * [Tutor Meetings](Tutor-Meetings)
+* [Documentation](Documentation)
+  * [Minimum Viable Product](Goals-Milestones)
+  * [Risk Registry](Risk-Registry)
+  * [Decision Registry](Decision-Registry)
+  * [Feedback Registry](Feedback-Registry)
 * **Frontend**
   * [Overview](Frontend-Overview)
   * [Setup info](Frontend-Setup)
