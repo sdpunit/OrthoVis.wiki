@@ -43,13 +43,13 @@ Sprint 1 focuses on project set up and defining the scope of the project. In the
 # Sprint 2
 1. Interactive GUI Prototype in Figma 
 2. UML diagram 
-  - Design patterns
-  - User case diagram
-  - Class diagram
-  - Sequence diagram     
+    - Design patterns
+    - User case diagram
+    - Class diagram
+    - Sequence diagram     
 3. Visualisation of CT segmentation masks
-  - Integrate with TotalSegmentator backend 
-  - In 3 split views (axial, coronal, sagittal)
+    - Integrate with TotalSegmentator backend 
+    - In 3 split views (axial, coronal, sagittal)
 
 # Sprint 3
 
