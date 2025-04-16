@@ -1,3 +1,14 @@
+
+### Table of Contents
+ - Sprint 1
+   - [Week 3](#06/03)
+   - [Week 4](#13/03)
+   - [Week 6](#26/03)
+ - Sprint 2
+   - [Week 7](#16/03)
+
+***
+
 # 06/03
 **Location:** HIVE
 
@@ -304,4 +315,37 @@ Attendance: whole team
     - we can filter tasks by an assignee to find tasks assigned to us or assign a task to ourselves, work on it, and drag it tothe  corresponding status
 
 ## Action Items
+  - Migrate from Notion to Github
+  - Decide sprint outcomes
+  - Creating Issues, Milestone for the sprint
+
+## End-of-Day Reflections
+- Avery 
+good - acceptance criteria made me think deeper
+worst - migration
+
+- Roxy 
+Best - github will reduce workload
+Worst - long way to GUI
+
+- Aung
+Best - finding out steps
+worst - import issues
+
+- Punit
+Best - seeing segmentation
+worst - amount of time migration took
+
+- Hanna
+Best - segmentation, we are starting to do tasks that we can see tangible.
+Worst - migration
+
+- Zhinyou
+Best - see segmentation
+Worst - software is good
+
+- Murph
+Best - We have assigned tasks
+Worst - the amount of time it took but it would be beneficial. Github is more visible.
+
 
