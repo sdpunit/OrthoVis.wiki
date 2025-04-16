@@ -2,9 +2,8 @@
 ***
 | **Tool** | **Pros** | Cons | 
 | --- | --- | --- | 
-| **3D Slicer** | 1. Open-source, can be modified for developers - Satisfies Joe’s vision for OrthoVis 2.0 to (ideally) be platform-agnostic <br> 2. Can be readily integrated as API after modifications | 1. Manual segmentation takes ~30 mins per CT on OrthoVis <br> 2. Monai extension underperforms for knee segmentation (not trained on knees) 
-| **Simpleware** |
-1. Streamlined importing of CT and fluoro with `Scan folder` feature, which auto-detects supported file types <br>
+| **3D Slicer** | 1. Open-source, can be modified for developers - satisfies Joe’s vision for OrthoVis 2.0 to (ideally) be platform-agnostic <br> 2. Can be readily integrated as API after modifications | 1. Manual segmentation takes ~30 mins per CT on OrthoVis <br> 2. Monai extension underperforms for knee segmentation (not trained on knees) 
+| **Simpleware** | 1. Streamlined importing of CT and fluoro with `Scan folder` feature, which auto-detects supported file types <br>
 2. Views from 3 anatomical planes: sagittal, axial, coronal <br>
 3. Smooth 3D rendering of CT slices <br>
 4. Auto-segmentation takes on average ~4 mins with thorough annotations <br>
