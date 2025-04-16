@@ -7,7 +7,7 @@
   * [Scrum](Scrum)
   * [Client Meetings](Client-Meetings)
   * [Tutor Meetings](Tutor-Meetings)
-* [Documentation](Documentation)
+* **Documentation**
   * [Minimum Viable Product](Goals-Milestones)
   * [Risk Registry](Risk-Registry)
   * [Decision Registry](Decision-Registry)
