@@ -1,11 +1,11 @@
 
 ### Table of Contents
  - Sprint 1
-   - [Week 3](#06/03)
-   - [Week 4](#13/03)
-   - [Week 6](#26/03)
+   - [Week 3](#0603)
+   - [Week 4](#1303)
+   - [Week 6](#2603)
  - Sprint 2
-   - [Week 7](#16/03)
+   - [Week 7](#1603)
 
 ***
 
