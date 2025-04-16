@@ -41,6 +41,10 @@ Sprint 1 focuses on project set up and defining the scope of the project. In the
     1. Digital story-boarding
 
 # Sprint 2
+1. Figma GUI Interaction
+2. UML diagram 
+  - Design Pattern
+  - Sequence Diagram     
 
 # Sprint 3
 
