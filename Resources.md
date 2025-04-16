@@ -7,11 +7,11 @@
         - Task `total` segments the bones [femur_left, femur_right]
         - Task `appendicular_bones` segments the bones [patella, tibia, fibula]
             
-    - Get academic license [here](https://backend.totalsegmentator.com/license-academic/); 
+    - Get academic license [here](https://backend.totalsegmentator.com/license-academic/) for non-commercial usage of `appendicular_bones` task.
     - To register your license, run this command in terminal: `totalseg_set_license -l <your-license-number>`
 - **CT Visualization:**
     - [3D Slicer](https://www.slicer.org/) 
-    - [Synopsis](https://www.synopsys.com/simpleware.html) (paid - we have a licence)
+    - [Simpleware](https://www.synopsys.com/simpleware.html) (paid - we have a licence)
 
     
 ## 📜 Readings
