@@ -5,15 +5,15 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
 # ⭐ Wednesday Work-Day Protocol
 1. 9:30am → Scrum meeting (40 minutes)
-    1. Standup - updates on progress / hurdles (Document the standup)
+    - Standup - updates on progress / hurdles (Document the standup)
 2. 10:15am → Meeting with Erika
 3. 11am → Break/Lunch/Classes
 4. 1:45pm → Do ``ready for implementation`` tasks
 5. 5:30pm → Next Client meeting’s agenda and Next scrum tasks
-    1. Send to clients detailed updates (progress and challenges) (Murph)
-    2. Log progress, challenges
+    - Send to clients detailed updates (progress and challenges) (Murph)
+    - Log progress, challenges
 6. 5:50pm → Team reflection
-    1. feedback, what worked well, capacity check-ins
+    - feedback, what worked well, capacity check-ins
 7. 6:15pm → HOME!!
 
 # Member Information
