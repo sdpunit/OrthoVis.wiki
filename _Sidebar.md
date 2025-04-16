@@ -3,6 +3,10 @@
   * [Scenarios](Scenarios)
   * [User Stories](User-Stories)
   * [Features](Features)
+* [Minutes](Minutes)
+  * [Scrum](Scrum)
+  * [Client Meetings](Client-Meetings)
+  * [Tutor Meetings](Tutor-Meetings)
 * **Frontend**
   * [Overview](Frontend-Overview)
   * [Setup info](Frontend-Setup)
