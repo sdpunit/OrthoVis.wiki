@@ -9,6 +9,7 @@
   * [Scrum Meetings](Scrum-Meetings)
   * [Client Meetings](Client-Meetings)
   * [Tutor Meetings](Tutor-Meetings)
+  * [Sprint Retrospective](Sprint-Retrospective)
 * **Documentation**
   * [Minimum Viable Product](Goals-Milestones)
   * [Risk Registry](Risk-Registry)
