@@ -4,8 +4,8 @@
 
 - **CT segmentation:**
     - [Total Segmentator](https://github.com/wasserth/TotalSegmentator)
-        - Task `“total”` segments the bones [femur_left, femur_right]
-        - Task `“appendicular_bones”` segments the bones [patella, tibia, fibula]
+        - Task `total` segments the bones [femur_left, femur_right]
+        - Task `appendicular_bones` segments the bones [patella, tibia, fibula]
             
     - Get academic license [here](https://backend.totalsegmentator.com/license-academic/); 
     - To register your license, run this command in terminal: `totalseg_set_license -l <your-license-number>`
