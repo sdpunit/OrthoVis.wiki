@@ -45,6 +45,7 @@ Sprint 1 focuses on project set up and defining the scope of the project. In the
 2. UML diagram 
   - Design Pattern
   - Sequence Diagram     
+3. Total segmentator data visualisation
 
 # Sprint 3
 
