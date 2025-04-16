@@ -3,6 +3,7 @@
   * [Scenarios](Scenarios)
   * [User Stories](User-Stories)
   * [Features](Features)
+  * [Resources](Resources)
 * **Minutes**
   * [Scrum](Scrum)
   * [Client Meetings](Client-Meetings)
