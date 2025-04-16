@@ -1,4 +1,5 @@
 * [Home](Home)
+  * [High-level Conceptual Design](UML Diagrams)
   * [Personas](Personas)
   * [Scenarios](Scenarios)
   * [User Stories](User-Stories)
