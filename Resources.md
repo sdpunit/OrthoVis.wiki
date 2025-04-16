@@ -89,7 +89,7 @@
 
 ---
 
-#### 🔸 Catherine
+#### 🔸 Catherine's PhD Thesis
 
 - **University of Canberra PhD Thesis (2019)**  
   [https://researchsystem.canberra.edu.au/ws/portalfiles/portal/41575696/PhD_thesis_2019_07_26_final_Redacted.pdf](https://researchsystem.canberra.edu.au/ws/portalfiles/portal/41575696/PhD_thesis_2019_07_26_final_Redacted.pdf)
