@@ -185,7 +185,7 @@ Aung successfully installed the program and requested guidance on usage.
 
 - Project update - Sprint review
     - Report findings about CT segmentation tools:
-        - [[CT Image Segmentation Tools](https://www.notion.so/CT-Image-Segmentation-Tools-1c24e00f2da780978cf2cad469c8c540?pvs=21)](https://www.notion.so/CT-Image-Segmentation-Tools-1c24e00f2da780978cf2cad469c8c540?pvs=21)
+        - [CT Image Segmentation Tools](https://github.com/sdpunit/OrthoVis/wiki/CT-Segmentation-Tools)
     - Initial GUI story-boarding - ask for feedback
         - [https://www.figma.com/design/uXwJnKzy2dTSG4ZkMkYiNC/OrthoVis-2.0?node-id=0-1&t=RAx2eEp2Rm9ZVCZF-0](https://www.figma.com/design/uXwJnKzy2dTSG4ZkMkYiNC/OrthoVis-2.0?node-id=0-1&p=f&t=RAx2eEp2Rm9ZVCZF-0)
     - Software engineering practice outcomes as previously discussed → Vision, personas, scenarios, user stories, features, product backlog
@@ -195,3 +195,58 @@ Aung successfully installed the program and requested guidance on usage.
     - What do you mean by “local database”?
     - Direction for next sprint and outcomes understanding.
 
+## Discussion Points
+
+### Sprint 1 Summary
+
+- Murph updated Joe on progress made during Sprint 1 and key milestones achieved.
+
+
+### CT Segmentation Tools Discussion
+
+**Led by Murph and Avery**
+
+- Tool Evaluation:
+    - Avery: Hanna and Punit tested 3D Slicer using various extensions—results were mixed, but the team is currently leaning towards 3D Slicer.
+    - Avery also presented a document outlining pros and cons of each tool.
+- Licensing & Integration:
+    - Murph: Inquired whether segmentation tools can be embedded within the team’s software, considering licensing requirements.
+    - Joe: Clarified that the goal is to extract and improve the segmentation aspect of OrthoVis, not to replicate it entirely.
+        - Only auto-segmentation is needed.
+        - Using Simpleware is unnecessary and overly complex for this purpose.
+- Technical Clarifications:
+    - Joe:
+        - CT data is 3D, and full 3D segmentation is necessary.
+        - Landmarks are required to define anatomical axes.
+        - It's important to find a tool that allows importing segmented CT data back into OrthoVis.
+    - Avery: Asked whether just identifying bones is sufficient or if detailed anatomical landmarks are required.
+    - Joe: Confirmed that landmarks are essential.
+
+### GUI & OrthoVis Integration
+
+**Presented by Murph**
+
+- Shared a prototype of the user interface, emphasizing a simple design to reflect OrthoVis’s minimal workflow (compared to tools like Simpleware and 3D Slicer).
+- Discussion Points:
+    - Joe: Asked if the team has managed to run OrthoVis code on MATLAB.
+        - Aung: Tried to explore the code but didn’t fully understand it yet.
+    - Joe:
+        - Suggested implementing options to save individual components (e.g., hips, femur, tibia).
+        - Mentioned that fluoroscopy calibration involves aligning grids per-pixel.
+        - Confirmed that CT and fluoro data need to be calibrated together.
+        - Noted that registration is currently missing and is a critical step.
+        - Praised the visualization ideas—multiple graphs, separate views and angles, downloadable outputs, and plotting movement data in flexible ways.
+        - Estimated there will be 7 types of graphs, though not all were specified.
+
+### Data Organization
+
+- Aung: Asked whether all data for a single patient should be stored in one folder.
+    - *Joe:* Confirmed.
+- Aung: Proposed that this structure could eliminate the need for a full database—file system interaction might suffice.
+
+### Next Sprint Planning
+
+- Murph: Asked for clarification on the team’s direction for Sprint 2:
+    - Should the team handle segmentation themselves or continue using third-party tools?
+    - How should the backend be structured in Python?
+- Joe: Concluded that the team now has a solid understanding of OrthoVis and is in a good position to make forward progress.
