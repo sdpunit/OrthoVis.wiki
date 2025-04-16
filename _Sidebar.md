@@ -5,7 +5,7 @@
   * [Features](Features)
   * [Resources](Resources)
 * **Minutes**
-  * [Scrum](Scrum)
+  * [Scrum Meetings](Scrum-Meetings)
   * [Client Meetings](Client-Meetings)
   * [Tutor Meetings](Tutor-Meetings)
 * **Documentation**
