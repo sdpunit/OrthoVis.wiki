@@ -20,8 +20,8 @@ The OrthoVis 2.0 2025 Student team defines the Minimum Viable Product (MVP), whi
 
 1. Workflow protocol established ✅
 2. Feature requirements ✅
-3. GUI prototype implementation 
-4. Image segmentation (proof-of-concept) 
+3. CT segmentation (proof-of-concept) ✅
+4. GUI prototype implementation 
 5. Functional GUI implementation
 
 # Sprint 1
@@ -36,16 +36,20 @@ Sprint 1 focuses on project set up and defining the scope of the project. In the
     3. User Stories 
     4. Defined feature set
 2. Proof-of-Concept CT Segmentation 
-    1. Use 3Dslicer and Simpleware on test data to demonstrate processing time for each program
+    1. Test 3D Slicer, Simpleware and TotalSegmentator on data to demonstrate processing time for each program
 3. Initial GUI Prototype
     1. Digital story-boarding
 
 # Sprint 2
-1. Figma GUI Interaction
+1. Interactive GUI Prototype in Figma 
 2. UML diagram 
-  - Design Pattern
-  - Sequence Diagram     
-3. Total segmentator data visualisation
+  - Design patterns
+  - User case diagram
+  - Class diagram
+  - Sequence diagram     
+3. Visualisation of CT segmentation masks
+  - Integrate with TotalSegmentator backend 
+  - In 3 split views (axial, coronal, sagittal)
 
 # Sprint 3
 
