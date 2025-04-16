@@ -1,0 +1,245 @@
+# 06/03
+
+## Assessment & Expectations
+
+- **Assessment Criteria:**
+    
+    Teams are expected to follow the Sprint Assessment Guide to ensure their work aligns with grading requirements.
+    
+- Sprint Structure – Semester 1 Focus:
+    - Administrative setup
+    - Documentation
+    - Requirements engineering & elicitation
+    - Development of user stories
+
+## Working Hours & Scheduling
+
+- Team Work Hours:
+    
+    Recommended to work only on the assigned group day to encourage collaboration and focus.
+    
+- Proposed Change to Wednesday:
+    - This change depends on pod availability, which currently appears to be full. Further inquiry needed.
+
+## Tutorial Session Structure
+
+- Purpose of Tutorial Time:
+    - Review progress using a checklist.
+    - Provide assistance with any blockers or team issues.
+
+## Design Process
+
+- Suggested Approach:
+    
+    *Erika* recommended using the Double Diamond framework to guide the design process:
+    
+    1. Discover
+    2. Define
+    3. Develop
+    4. Deliver
+
+## Domain Understanding & Communication
+
+- Teams are encouraged to:
+    - Build domain knowledge early (e.g., medical terminology).
+    - Establish a shared group vocabulary to improve collaboration and communication.
+
+***
+
+# 13/03 
+
+## Client & Communication
+
+- **Client Meeting:**
+    - Met **in person** this morning – productive session
+    - Discussed expectations and next steps
+    - Client is actively engaged
+- **Communication:**
+    - Positive shift from online to in-person, improved clarity and collaboration
+- **Question Raised:**
+    - Regarding GPU or hardware requirements
+    - Outcome: The client is responsible for providing all necessary equipment
+
+## Backlog & Documentation
+
+- **Backlog Items:**
+    - Backlog setup has begun
+    - Personas, scenarios, and user stories completed
+    - More items are being created and refined
+
+## Stand-up Updates
+- Aung
+
+    ✅ Working on personas, scenarios, user stories with the team
+
+    🚫 None
+
+- Avery
+
+    ✅ Same as above; also setting up a database for file sharing & documentation; creating more backlog items
+
+    🚫 None
+
+- Punit
+
+    ✅ Same as above
+
+    🚫 Struggles with task delegation among team members
+
+- Hanna
+
+    ✅ Same as above; also taking minutes and organizing/uploading them
+
+    🚫 None
+
+- Roxy
+
+    ✅ Same as above
+
+    🚫 No access to the codebase yet (pending meeting with Mark)
+
+- Murph
+
+    ✅ Same as above; chaired client meeting; working on client-requested landing page
+
+    🚫 Understanding differences between this year and last year's project
+
+- Zhiyuan
+
+    ✅ Same as above
+
+    🚫 Software compatibility issues on MacBook
+
+## Advice & Recommendations from Erika
+
+- Great to have Mark involved – seek input to better understand the existing design process
+- **Key Recommendations:**
+    - Document thoroughly – plan out everything before coding
+    - Use pen and paper to start visualizing concepts
+    - Create a storyboard to ensure shared team understanding
+    - Develop a low-fidelity prototype as an early visual reference
+
+
+***
+
+# 26/03
+
+## Progress (what’s been done)
+
+- Murph: meeting with client last week, went pretty well, updated them on what have been done, raised some questions, diving into the features, figured out what their expectations were
+- Punit: we have set up velocity tracking which would be helpful to keep everything on track
+- Erika: how is team contribution, let me know if there are any imbalances because besides the overall assessment, there is also individual assessment
+
+    → Punit: I think we have a pretty good team here
+
+    → Avery: on the first meeting, we laid out the boundaries, so everyone is on the same page and understands each other, and we are so careful when assigning roles
+
+- Checklist
+    - Stakeholder engagement: ✅
+    - Planning and organization
+        - Erika: when you are planning, you want to aim at achievable tasks
+        - Murph: the number seems scary because we’ve only done half of the tasks, but I think we are in good position now as we will get better and could finish all the tasks by today
+        - ✅
+    - Execution and Quality
+        - showed the product vision, personas, user stories, feature list, landing page, github repo
+        - Erika: personas, user stories, feature lists are dynamic, can be updated according to requirements
+        - ✅
+    - Reflection and Improvement
+        - haven’t done the sprint retrospective yet but every week we have a scrum review at the end of the day → Send retrospective result to Erika 🚨
+        - Erika: it’s good that you documented the reflections, should include the proposed actions and improvements for the next sprint in the sprint retrospective
+        - ✅
+    - Collaboration and Teamwork
+        - Murph: we have informal stand up every working day, updating not just about the project, but also as human
+        - Erika: should do formal stand up to practice, have a conflict resolution protocol
+        - Punit: have done the conflict resolution in the first meeting
+        - ✅
+
+***
+
+# 16/04
+
+## Announcements
+
+- **Congratulations!**
+    - Erika congratulated the team for being the top-performing team so far – well done!
+
+## Communication Updates
+
+- **Within the Team:**
+    - During the break, team members had individual tasks, and some were away.
+    - Overall, communication remained functional and consistent.
+- **With the Client:**
+    - The team clearly communicated to the client that work would pause during the break.
+    - Received the product demo video from the client, which will support upcoming development.
+
+## Sprint 2 Planning
+
+- **Platform Transition:**
+    - The team unanimously agreed to move all project tracking to GitHub Projects.
+    - Erika is confident the transition will be smooth and effective.
+- **Why GitHub?**
+    - Murph: The workflow remains the same, only the platform changes.
+    - GitHub offers a more professional public-facing platform for the project.
+- **Erika's Guidance:**
+    - Before coding begins, sketch initial ideas on pen and paper in collaboration with the client.
+    - Purpose: ensure shared understanding and alignment.
+
+## Upcoming Schedule
+
+- **Next Week:**
+    - No official tutorial session, but Erika is available for support if needed – feel free to reach out.
+
+## Sprint 1 Feedback
+
+- **Task Documentation:**
+    - You don’t need to document every minor task individually.
+- **Issue Descriptions:**
+    - Every GitHub issue should include a clear description, outlining:
+        - The purpose of the task
+        - Specific actions required
+        - Additional relevant details for clarity
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
