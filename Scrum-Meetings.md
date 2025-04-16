@@ -54,7 +54,7 @@
 
 ## Discussion points
 
- ### Meeting with Mark on Friday
+### Meeting with Mark on Friday
 
 - 8.30 am Friday
 - Questions to ask him:
@@ -84,11 +84,43 @@
 
 The rest is all about backlog items, meeting deadlines and teamwork
 
-#### Sprint planning
+### Sprint planning
 
 - (Murph) Define the modules and put them in backlogs, then pull from backlog the tasks to do in sprint 1
 
-##### Work flow
+- Work flow
 
-- 6 sprints
-- Modular tasks
+    - 6 sprints
+
+    - Modular tasks
+
+#### Sprint backlog items
+
+- Questions for Mark
+- Share Notion with Erika/Clients?
+- Personas
+- User stories
+- Set up Github repositories
+- Agenda for next week meeting
+- To-do for next week
+
+### Reflection
+
+- What we know
+    - Modular parts → setting them as milestones
+- What we don’t know
+- Needs more clarification
+    - input of the software (ask client)
+    - need to play around with the current UI
+    - MATLAB code for current working of segmentation
+
+## Action items
+
+- Create a decision log in Notion for 3D slicer/simpleware
+- Landing page → Murph
+- Creating storyboard
+- Research on segmentation tools
+    - 3D slicer: Punit, Avery, Hanna, Ruohua
+    - Simpleware: Murph, Aung, Zhiyuan
+
+
