@@ -31,16 +31,17 @@ Sprint 1 focuses on project set up and defining the scope of the project. In the
 ## Sprint Deliverables
 
 1. Project Setup
-    1. Personas 
-    2. Scenarios 
-    3. User Stories 
-    4. Defined feature set
+    - Personas 
+    - Scenarios 
+    - User Stories 
+    - Defined feature set
 2. Proof-of-Concept CT Segmentation 
-    1. Test 3D Slicer, Simpleware and TotalSegmentator on data to demonstrate processing time for each program
+    - Test 3D Slicer, Simpleware and TotalSegmentator on data to demonstrate processing time for each program
 3. Initial GUI Prototype
-    1. Digital story-boarding
+    - Digital story-boarding
 
-# Sprint 2
+# Sprint 2 
+## Sprint Deliverables
 1. Interactive GUI Prototype in Figma 
 2. UML diagram 
     - Design patterns
