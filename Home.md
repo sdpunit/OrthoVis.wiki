@@ -25,9 +25,9 @@ For medical researchers and clinicians who need an accurate and efficient way to
         - Task `“total”` segments the bones [femur_left, femur_right]
         - Task `“appendicular_bones”` segments the bones [patella, tibia, fibula]
             
-    - Get academic license [here](https://backend.totalsegmentator.com/license-academic/); then run this command in terminal: 
-    `totalseg_set_license -l <your-license-number>`
-- **CT Visualization**
+    - Get academic license [here](https://backend.totalsegmentator.com/license-academic/); 
+    - To register your license, run this command in terminal: `totalseg_set_license -l <your-license-number>`
+- **CT Visualization:**
     - [3D Slicer](https://www.slicer.org/) 
     - [Synopsis](https://www.synopsys.com/simpleware.html) (paid - we have a licence)
 - Team account info
@@ -38,7 +38,6 @@ For medical researchers and clinicians who need an accurate and efficient way to
         - [orthovis2@gmail.com](mailto:orthovis2@gmail.com)
         - OrthoVis2025!
     
-
 ## 📜 Readings
 
 - [(2022) An efficient hybrid method for 3D to 2D medical image registration](https://link.springer.com/article/10.1007/s11548-022-02624-0)
