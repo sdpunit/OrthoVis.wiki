@@ -1,5 +1,6 @@
 This log records key project decisions, including the rationale, alternatives considered, and stakeholders involved. It ensures transparency, accountability, and provides a reference for future decision-making.
 
+# Decision Log Register
 *** 
 | Decision Description | Date Opened | Main Contributors | Status | Outcome and Rationale | Date Closed |
 | --- | --- | --- | --- | --- | --- | 
