@@ -1,6 +1,6 @@
-#Cross-Comparison of CT Segmentation Tools#
+# Cross-Comparison of CT Segmentation Tools 
 ***
-| ### Tool | ### Pros | ### Cons | 
+| **Tool** | **Pros** | Cons | 
 | --- | --- | --- | 
 | ### 3D Slicer | 1. Open-source, can be modified for developers - Satisfies Joe’s vision for OrthoVis 2.0 to (ideally) be platform-agnostic 2. Can be readily integrated as API after modifications | 1. Manual segmentation takes ~30 mins per CT on OrthoVis 2. Monai extension underperforms for knee segmentation (not trained on knees) 
 | ###Simpleware |
