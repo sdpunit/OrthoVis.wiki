@@ -1,9 +1,9 @@
 * [Home](Home)
-  * [High-Level Conceptual Design](UML-Diagrams)
   * [Personas](Personas)
   * [Scenarios](Scenarios)
   * [User Stories](User-Stories)
   * [Features](Features)
+  * [High-Level Conceptual Design](UML-Diagrams)
   * [Resources](Resources)
 * **Minutes**
   * [Scrum Meetings](Scrum-Meetings)
