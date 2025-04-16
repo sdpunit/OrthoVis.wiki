@@ -1,6 +1,6 @@
 This log tracks potential risks, their rating, impact, and mitigation strategies. It helps proactively manage uncertainties, minimise disruptions, and support effective risk assessment and contingency planning. Refer to ANU’s Risk Assessment Matrix below for risk categorisation.
 
-
+# Risk Log Register
 ***
 | Risk Description  | Risk Rating | Impact | Mitigation Strategies | Residual Risk Rating |
 | --- | --- | --- | --- | --- |
