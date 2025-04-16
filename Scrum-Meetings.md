@@ -123,4 +123,34 @@ The rest is all about backlog items, meeting deadlines and teamwork
     - 3D slicer: Punit, Avery, Hanna, Ruohua
     - Simpleware: Murph, Aung, Zhiyuan
 
+***
+
+# 26/03
+
+Location: HIVE
+
+Attendees: Punit, Avery, Roxy, Murph, Hanna, Aung
+
+Absence: Zhiyuan (medical reason)
+
+## Discussion Points
+
+### General Updates
+
+- Punit suggested using GitHub in addition to Notion—Notion will remain the internal collaboration tool, while GitHub will serve as the public-facing platform for the project.
+
+→ Everyone agreed.
+
+- Avery tried SimpleWare for a session and shared positive feedback:
+
+    - Works better than 3D Slicer
+
+    - Streamlined experience
+
+    - Built-in AI segments parts of the knee
+
+    - Processes images in 2–3 minutes
+
+
+## Action Items
 
