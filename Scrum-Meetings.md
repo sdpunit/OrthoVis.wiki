@@ -249,45 +249,45 @@ Attendance: whole team
 
 - Aung
 
-    ✅ got the video of how orthovis worked
+    ✅ Recorded the video of how orthovis worked
 
-    🚫 totally forgot what I was doing, need time to familiarize again with everything
+    🚫 Needs time to refamiliarize with project details after the break
 
 - Punit
 
-    ✅ figuring out the github project
+    ✅ Began exploring the GitHub project setup
 
-    🚫 getting started, setting milestones for this sprint
+    🚫 In the early stages of planning; setting milestones for the current sprint
 
 - Murph
 
-    ✅ working on the front-end part of the project
+    ✅ Continued work on the front-end components
 
-    🚫  had quite a busy break
+    🚫 Had quite a busy break
 
 - Zhiyuan
 
-    ✅ did research on the local database
+    ✅ Conducted research on the local database
 
-    🚫 I wasn’t here for the last meeting
+    🚫 Missed the last meeting and catching up
 
 - Roxy
 
-    ✅ have done the front-end, learnt from the figma tutorial to make the prototype interactive
+    ✅ Followed a Figma tutorial to build an interactive prototype
 
-    🚫 no hurdle
+    🚫 No hurdle
 
 - Avery
 
-    ✅ managed to make the source code work
+    ✅ Managed to run the source code
 
-    🚫 no hurdle
+    🚫 No hurdle
 
 - Hanna
 
-    ✅ researched on python ides, tools for development, front-end frameworks, practiced Python coding
+    ✅ Researched Python IDEs, tools for development, front-end frameworks, practiced Python coding
 
-    🚫 a lot of assignments going on
+    🚫 High workload due to multiple assignments
 
 ### GitHub Project Setup
 - Punit showed the team the template for Issue Creation on GitHub
