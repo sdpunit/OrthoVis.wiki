@@ -37,13 +37,13 @@ Sprint 1 focuses on project set up and defining the scope of the project. In the
     - Defined feature set
 2. Proof-of-Concept CT Segmentation 
     - Test 3D Slicer, Simpleware and TotalSegmentator on data to demonstrate processing time for each program
-3. Initial GUI Prototype
+3. Initial (static) GUI Prototype
     - Digital story-boarding
 
 # Sprint 2 
 ## Sprint Deliverables
 1. Interactive GUI Prototype in Figma 
-2. UML diagram 
+2. UML diagrams 
     - Design patterns
     - User case diagram
     - Class diagram
