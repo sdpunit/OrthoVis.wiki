@@ -21,17 +21,15 @@ For medical researchers and clinicians who need an accurate and efficient way to
 ## 📱Software
 
 - **CT segmentation:**
-    - [[Total Segmentator](https://github.com/wasserth/TotalSegmentator)](https://github.com/wasserth/TotalSegmentator)
-        - Task `“total”` segments [femur_left, femur_right]
-        - Task `“appendicular_bones”` segments:
+    - [Total Segmentator](https://github.com/wasserth/TotalSegmentator)
+        - Task `“total”` segments the bones [femur_left, femur_right]
+        - Task `“appendicular_bones”` segments the bones [patella, tibia, fibula]
             
-            [patella, tibia, fibula]
-            
-    - Get academic license [[here](https://backend.totalsegmentator.com/license-academic/)](https://backend.totalsegmentator.com/license-academic/); then run this command in terminal: 
+    - Get academic license [here](https://backend.totalsegmentator.com/license-academic/); then run this command in terminal: 
     `totalseg_set_license -l <your-license-number>`
-- **CT Segmentation and Visualization:**
-    - [[3D Slicer](https://www.slicer.org/)](https://www.slicer.org/) (what Mark and Joe referenced)
-    - [[Synopsis](https://www.synopsys.com/simpleware.html)](https://www.synopsys.com/simpleware.html) (paid - we have a licence)
+- **CT Visualization**
+    - [3D Slicer](https://www.slicer.org/) 
+    - [Synopsis](https://www.synopsys.com/simpleware.html) (paid - we have a licence)
 - Team account info
     - Gmail
         - [orthovis2@gmail.com](mailto:orthovis2@gmail.com)
@@ -43,8 +41,8 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
 ## 📜 Readings
 
-- [[(2022) An efficient hybrid method for 3D to 2D medical image registration](https://link.springer.com/article/10.1007/s11548-022-02624-0)](https://link.springer.com/article/10.1007/s11548-022-02624-0)
-- [[(1996) Accurate measurement of 3D knee replacement kinematics using single-plane fluoroscopy](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=495283)](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=495283)
+- [(2022) An efficient hybrid method for 3D to 2D medical image registration](https://link.springer.com/article/10.1007/s11548-022-02624-0)
+- [(1996) Accurate measurement of 3D knee replacement kinematics using single-plane fluoroscopy](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=495283)
 - (Refs from Joe)
     
     Current OrthoVis
