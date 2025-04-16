@@ -4,7 +4,7 @@
   * [User Stories](User-Stories)
   * [Features](Features)
 * [Minutes](Minutes)
-  * [Scrum](Scrum)
+  * [Scrum Meetings](Scrum-Meetings)
   * [Client Meetings](Client-Meetings)
   * [Tutor Meetings](Tutor-Meetings)
 * **Frontend**
