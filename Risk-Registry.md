@@ -7,4 +7,4 @@ This log tracks potential risks, their rating, impact, and mitigation strategies
 | ----------------- | ----------- | ------ | --------------------- | -------------------- |
 | Test              |             | Low    | x                     | Low                  |
 
-<img width="580" alt="risk-matrix" src="https://github.com/user-attachments/assets/571f25f0-574a-45a2-a113-65082deae333" />
+<img align="center" width="580" alt="risk-matrix" src="https://github.com/user-attachments/assets/571f25f0-574a-45a2-a113-65082deae333" />
