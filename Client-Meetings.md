@@ -250,3 +250,24 @@ Aung successfully installed the program and requested guidance on usage.
     - Should the team handle segmentation themselves or continue using third-party tools?
     - How should the backend be structured in Python?
 - Joe: Concluded that the team now has a solid understanding of OrthoVis and is in a good position to make forward progress.
+
+
+***
+
+# 17/04
+
+**Location**: HIVE
+
+**Attendance**: Joe, Roxy, Avery, Murph, Punit, Aung, Hanna, Zhiyuan
+
+## Agenda
+
+- Project update
+    - Start of sprint 2 - sprint deliverables, tasks and milestones, new GitHub projects page
+        - Interactive GUI prototyping
+        - UML diagrams
+        - Segmentation visualisation
+- Still having issues with original OrthoVis application
+- Segmentation proof of concept demonstration
+
+## Discussion Points
