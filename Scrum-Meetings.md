@@ -5,7 +5,7 @@
    - [Week 4](#1303)
    - [Week 6](#2603)
  - Sprint 2
-   - [Week 7](#1603)
+   - [Week 7](#1604)
 
 ***
 
@@ -265,15 +265,11 @@ Attendance: whole team
     🚫 Needs time to refamiliarize with project details after the break
 
 - Punit
-
     ✅ Began exploring the GitHub project setup
-
     🚫 In the early stages of planning; setting milestones for the current sprint
 
 - Murph
-
     ✅ Continued work on the front-end components
-
     🚫 Had quite a busy break
 
 - Zhiyuan
@@ -289,9 +285,7 @@ Attendance: whole team
     🚫 No hurdle
 
 - Avery
-
-    ✅ Managed to run the source code
-
+    ✅ Managed to run the source code  
     🚫 No hurdle
 
 - Hanna
@@ -320,32 +314,32 @@ Attendance: whole team
   - Creating Issues, Milestone for the sprint
 
 ## End-of-Day Reflections
-- Avery 
-good - acceptance criteria made me think deeper
+- Avery   
+good - acceptance criteria made me think deeper  
 worst - migration
 
-- Roxy 
-Best - github will reduce workload
+- Roxy   
+Best - github will reduce workload  
 Worst - long way to GUI
 
-- Aung
-Best - finding out steps
+- Aung  
+Best - finding out steps  
 worst - import issues
 
-- Punit
-Best - seeing segmentation
+- Punit  
+Best - seeing segmentation  
 worst - amount of time migration took
 
-- Hanna
-Best - segmentation, we are starting to do tasks that we can see tangible.
+- Hanna  
+Best - segmentation, we are starting to do tasks that we can see tangible.  
 Worst - migration
 
-- Zhinyou
-Best - see segmentation
+- Zhinyou  
+Best - see segmentation  
 Worst - software is good
 
-- Murph
-Best - We have assigned tasks
+- Murph  
+Best - We have assigned tasks  
 Worst - the amount of time it took but it would be beneficial. Github is more visible.
 
 
