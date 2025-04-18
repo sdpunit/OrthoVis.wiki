@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Wednesday Meeting Protocol](Scrum-Instructions)
+* [Scrum Instructions](Scrum-Instructions)
 * **Minutes**
   * [Scrum Meetings](Scrum-Meetings)
   * [Client Meetings](Client-Meetings)
