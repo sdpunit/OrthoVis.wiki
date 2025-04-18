@@ -7,9 +7,3 @@
   * [Sprint Retrospective](Sprint-Retrospective)
 * **Documentation**
   * [High-Level Conceptual Design](UML-Diagrams)
-  * **Frontend**
-    * [Overview](Frontend-Overview)
-    * [Setup info](Frontend-Setup)
-  * **Backend**
-    * [API](Backend-API)
-    * [Database](Backend-Database)
