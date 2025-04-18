@@ -19,7 +19,7 @@ For medical researchers and clinicians who need an accurate and efficient way to
 # Project Management
   - Meeting Minutes:
     - [Client Meetings](Client-Meetings) - Meeting Agenda, Responses, Action Items and Feedback from the clients.
-    - [Scrum Meetings](Scrum-Meetings) - Sprint Planning, Standup Meetings, Things to do, End of day reflections and Spring Retrospective.
+    - [Scrum Meetings](Scrum-Meetings) - Sprint Planning, Standup Meetings, Things to do, End of day reflections.
     - [Tutor Meetings](Tutor-Meetings) - Feedback and any action items from the Tutor.
 
   - [Decision Log](Decision-Registry) - Logging reasons for use of a particular tool and the viewpoint of the team.
