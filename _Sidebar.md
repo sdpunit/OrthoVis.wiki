@@ -15,7 +15,7 @@
   * [Risk Registry](Risk-Registry)
   * [Decision Registry](Decision-Registry)
   * [Feedback Registry](Feedback-Registry)
-  * [Conflict Resolution Protocol](Conflict-Resolution-Protocol)
+  * [Team boundaries](Team-boundaries)
 * **Frontend**
   * [Overview](Frontend-Overview)
   * [Setup info](Frontend-Setup)

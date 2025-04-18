@@ -1,3 +1,34 @@
+### Table of Contents
+- Meeting Template
+- Sprint 1
+  - [Week 4](#1303)
+  - [Week 4 (With Mark)](#1303-1)
+  - [Week 5](#2003)
+  - [Week 6](#2703)
+- Sprint 2
+  - [Week 7](#1704)
+  - [Week 8](#2404)
+
+
+ ***
+<details><summary><strong> Meeting Template </strong></summary>
+# Date:
+- **Location**:
+- **Attendance**:
+
+## Agenda
+- **Discussion points**
+    - [ ] 
+    - [ ] 
+    - [ ] 
+    - [ ] 
+    - [ ]
+
+
+</details>
+
+***
+
 # 13/03
 
 **Location**: HIVE
@@ -271,3 +302,14 @@ Aung successfully installed the program and requested guidance on usage.
 - Segmentation proof of concept demonstration
 
 ## Discussion Points
+
+
+
+
+
+
+
+
+
+
+Go back to [Top ⬆️](#table-of-contents)

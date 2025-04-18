@@ -1,3 +1,18 @@
+### Table of Contents
+- Sprint 1
+  - [Week 4](#0603)
+  - [Week 5](#1303)
+  - [Week 6](#2603)
+- Sprint 2
+  - [Week 7](#1604)
+  - No meeting due to public holidays
+  - [Week 9](#3004)
+- Sprint 3
+  - [Week 10](#0705)
+  - [Week 11](#1405)
+  - [Week 12](#2105)
+- Sprint 4
+
 # 06/03
 
 ## Assessment & Expectations
