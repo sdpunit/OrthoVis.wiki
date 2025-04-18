@@ -1,5 +1,4 @@
 Welcome to the OrthoVis wiki!  
-It is a space for our team to document our project, set the protocols and keep track of our progress.
 
 
 # Product Vision
