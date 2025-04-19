@@ -6,7 +6,7 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
 ***
 
-# Project Guidelines
+# Team Guidelines
 
 - [⭐ Wednesday Work-Day Protocol](Scrum-Instructions#Wednesday-Work-Day-Protocol)
 
