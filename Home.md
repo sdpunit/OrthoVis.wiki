@@ -8,7 +8,7 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
 # Team Guidelines
 
-- [⭐ Wednesday Work-Day Protocol](Scrum-Instructions#Wednesday-Work-Day-Protocol)
+- ⭐ [Wednesday Work-Day Protocol](Scrum-Instructions#Wednesday-Work-Day-Protocol)
 
 - Procedures and Templates
 
@@ -26,7 +26,7 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
   - [Risk Registery](Risk-Registry) - To determine the risks of the project and how to mitigate them.
 
-  - [⭐️ Goals and Milestones](Goals-Milestones) - Minimum Viable Product (MVP) and the goals and milestones of the project including all the sprint deliverables and retrospectives.
+  - ⭐ [Goals and Milestones](Goals-Milestones) - Minimum Viable Product (MVP) and the goals and milestones of the project including all the sprint deliverables and retrospectives.
 
   - [Feedback Log](Feedback-Registry) - Feedback from the clients, the tutor or any stakeholders that need to be actioned.
 
