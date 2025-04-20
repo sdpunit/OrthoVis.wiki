@@ -1,4 +1,4 @@
-* [Home](Home)
+* [HOME](Home)
 * [Scrum Instructions](Scrum-Instructions)
 * **Minutes**
   * [Scrum Meetings](Scrum-Meetings)
