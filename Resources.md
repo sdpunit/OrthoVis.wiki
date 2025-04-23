@@ -1,7 +1,7 @@
 # Table of Contents
 - [Software](#software)
 - Readings
-   - [Key Papers](#key-papers)
+   - [Key Papers](#-key-papers)
    - [References from Joe](#-references-from-joe)
      - [OrthoVis (Old version)](#-orthovis-old-version)
      - [Machine Learning Image Registration](#-machine-learning-image-registration)
