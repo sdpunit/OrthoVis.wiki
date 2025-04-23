@@ -6,4 +6,4 @@ Add description and check links are correct!
 
 [Figma Story Board](https://www.figma.com/design/uXwJnKzy2dTSG4ZkMkYiNC/OrthoVis-2.0?node-id=0-1&p=f&t=HQfRgvCzLF4P4E4W-0)
 
-[UML sequence diagram - to add link]
+[UML sequence diagram](https://github.com/sdpunit/OrthoVis/tree/Dev/assests)
