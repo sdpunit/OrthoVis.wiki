@@ -1,4 +1,4 @@
-# Table of Contents
+### Table of Contents
 - [Minimum Viable Product](#minimum-viable-product-mvp-description)
 - [Goals](#goals)
 - [Milestones](#milestones)
