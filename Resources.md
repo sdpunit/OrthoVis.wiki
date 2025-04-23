@@ -2,11 +2,11 @@
 - [Software](#software)
 - Readings
    - [Key Papers](#key-papers)
-   - [References from Joe](#references-from-joe)
-     - [OrthoVis (Old version)](#orthovis-old-version)
-     - [Machine Learning Image Registration](#machine-learning-image-registration)
-     - [More on new OrthoVis](more-on-new-orthovis)
-     - [Catherine's PhD Thesis](catherine's-phd-thesis)
+   - [References from Joe](#-references-from-joe)
+     - [OrthoVis (Old version)](#-orthovis-old-version)
+     - [Machine Learning Image Registration](#-machine-learning-image-registration)
+     - [More on new OrthoVis](#-more-on-new-orthovis)
+     - [Catherine's PhD Thesis](#-catherine's-phd-thesis)
 
 ## 📱Software
 
