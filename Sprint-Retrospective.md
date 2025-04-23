@@ -2,7 +2,7 @@
 - [Sprint 1](#sprint-1)
   - [Liked](#liked)
   - [Learned](#learned)
-  - [Lacked / To be improved](#)
+  - [Lacked and to be improved](#lacked-to-be-improved)
   - [What we accomplished](#what-we-accomplished)
   - [Reflections](#reflections-from-the-sprint-action-items)
 
@@ -50,7 +50,7 @@
 - Hanna:
     - Practicing sprint management in real life helps reinforces theoretical understanding learnt through coursework
 
-## Lacked/to be improved
+## Lacked and to be improved
 
 - Murph
     - Tangible output anticipated to be higher in later sprints as we had to focus on software engineering practice in this sprint
