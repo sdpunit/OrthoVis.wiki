@@ -19,8 +19,8 @@ For medical researchers and clinicians who need an accurate and efficient way to
 # Project Management
   - ⭐️ Minutes:
     - [Client Meetings](Client-Meetings) - Meeting Agenda, Responses, Action Items and Feedback from the clients.
-    - [Scrum Meetings](Scrum-Meetings) - Sprint Planning, Standup Meetings, Things to do, End of day reflections.
-    - [Tutor Meetings](Tutor-Meetings) - Feedback and any action items from the Tutor.
+    - [Scrum Meetings](Scrum-Meetings) - Sprint Planning, Standup Meetings, Things to do, End-of-day reflections.
+    - [Tutor Meetings](Tutor-Meetings) - Feedback and any action items from the tutor.
 
   - ⭐ [Goals and Milestones](Goals-Milestones) - Minimum Viable Product (MVP) and the goals and milestones of the project including all the sprint deliverables and retrospectives.
 
