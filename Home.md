@@ -26,7 +26,7 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
   - [Decision Log](Decision-Registry) - Logging reasons for use of a particular tool and the viewpoint of the team.
 
-  - [Risk Registery](Risk-Registry) - To determine the risks of the project and how to mitigate them.
+  - [Risk Registry](Risk-Registry) - To determine the risks of the project and how to mitigate them.
 
   - [Feedback Log](Feedback-Registry) - Feedback from the clients, the tutor or any stakeholders that need to be actioned.
 
