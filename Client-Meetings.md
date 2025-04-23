@@ -335,6 +335,11 @@ Aung successfully installed the program and requested guidance on usage.
 **Attendance**: Joe, Katherine, Roxy, Hanna, Zhiyuan, Aung, Murph (online)
 
 ## Agenda
+- project updates
+    - what we have done: segmentation proof of concept, interactive GUI
+- clarify UML
+- feedback on GUI
+- Is the “reference system” a module that we don’t need to do and is it included in the registration part?
 
 
 ## Discussion points:
