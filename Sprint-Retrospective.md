@@ -2,7 +2,7 @@
 - [Sprint 1](#sprint-1)
   - [Liked](#liked)
   - [Learned](#learned)
-  - [Lacked and to be improved](#lacked-to-be-improved)
+  - [Lacked and to be improved](#lacked-and-to-be-improved)
   - [What we accomplished](#what-we-accomplished)
   - [Reflections](#reflections-from-the-sprint-action-items)
 
