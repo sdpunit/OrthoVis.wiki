@@ -1,6 +1,6 @@
 # Table of Contents
 - [Minimum Viable Product](# Minimum Viable Product (MVP) Description)
-- [Goals](# Goals)
+- [Goals](#Goals)
 - [Milestones](# Milestones)
 - [Sprint 1](# Sprint 1)
     - [Sprint Deliverables](## Sprint Deliverables)
