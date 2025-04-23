@@ -1,15 +1,15 @@
 # Table of Contents
-- [Minimum Viable Product](# Minimum Viable Product (MVP) Description)
-- [Goals](#Goals)
-- [Milestones](# Milestones)
-- [Sprint 1](# Sprint 1)
-    - [Sprint Deliverables](## Sprint Deliverables)
+- [Minimum Viable Product](#minimum-viable-product-mvp-description)
+- [Goals](#goals)
+- [Milestones](#milestones)
+- [Sprint 1](#sprint-1)
+    - [Sprint Deliverables](##sprint-deliverables)
 - [Sprint 2](# Sprint 2)
-    - [Sprint Deliverables](## Sprint Deliverables)
-- [Sprint 3](# Sprint 3)
-- [Sprint 4](# Sprint 4)
-- [Sprint 5](# Sprint 5)
-- [Sprint 6](# Sprint 6)
+    - [Sprint Deliverables](##sprint-deliverables1)
+- [Sprint 3](#sprint-3)
+- [Sprint 4](#sprint-4)
+- [Sprint 5](#sprint-5)
+- [Sprint 6](#sprint-6)
 
 # Minimum Viable Product (MVP) Description
 
