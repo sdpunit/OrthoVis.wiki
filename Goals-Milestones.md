@@ -1,3 +1,16 @@
+# Table of Contents
+- [Minimum Viable Product](# Minimum Viable Product (MVP) Description)
+- [Goals](# Goals)
+- [Milestones](# Milestones)
+- [Sprint 1](# Sprint 1)
+    - [Sprint Deliverables](## Sprint Deliverables)
+- [Sprint 2](# Sprint 2)
+    - [Sprint Deliverables](## Sprint Deliverables)
+- [Sprint 3](# Sprint 3)
+- [Sprint 4](# Sprint 4)
+- [Sprint 5](# Sprint 5)
+- [Sprint 6](# Sprint 6)
+
 # Minimum Viable Product (MVP) Description
 
 The OrthoVis 2.0 2025 Student team defines the Minimum Viable Product (MVP), which is to be delivered at the end of the 2025 academic year, as follows. 
