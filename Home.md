@@ -22,11 +22,11 @@ For medical researchers and clinicians who need an accurate and efficient way to
     - [Scrum Meetings](Scrum-Meetings) - Sprint Planning, Standup Meetings, Things to do, End of day reflections.
     - [Tutor Meetings](Tutor-Meetings) - Feedback and any action items from the Tutor.
 
+  - ⭐ [Goals and Milestones](Goals-Milestones) - Minimum Viable Product (MVP) and the goals and milestones of the project including all the sprint deliverables and retrospectives.
+
   - [Decision Log](Decision-Registry) - Logging reasons for use of a particular tool and the viewpoint of the team.
 
   - [Risk Registery](Risk-Registry) - To determine the risks of the project and how to mitigate them.
-
-  - ⭐ [Goals and Milestones](Goals-Milestones) - Minimum Viable Product (MVP) and the goals and milestones of the project including all the sprint deliverables and retrospectives.
 
   - [Feedback Log](Feedback-Registry) - Feedback from the clients, the tutor or any stakeholders that need to be actioned.
 
