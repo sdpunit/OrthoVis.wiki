@@ -4,7 +4,7 @@ This log tracks potential risks, their rating, impact, and mitigation strategies
 <img width="580" src="https://github.com/user-attachments/assets/571f25f0-574a-45a2-a113-65082deae333"
 </p>
 
-# Risk Log Register
+### Risk Log Register
 ***
 | Risk Description  | Risk Rating | Impact | Mitigation Strategies | Residual Risk Rating |
 | --- | --- | --- | --- | --- |
