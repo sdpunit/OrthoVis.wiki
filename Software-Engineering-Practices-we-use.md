@@ -1,4 +1,4 @@
-Table of Contents
+### Table of Contents
 - [Software Engineering Practices](#software-engineering-practices)
 - [Member Information](#member-information)
 
