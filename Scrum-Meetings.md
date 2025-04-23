@@ -6,6 +6,7 @@
    - [Week 6](#2603)
  - Sprint 2
    - [Week 7](#1604)
+   - [Week 8](#2304)
 
 ***
 
@@ -342,7 +343,7 @@ Worst - software is good
 Best - We have assigned tasks  
 Worst - the amount of time it took but it would be beneficial. Github is more visible.
 
-# Week 8
+# 23/04
 
 # Capacity check-in (out of 10)
 
