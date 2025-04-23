@@ -7,6 +7,7 @@
   - [Week 6](#2703)
 - Sprint 2
   - [Week 7](#1704)
+  - [Week 8 (With Mark)](#2303)
   - [Week 8](#2404)
 
 
@@ -303,8 +304,37 @@ Aung successfully installed the program and requested guidance on usage.
 
 ## Discussion Points
 
+***
 
+# 23/04
 
+**Location**: Online - Teams (Meeting Recorded)
+
+**Attendance**: Joe, Roxy, Avery, Murph, Punit, Aung, Hanna, Zhiyuan
+
+## Agenda (Meeting with Mark):
+
+- Talk about our progress (mention that mark is invited to github)
+- Share 3d slicer findings
+
+## Discussion points:
+
+- **Mark** : 
+  - Asked to send email (if we have any questions) and he'll be responsive relatively quickly
+  - Validated the findings from Avery regarding 3D slicer, talked that he's also added threshold in his current version of orthovis
+  - Talked about vtk and pyQT libraries, and how they are super useful even in the industry (using in his current job) for 3D rendering
+  - Might need mathematical knowledge to display 3D in flouro. Asked to research if vtk library provides such option.
+  - Happy to sit down and talk about matlab code if needed
+
+*** 
+
+# 24/04
+
+**Location**: HIVE
+
+**Attendance**: 
+
+## Agenda
 
 
 
