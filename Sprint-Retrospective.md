@@ -1,3 +1,12 @@
+### Table of Contents
+- [Sprint 1](#sprint-1)
+  - [Liked](#liked)
+  - [Learned](#learned)
+  - [Lacked / To be improved](#)
+  - [What we accomplished](#what-we-accomplished)
+  - [Reflections](#reflections-from-the-sprint-action-items)
+
+# Sprint 1
 ## Liked
 
 - Murph
@@ -41,7 +50,7 @@
 - Hanna:
     - Practicing sprint management in real life helps reinforces theoretical understanding learnt through coursework
 
-## Lacked/could be improved
+## Lacked/to be improved
 
 - Murph
     - Tangible output anticipated to be higher in later sprints as we had to focus on software engineering practice in this sprint
