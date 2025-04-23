@@ -1,16 +1,10 @@
 ### Table of Contents
 - [Sprint 1](#sprint-1)
-  - [Liked](#liked)
-  - [Learned](#learned)
-  - [Lacked and to be improved](#lacked-and-to-be-improved)
-  - [What we accomplished](#what-we-accomplished)
-  - [Reflections](#reflections-from-the-sprint-action-items)
 - [Sprint 2](#sprint-2)
-  - [Liked](#liked-1)
-  - [Learned](#learned-1)
-  - [Lacked and to be improved](#lacked-and-to-be-improved-1)
-  - [What we accomplished](#what-we-accomplished-1)
-  - [Reflections](#reflections-from-the-sprint-action-items-1)
+- [Sprint 3](#sprint-3)
+- [Sprint 4](#sprint-4)
+- [Sprint 5](#sprint-5)
+- [Sprint 6](#sprint-6)
 
 # Sprint 1
 ## Liked
