@@ -332,7 +332,7 @@ Aung successfully installed the program and requested guidance on usage.
 
 **Location**: HIVE
 
-**Attendance**: Joe, Katherine, Roxy, Hanna, Zhiyuan, Aung, Murph (online)
+**Attendance**: Joe, Catherine, Roxy, Hanna, Zhiyuan, Aung, Murph (online)
 
 ## Agenda
 - project updates
