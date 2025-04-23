@@ -20,7 +20,7 @@ The OrthoVis 2.0 2025 Student team defines the Minimum Viable Product (MVP), whi
 
 1. Workflow protocol established ✅
 2. Feature requirements ✅
-3. CT segmentation (proof-of-concept) ✅
+3. CT segmentation (proof-of-concept) 
 4. GUI prototype implementation 
 5. Functional GUI implementation
 
@@ -41,6 +41,8 @@ Sprint 1 focuses on project set up and defining the scope of the project. In the
     - Digital story-boarding
 
 # Sprint 2 
+Sprint 2 focuses on developing the higher-level design of our software, aligning our clients' vision with the software's technical requirements. We make more concrete the idea and prototypes sketched out from the last sprint, by translating the functional requirements at hand into technical modules/classes/functions, and map out their dependencies. 
+
 ## Sprint Deliverables
 1. Interactive GUI Prototype in Figma 
 2. UML diagrams 
@@ -49,8 +51,8 @@ Sprint 1 focuses on project set up and defining the scope of the project. In the
     - Class diagram
     - Sequence diagram     
 3. Visualisation of CT segmentation masks
-    - Integrate with TotalSegmentator backend 
-    - In 3 split views (axial, coronal, sagittal)
+    - Improve precision of TotalSegmentator's segmentation masks by thresholding 
+    - Develop renderers in 3 split views (axial, coronal, sagittal)
 
 # Sprint 3
 
