@@ -1,4 +1,4 @@
-# Table of Contents
+### Table of Contents
 - [Software](#software)
 - Readings
    - [Key Papers](#-key-papers)
