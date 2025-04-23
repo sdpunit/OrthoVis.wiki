@@ -342,4 +342,103 @@ Worst - software is good
 Best - We have assigned tasks  
 Worst - the amount of time it took but it would be beneficial. Github is more visible.
 
+# Week 8
+
+# Capacity check-in (out of 10)
+
+- Punit: 8
+- Aung, Murph: 4
+- Avery, Roxy: 5
+- Zhiyuan, Hanna: 3
+
+# Standup
+
+- Avery
+    - going through Joe’s comments, got in touch with Jacob
+    - working on fixing the threshold
+    - no blocker
+- Zhiyuan
+    - notion transition
+    - figma, interactive GUI
+    - english
+- Roxy
+    - notion transition, read some materials about front-end
+    - working on figma, research
+    - no blocker
+- Murph
+    - notion transition
+    - working with people doing the GUI to finalize the goals of this sprint, do research on tech stack with hanna
+    - no blocker
+- Aung
+    - finding OrthoVis program flow
+    - trying the OrthoVis app again and complete the issues assigned on GitHub
+    - no blocker
+- Punit
+    - notion transition, editing wiki, setting up some automations
+    - doing research on docker, completing the issues
+    - no blocker
+- Hanna
+    - notion transition
+    - tech stack research
+    - a lot of assignments going on
+
+# GitHub setup
+
+- Need to discuss on how to treat milestones and deliverables
+- Punit: we can create an issue for today tasks and have all the tasks with checkboxes and tick the completed ones at the end of the day
+    - Murph: what about we put it in meeting minutes? → cannot mention people in wiki
+
+# Meeting with Mark
+
+- Discuss on what to show Mark
+    - Punit: I don’t think we have to go into too much details on our progress with Mark, just think of what advice we need from Mark
+    - Murph: probably just show him what Avery has done and ask him about the resolution thing
+
+# Planning
+
+- Punit: we are almost finishing one third of the project (2/6 sprints), so what are we targeting for the next chunk
+    
+    → second chunk: skeleton of the app, segmentation integrated, calibration
+    
+    → third chunk: registration, visualization - output video
+    
+- Punit: need someone to jump on UML with Aung
+    - Zhiyuan and Murph can do as he has done with his part in GUI
+    - Hanna and Ruohua continue with the GUI
+
+# Reflection
+
+- Avery
+    - created table of content for every page
+    - almost fell asleep
+    - the resolution of the segmented result
+- Aung
+    - nothing to say
+    - should have had some input from GUI people and Avery, which is needed to correct the UML
+    - no feedback
+- Murph
+    - Mark said that Avery’s work is good, GUI design looks cool
+    - a bit concerned with the pace of the team
+- Zhiyuan
+    - doing the interactive GUI
+    - not sure about the UML part
+- Ruohua
+    - doing the GUI
+- Punit
+    - Mark said that Avery’s work is good, GUI design looks cool, read research papers that help me understand more
+    - low capacity
+    - the team pace
+- Hanna
+    - Mark said that Avery’s work is good, GUI design looks cool, interactive GUI is almost done
+    - everyone’s capacity is low
+    - tasks take more time than estimated
+
+# Agenda for Client Meeting on Thursday
+
+- project updates
+    - what we have done: segmentation proof of concept, interactive GUI
+- clarify UML
+- feedback on GUI
+- Is the “reference system” a module that we don’t need to do and is it included in the registration part?
+
 
