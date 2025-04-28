@@ -344,6 +344,82 @@ Aung successfully installed the program and requested guidance on usage.
 
 ## Discussion points:
 
+### Project Updates
+
+- Avery is working on a segmentation proof of concept, exploring the VTK library.
+
+- Work on the GUI is ongoing.
+
+- The segmentation performance has improved significantly — much faster now (Joe).
+
+### Input Options Discussion
+
+- Murph suggested allowing both unsegmented and pre-segmented DICOM as input. 
+
+- Catherine agreed with this idea to streamline importing segmented DICOMs directly.
+
+### Prototype Demonstration
+
+- Murph explained the opening and general data visualization windows.
+
+- Ruohua demonstrated the interactive flow
+
+- Joe's Notes:
+
+    - For fluoroscopy imports, both the video and calibration grid must be saved together.
+
+    - The registration feature will require a significant redesign of the frontend because the one in the backend is different from what the team is currently being used in the GUI.
+
+- Feedback:
+
+    - ✅ Integration of video and plot in one window enhances understanding (Joe).
+    - ❔ Link video playback with plot movement (Catherine).
+    - ✅ Workflow looks clean (Joe and Catherine)
+    - ✅ Logo is well-received (Joe and Catherine
+    - ❔ Suggestion: Add color coding to steps when completed (Catherine).
+
+### Reference System Discussion
+
+- A reference system is necessary for plotting but is not strictly part of registration (Joe).
+
+- Current axis and point selection is rigid; improvements are possible.
+
+### Updated Workflow Steps
+
+- Import data 
+
+- Segmentation 
+
+- Calibration 
+
+- Reference System (skipped for now)
+
+- Registration
+
+- Visualization
+
+### UML Diagram Clarification
+
+- The UML diagram was mistakenly included in the agenda.
+
+- Aung needs further input from the team to refine the UML diagram.
+
+### General Discussion
+
+- Catherine asked about the previous week's presentation outcomes.
+
+- Catherine emphasized the importance of starting project documentation early.
+
+## Action Items
+
+|Action |Responsible |Due Date |
+|------ |----------- |--------- |
+|Investigate and test VTK library for segmentation visualization |Avery, Punit | Next meeting
+Plan for dual input support (unsegmented and segmented DICOMs) | Murph, Catherine | Ongoing
+Redesign the registration frontend | GUI team | TBD
+Implement video-plot synchronization feature in visualization window | Development team | Future sprint
+Add color coding to workflow steps when completed | Development team | Future sprint
+Provide input to Aung for refining UML diagram | All team members | Before next UML review
 
 
 Go back to [Top ⬆️](#table-of-contents)
