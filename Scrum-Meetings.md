@@ -9,6 +9,36 @@
    - [Week 8](#2304)
 
 ***
+<details><summary><strong> Meeting Minute Template </strong></summary>
+
+#
+**Date**: --
+
+**Location**: --
+
+**Attendance**: --
+
+## Diccustion points
+
+### Discussion point 1
+
+### Discussion point 2
+
+### Discussion point 3
+
+
+## Action items
+
+|Action |Responsible |Due Date |
+|------ |----------- |--------- |
+|------ |----------- |--------- |
+|------ |----------- |--------- |
+|------ |----------- |--------- |
+
+
+</details>
+
+***
 
 # 06/03
 **Location:** HIVE
