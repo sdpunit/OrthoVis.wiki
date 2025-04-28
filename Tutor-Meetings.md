@@ -13,6 +13,33 @@
   - [Week 12](#2105)
 - Sprint 4
 
+***
+<details><summary><strong> Meeting Template </strong></summary>
+
+#
+**Date**: --
+
+**Location**: --
+
+**Attendance**: --
+
+## Agenda
+- []
+- []
+- []
+
+## Diccustion points
+
+### Discussion point 1
+
+### Discussion point 2
+
+### Discussion point 3
+
+</details>
+
+***
+
 # 06/03
 
 ## Assessment & Expectations
