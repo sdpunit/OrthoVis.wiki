@@ -89,7 +89,11 @@ There are other options that exist, however not many other frameworks fit the te
 | **Use Case Fit (OrthoVis)** | ✅ Best fit         | 🟡 Limited (for API-only processing) | ❌ Needs extra infrastructure | 🟡 For lightweight viewing |
 
 ## Conclusion
-- **_Framework stuff here_**
+- PySide6 would be the best choice for GUI framework
+    - Compatible with VTK and other libraries for 3D rendering
+    - Has Qt Designer for easy UI design
+    - No licensing issues (LGPL)
+    - Doesn't use other event loops or layout systems
 - VTK offers the most complete framework for the team considering:
     - Need to integrate with python backend
     - Need to develop an agnostic desktop application
