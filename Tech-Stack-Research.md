@@ -33,7 +33,7 @@ This page serves as research documentation for making tech-stack decisions. This
 
 ## 2D/3D Visualisation Tools and Packages
 
-The OrthoVis 2.0 application interface will need to be able to display 2D and 3D medical images in the form of DICOM/NIfTI/etc files. It is also highly desirable for the images to be able to be manipulated in the display space (zoom, rotate, display position). Numerous well established visualisation tools and packages exist that the team may be able to harness for the project.
+The OrthoVis 2.0 application interface will need to be able to display 2D and 3D medical images in the form of DICOM/NIfTI/etc files. It is also highly desirable for the images to be able to be manipulated in the display space (zoom, rotate, display position). Numerous well established visualisation tools and packages exist that the team may be able to harness for the project. It is also worth noting that when undertaking tech-stack research another key requirement which was kept front of mind was that OrthoVis is to be developed as a desktop application, ruling out any WebGL based frameworks.
 
 ### Preferred Option - Visualisation Toolkit (VTK)
  
@@ -49,9 +49,24 @@ VTK is a powerful open-source library for 2D and 3D data visualisation, supporti
 - Numerous pythonic wrappers also exist for VTK (such as PyVista and Mayavi), which can be used to further simplify VTK for the OrthoVis 2.0 use case 
 - Is incorporated into popular applications that the team has been able to use (3DSlicer), showing viability for similar types of projects
 
+### Alternative Option - Insight ToolKit (ITK)
+
+ITK is a powerful open-source toolkit designed for medical image processing, including registration, segmentation, and image filtering. While it is not focused on rendering, ITK excels in manipulating and analysing DICOM data. It is often used alongside visualization tools like VTK or ITKWidgets when limited visualisation is required.
+
+| Category | Details |
+|---------|---------|
+| **Pros** | ✦ Purspose built for medical image processing and analysis<br>✦ Python bindings via SimpleITK make scripting easier<br> |
+| **Cons** | ✦ Not specifically a rendering engine – lacks volumetric or high-performance 3D rendering capabilities<br>✦ GUI integration not as mature as potential QT->VTK pipelines<br> |
+
+**Notes**:
+- ITK is often used alongside VTK, with one example being 3DSlicer itself. 
+- ITK is most useful for processing tasks (segmentation for example), although we already have this established through TotalSegmentator
+
+### Alternative Option - 
+
+xx
+
 ## Conclusion
 - provide recommendation to the team
 
 **Pictures and examples should be included?**
-
-
