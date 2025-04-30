@@ -16,7 +16,7 @@ Pros:
 - Feature rich C++ and Python 3D engine
 - Medical grade 3D rendering
 - Qt integration
- 
+
 Cons: 
 - Steep learning curve
     - Somewhat negated by narrowing features that we want to use… OrthoVis will mainly require VTK for displaying 2D/3D images, and manipulating them in the display space -> no segmentation or altering of the actual files
