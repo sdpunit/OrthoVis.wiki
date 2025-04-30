@@ -65,7 +65,7 @@ Should be done with the clients (if possible)
 
 ## Sprint Retrospective Instructions
 
-Done with the team. Document it in [Sprint-Deliverables](Goals-Milestones).
+Done with the team. Document it in [Sprint-Retrospective](Sprint-Retrospective).
 
 1. **Liked:** What went well?
 2. **Lacked:** What didn't go well? anything missing? something that can be improved?
