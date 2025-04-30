@@ -6,7 +6,7 @@ Add description and check links are correct!
 
 [Figma Designs](https://www.figma.com/design/uXwJnKzy2dTSG4ZkMkYiNC/OrthoVis-2.0?node-id=0-1&p=f&t=HQfRgvCzLF4P4E4W-0)
 
-[UML sequence diagram](https://github.com/sdpunit/OrthoVis/tree/Dev/assests)
+[UML sequence diagram](https://github.com/sdpunit/OrthoVis/tree/Dev/assets)
 
 ![OrthoVis (Sprint 2) - Class](https://github.com/user-attachments/assets/93eab444-1cee-4fb7-9be1-e1caf649f0c3)
 ![OrthoVis (Sprint 2) - Use Case](https://github.com/user-attachments/assets/89d07952-2e91-460a-9bd3-76402fc0e1ea)
