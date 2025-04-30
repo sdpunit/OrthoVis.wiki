@@ -39,3 +39,5 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
 - [Resources](Resources) - Links to any resources that are useful for the project.
 
+- [Front-end Tech Stack Research](Tech-Stack-Research)
+
