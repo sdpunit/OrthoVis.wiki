@@ -73,3 +73,64 @@
 - In future sprints, we should divide and conquer earlier to become more efficient. Although for Sprint 1 this was harder to do given we all had to collaborate on group admin tasks
 - Document every task you have done or contributed to. Create a backlog item for the tiniest tasks as well.
 - Making sure things don’t get modified unless asked on Notion.
+
+# Sprint 2
+
+## Liked
+- Murph
+    - We migrated to GitHub and it works well for us
+    - We divided tasks more quickly and efficiently
+- Aung
+    - The UI team did a great job with the Figma prototype and Avery mangaged to get the segmentation proof of concept working
+- Avery
+    - The transition to GitHub makes the thinking of the tasks much clearer
+    - The interactive GUI makes it easier to visualize the end product
+- Punit
+    - Everyone is involved in every change and decision made
+    - Everyone is engaged in team communication and discussions
+- Roxy
+    - All the tasks were finished on time despite some minor issues
+- Zhiyuan
+    - The transition to GitHub is good
+    - The GUI design is good
+    - The segmentation part is working
+
+## Learned
+- Murph
+    - Building a better understanding of tasks and workload
+- Aung
+    - Things can be adjusted along the way
+- Avery
+    - Communication with different sub-teams is important
+- Punit
+    - Do the research before the working day
+- Roxy
+    - Communicate when you need help
+- Zhiyuan
+    - Learned how to use GitHub and Figma
+
+## Lacked
+- Murph
+    - We misjudged the amount of resources needed for each task
+- Aung
+    - The task allocation needs to be more organized
+- Avery
+    - The communication between sub-teams could be improved
+- Punit
+    - I struggled with the creation of issues and sub-issues and general transition to GitHub
+- Roxy
+    - The tasks allocation for each week could be more accurate
+- Zhiyuan
+    - We lack experience in designing software
+
+## What we accomplished
+
+- Interactive GUI prototype in Figma
+- Visualisation of CT segmentation masks
+- Transition to GitHub for task management and version control
+- Decision on the final tech stack
+
+## Reflections from the sprint (Action items)
+
+- [ ] Reviewing resources allocation every week at the beginning of the day
+
