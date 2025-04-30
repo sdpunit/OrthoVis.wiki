@@ -1,7 +1,7 @@
 ### Table of Contents
 - [Minimum Viable Product](#minimum-viable-product-mvp-description)
 - [Goals](#goals)
-- [Milestones](#milestones)
+- [Milestones 1](#milestone-1)
 - [Sprint 1](#sprint-1)
     - [Sprint Deliverables](#sprint-deliverables)
 - [Sprint 2](#sprint-2)
@@ -29,7 +29,7 @@ The OrthoVis 2.0 2025 Student team defines the Minimum Viable Product (MVP), whi
 
 # Goals
 
-# Milestones
+# Milestone 1
 
 1. Workflow protocol established ✅
 2. Feature requirements ✅
