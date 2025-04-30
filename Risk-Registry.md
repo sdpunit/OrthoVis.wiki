@@ -8,5 +8,5 @@ This log tracks potential risks, their rating, impact, and mitigation strategies
 ***
 | Risk Description  | Risk Rating | Impact | Mitigation Strategies | Residual Risk Rating |
 | --- | --- | --- | --- | --- |
-|  |  |  |  |  |
+| xx | xx |  xx| xx | xx |
 
