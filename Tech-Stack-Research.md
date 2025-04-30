@@ -6,7 +6,7 @@ This page serves as research documentation for making tech-stack decisions. This
 - Introduce 3(?) programming language frameworks
 - outline pro's and cons of each, including compatibility with 3D visualisers
 
-## 3D visulasation packages
+## 3D Visulasation Packages
 - Introduce a couple packages, outline advantages and previous uses in similar applications
 - pros and cons etc.
 
