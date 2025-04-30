@@ -3,8 +3,6 @@
 This page serves as research documentation for making tech-stack decisions. This research is essential in understanding what front-end frameworks will be most applicable to the backend of the application (python). It is worth noting that in reliminary research, and discussion with the stakeholders, a python frontend package (like PyQT or similar) in conjunction with a visualisation library like VTK would probably align best to the project, as well as aligning to the experience of Mark Pickering, the creator of the original application.
 
 ## Front-end Frameworks
-- Introduce 3(?) programming language frameworks
-- outline pro's and cons of each, including compatibility with 3D visualisers
 
 ### PyQt/PySide
 | Category | Details |
