@@ -7,6 +7,7 @@
  - Sprint 2
    - [Week 7](#1604)
    - [Week 8](#2304)
+   - [Week 9](#3004)
 
 ***
 <details><summary><strong> Meeting Minute Template </strong></summary>
@@ -375,14 +376,14 @@ Worst - the amount of time it took but it would be beneficial. Github is more vi
 
 # 23/04
 
-# Capacity check-in (out of 10)
+### Capacity check-in (out of 10)
 
 - Punit: 8
 - Aung, Murph: 4
 - Avery, Roxy: 5
 - Zhiyuan, Hanna: 3
 
-# Standup
+### Standup
 
 - Avery
     - going through Joe’s comments, got in touch with Jacob
@@ -413,19 +414,19 @@ Worst - the amount of time it took but it would be beneficial. Github is more vi
     - tech stack research
     - a lot of assignments going on
 
-# GitHub setup
+### GitHub setup
 
 - Need to discuss on how to treat milestones and deliverables
 - Punit: we can create an issue for today tasks and have all the tasks with checkboxes and tick the completed ones at the end of the day
     - Murph: what about we put it in meeting minutes? → cannot mention people in wiki
 
-# Meeting with Mark
+### Meeting with Mark
 
 - Discuss on what to show Mark
     - Punit: I don’t think we have to go into too much details on our progress with Mark, just think of what advice we need from Mark
     - Murph: probably just show him what Avery has done and ask him about the resolution thing
 
-# Planning
+### Planning
 
 - Punit: we are almost finishing one third of the project (2/6 sprints), so what are we targeting for the next chunk
     
@@ -437,7 +438,7 @@ Worst - the amount of time it took but it would be beneficial. Github is more vi
     - Zhiyuan and Murph can do as he has done with his part in GUI
     - Hanna and Ruohua continue with the GUI
 
-# Reflection
+### Reflection
 
 - Avery
     - created table of content for every page
@@ -464,12 +465,64 @@ Worst - the amount of time it took but it would be beneficial. Github is more vi
     - everyone’s capacity is low
     - tasks take more time than estimated
 
-# Agenda for Client Meeting on Thursday
+## Agenda for Client Meeting on Thursday
 
 - project updates
     - what we have done: segmentation proof of concept, interactive GUI
 - clarify UML
 - feedback on GUI
 - Is the “reference system” a module that we don’t need to do and is it included in the registration part?
+
+# 30/04
+
+Location: HIVE
+
+Attendance: whole team
+
+## Discussion Points
+
+### Stand-up
+
+- Aung
+    - what I did: UML, sequence, use case, class diagrams
+    - what I will do: fix the mistakes I made in the UML diagrams
+    - blocker:
+- Avery
+    - what I did: working on the segmentation, looking at the mask
+    - what I will do: try to get a working version of segmentation
+    - blocker: none
+- Murph
+    - what I did: working on the GUI on figma
+    - what I will do: helping Aung with the UML diagrams
+    - blocker: none
+- Hanna
+    - what I did: working on the interactive GUI on figma
+    - what I will do: presenting the tech stack research, help with the UML diagrams
+    - blocker: none
+- Zhiyuan
+    - what I did: interactive GUI on figma
+    - what I will do: help with the UML diagrams
+    - blocker: 
+- Ruohua
+    - what I did: interactive GUI on figma
+    - what I will do: fix some issues in the GUI, help with the UML diagrams
+    - blocker: none
+- Punit
+    - what I did: did research on segmentation and the project
+    - what I will do: help with the UML diagrams, work on the segmentation
+    - blocker: none
+
+### UML Diagrams Discussion
+- Aung talked about the issues with the current UML diagrams
+    - Some parts are still too abstract and need to be more specific
+- To fix the issue
+    - Need more details from Avery to understand the segmentation process
+    - Need input from the GUI team to understand the flow of the application
+
+## Next Srint Planning
+- Team composition
+    - GUI
+    - Segmentation
+    - Backend 
 
 
