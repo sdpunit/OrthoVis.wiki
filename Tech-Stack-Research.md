@@ -15,7 +15,7 @@ This page serves as research documentation for making tech-stack decisions. This
 | **Best For** | Professional scientific apps, 3D viewers, or tools with complex layouts |
 
 **Notes**
-- PySide6 is LGPL licensed (more flexible than PyQt's GPL) => we might want to use PySide6
+- PySide6 is LGPL licensed (more flexible than PyQt's GPL) $\Rightarrow$ we might want to use PySide6
 
 ### Kivy
 
@@ -23,12 +23,26 @@ This page serves as research documentation for making tech-stack decisions. This
 |---------|---------|
 | **Pros** | ✦ Cross-platform (Windows/Linux/macOS/mobile)<br>✦ Touch support<br>✦ Custom, animated UI<br>✦ GPU-accelerated rendering |
 | **Cons** | ✦ Non-native look<br>✦ Uses its own event loop and layout system<br>✦ Steep learning curve if unfamiliar with KV language |
-| **3D Visualization Compatibility** | ✅ Moderate support. Has `Kivy3D`, and custom 3D rendering via OpenGL possible, but more effort than Qt.<br>Not designed specifically for scientific visualization. |
+| **3D Visualization Compatibility** | ✅ Moderate support. Has `Kivy3D`, and custom 3D rendering via OpenGL possible, but need more effort than Qt.<br>Not designed specifically for scientific visualization. |
 | **Best For** | Custom touch apps, cross-platform UIs, or where unique design is important |
 
 ### Dear PyGui
 
+| Category | Details |
+|---------|---------|
+| **Pros** | ✦ Simple Pythonic API<br>✦ GPU-accelerated and fast<br>✦ Good for dashboards and real-time graphs<br>✦ Modern dark-themed UI |
+| **Cons** | ✦ Limited layout flexibility<br>✦ Still evolving; fewer widgets than Qt<br>✦ Not meant for complex multi-page UIs |
+| **3D Visualization Compatibility** | ✅ Basic 3D support via OpenGL backend; integrates with 3D renderers (e.g., `moderngl`, or custom shaders). More suitable for custom viewers or visual debugging. |
+| **Best For** | Internal tools, AI dashboards, real-time model visualization |
+
 ### Tkinter
+
+| Category | Details |
+|---------|---------|
+| **Pros** | ✦ Built into Python<br>✦ Lightweight and simple<br>✦ Very low barrier to entry |
+| **Cons** | ✦ Outdated-looking UI<br>✦ Limited widgets<br>✦ No modern touch or theme support |
+| **3D Visualization Compatibility** | ❌ Not suitable. Very limited support for 3D rendering. No native OpenGL integration. Workarounds exist (like using a `Canvas` with images), but impractical. |
+| **Best For** | Basic UIs, quick prototypes, or internal tools with no 3D needs |
 
 
 ## 2D/3D Visualisation Tools and Packages
