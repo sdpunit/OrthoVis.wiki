@@ -62,6 +62,8 @@ ITK is a powerful open-source toolkit designed for medical image processing, inc
 
 ### Comparisons of Other Options
 
+There are other options that exist, however not many other frameworks fit the team requirements well enough to be seriously considered.
+
 | Feature                  | VTK                     | ITK / ITKWidgets       | Three.js              | napari              |
 |--------------------------|-------------------------|-------------------------|------------------------|---------------------|
 | **DICOM Support**        | ✅ Native               | ✅ via SimpleITK        | ❌ (requires conversion) | 🟡 (limited)         |
