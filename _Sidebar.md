@@ -6,4 +6,4 @@
   * [Tutor Meetings](Tutor-Meetings)
   * [Sprint Retrospective](Sprint-Retrospective)
 * **Documentation**
-  * [High-Level Conceptual Design](UML-Diagrams)
+  * [UML Diagrams](UML-Diagrams)
