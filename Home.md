@@ -37,7 +37,9 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
 - [UML Diagrams](UML-Diagrams) - High Level Conceptual Design of the project.
 
+- [Figma Designs](https://www.figma.com/design/uXwJnKzy2dTSG4ZkMkYiNC/OrthoVis-2.0?node-id=0-1&p=f&t=HQfRgvCzLF4P4E4W-0) - Conceptual GUI Designs.
+
 - [Resources](Resources) - Links to any resources that are useful for the project.
 
-- [Front-end Tech Stack Research](Tech-Stack-Research)
+- [Front-end Tech Stack Research](Tech-Stack-Research) - Research for front-end tech-stack.
 
