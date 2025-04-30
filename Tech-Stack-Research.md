@@ -99,6 +99,6 @@ There are other options that exist, however not many other frameworks fit the te
     - Need to develop an agnostic desktop application
     - Advanced 2D and 3D rendering capabilities and user interactivity
 
-With this combination of tools we can develop a simple but effective application interface. Below is an example of a similar type of tool using VTK in combination with ITK.
+With this combination of tools we can develop a simple but effective application interface. Below is an example of a similar type of tool using VTK in combination with ITK. Our application, however, will be modernised as we aim to harness the power of PyQT.
 
 ![image](https://github.com/user-attachments/assets/d17beaec-a956-4b7e-9c4b-2d564656ac64)
