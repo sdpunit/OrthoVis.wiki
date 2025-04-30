@@ -241,6 +241,31 @@
         - Specific actions required
         - Additional relevant details for clarity
 
+# 3004
+
+**Date**: --
+
+**Location**: --
+
+**Attendance**: --
+
+## Updates
+- Aung explained the issues with UML diagrams and updated that the team has resolved it and is now working on to further develop the diagrams
+
+## Sprint Review
+- Punit went through the tasks allocation, velocity tracking and sprint deliverables
+- Erika: Are you able to finish all the remaining tasks by the end of the sprint?
+
+    → Murph: Yes, we are on track to finish all the tasks by the end of the sprint
+- Avery showed the charts to summarize the progress of the sprint, and explained how the team is doing well in terms of velocity tracking
+- Punit explained that we decided to follow the same working protocol as last sprint, and we are doing well in terms of communication and collaboration
+- Erika: I’m happy to see that you are doing well in terms of velocity tracking, and you guys have wonderful procedures
+- Erika: Did you guys manage to have descriptions for all issues?
+    
+        → Avery: it is the advantage of using GitHub, we can easily add descriptions to issues and tasks, and what we find useful is the acceptance criteria, which is a good way to track the progress of the tasks and issues
+
+## Feedback
+
 
 
 
