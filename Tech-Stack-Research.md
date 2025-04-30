@@ -37,19 +37,17 @@ The OrthoVis 2.0 application interface will need to be able to display 2D and 3D
 
 ### Preferred Option - Visualisation Toolkit (VTK)
  
-**Pros**:
-- Feature rich C++ and Python 3D engine
-- Medical grade 3D rendering
-- Qt integration
+VTK is a powerful open-source library for 2D and 3D data visualisation, supporting volume rendering, surface reconstruction, and interactive image slicing. The library is widely used in medical imaging and integrates well with GUI frameworks like Qt for building professional-grade desktop applications.
 
-**Cons**: 
-- Steep learning curve
-    - Somewhat negated by narrowing features that we want to use… OrthoVis will mainly require VTK for displaying 2D/3D images, and manipulating them in the display space -> no segmentation or altering of the actual files
 
-**Other Thoughts**:
-- Numerous pythonic wrappers also exist for VTK, which can be used to further simplify VTK for the OrthoVis 2.0 use case
+| Category | Details |
+|---------|---------|
+| **Pros** | ✦ Feature rich C++ and Python 3D engine<br>✦ Medical grade 3D rendering<br>✦ Qt integration<br> |
+| **Cons** | ✦ Steep learning curve. Somewhat negated by narrowing features that we want to use… OrthoVis will mainly require VTK for displaying 2D/3D images, and manipulating them in the display space -> no segmentation or altering of the actual files<br> |
+
+**Notes**:
+- Numerous pythonic wrappers also exist for VTK (such as PyVista and Mayavi), which can be used to further simplify VTK for the OrthoVis 2.0 use case 
 - Is incorporated into popular applications that the team has been able to use (3DSlicer), showing viability for similar types of projects
-
 
 ## Conclusion
 - provide recommendation to the team
