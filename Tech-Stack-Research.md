@@ -60,11 +60,23 @@ ITK is a powerful open-source toolkit designed for medical image processing, inc
 - ITK is often used alongside VTK, with one example being 3DSlicer itself. 
 - ITK is most useful for processing tasks (segmentation for example), although we already have this established through TotalSegmentator
 
-### Alternative Option - 
+### Comparisons of Other Options
 
-xx
+| Feature                  | VTK                     | ITK / ITKWidgets       | Three.js              | napari              |
+|--------------------------|-------------------------|-------------------------|------------------------|---------------------|
+| **DICOM Support**        | ✅ Native               | ✅ via SimpleITK        | ❌ (requires conversion) | 🟡 (limited)         |
+| **3D Volume Rendering**  | ✅ Advanced              | ❌ (basic only)         | ✅ WebGL-based          | ❌ (no true volume)  |
+| **2D Slice Viewing**     | ✅ Yes                  | ✅ Yes                  | 🟡 (JS implementation)  | ✅ Yes               |
+| **Interactivity**        | ✅ High                 | 🟡 Medium               | ✅ High (GPU-accelerated)| ✅ Excellent         |
+| **Language**             | C++ / Python            | C++ / Python            | JavaScript             | Python              |
+| **Desktop Integration**  | ✅ (via Qt)             | 🟡 (no full GUI toolkit)| ❌ (browser-based)      | ✅ (Qt-based)        |
+| **Use Case Fit (OrthoVis)** | ✅ Best fit         | 🟡 Limited (for API-only processing) | ❌ Needs extra infrastructure | 🟡 For lightweight viewing |
 
 ## Conclusion
-- provide recommendation to the team
+- **_Framework stuff here_**
+- VTK offers the most complete framework for the team considering:
+    - Need to integrate with python backend
+    - Need to develop an agnostic desktop application
+    - Advanced 2D and 3D rendering capabilities and user interactivity
 
 **Pictures and examples should be included?**
