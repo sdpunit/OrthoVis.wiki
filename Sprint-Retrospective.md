@@ -76,6 +76,9 @@
 
 # Sprint 2
 
+## Burnout Chart for this sprint (Created by default on github projects)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/412f206c-d0cb-4414-8015-c711381b0269" />
+
 ## Liked
 - Murph
     - We migrated to GitHub and it works well for us
