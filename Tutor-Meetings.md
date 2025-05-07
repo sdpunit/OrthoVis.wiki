@@ -241,7 +241,7 @@
         - Specific actions required
         - Additional relevant details for clarity
 
-# 3004
+# 30/04
 
 **Date**: --
 
@@ -266,6 +266,18 @@
 
 ## Feedback
 
+# 07/05
+
+## Feedback from last sprint
+
+- Complete every properties in the backlog items, including the due date, priority, and description, etc.
+- Have a look at the milestones, make sure that the milestones make sense, think of milesstones as headings and reflect the progress of the project, make it more descriptive and meaningful (e.g. v1.0 is not a good milestone)
+- Your reflection looks good, but you need to have more action items, addressing the problems you listed out in the reflection
+- Everything else is great and you should keep up the good work!
+
+## Other notes
+- It's burndown chart, not burnout chart
+- When you have updates in your code, have a descriptive commit message, and make sure that the commit message is meaningful and descriptive, so that you can easily track the changes in the codebase
 
 
 
