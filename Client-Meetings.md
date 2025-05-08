@@ -439,5 +439,57 @@ Implement video-plot synchronization feature in visualization window | Developme
 Add color coding to workflow steps when completed | Development team | Future sprint
 Provide input to Aung for refining UML diagram | All team members | Before next UML review
 
+# 08/05
+
+**Location**: HIVE
+
+**Attendance**: Joe, Catherine, Roxy, Hanna, Avery, Aung, Murph (online)
+
+## Agenda
+- Project updates
+    - Sprint 3 goals
+    - Team composition
+    - VTK segmentation updates and asking about desired features
+    - Updates on the UML diagrams and backed coding
+    - GUI updates and asking about desired colors and design
+
+## Discussion points
+- Team Composition: GUI, Backend, and Segmentation teams
+- Aung showed the UML diagram and sequence diagrams for the modules
+- Hanna showed the demo opening page and got feedback from Joe and Catherine
+    - Catherine wants the buttons to be gold with black text
+    - The left panel is fine, but the ratio shoulld be ~1:3 
+    - They want a different font, the same as the one used in Figma
+- Avery showed the improved segmentation work in 3D Slicer
+    - Catherine and Joe agreed that it looks pretty good and much better than the previous one
+    - There is a problem that it is still including a bit of another bone or missing a little bit of the segmented bone, which needs to be fixed
+- Avery showed the visualization of the segmentation in VTK
+    - Joe: what is the purpose of this window?
+        - Avery: it is to show the segmentation and the 3D rendering of the bone
+    - Joe: having the 3D model of the segmentation, with all the slices and its masks, is a good idea
+    - Joe: it's good to have the slicer to zoom in and out
+- Sprint 3 goals
+    - Getting the segmentation renderer working and running
+    - Implement the design pattern and make sure the code is sustainable and maintainable
+    - Skeleton GUI
+- Joe: The team needs to work on the calibration module with Mark
+- Catherine: I don't think the calibration module add too much value to the project, but it is fundamental to the end result
+- Joe: The calibration module should allow you to set the calibration if you want to
+
+## Action Items
+| Action | Responsible | Due Date |
+| --------------------------------------------------------------------- | ------------ | -------------- |
+| Update button styling to gold with black text                         | GUI team        | End of sprint |
+| Adjust left panel layout ratio to \~1:3                               | GUI team       | End of sprint |
+| Change GUI font to match Figma design                                 | GUI team        | End of sprint |
+| Refine UML and sequence diagrams if needed                            | Backend team         | End of sprint |
+| Fix segmentation to exclude extra bone and capture entire target bone | Segmentation team        | End of sprint |
+| Include masks and slice views in 3D model visualization               | Segmentation team        | End of sprint |
+| Get segmentation renderer working and running                         | Segmentation team         | End of sprint |
+| Implement design pattern for maintainable code                        | Backend team        | End of sprint |
+| Build out the skeleton GUI                                            | GUI team        | End of sprint |
+| Begin calibration module development with Mark                        | Team w/ Mark | End of sprint |
+| Allow manual calibration setting in calibration module                | Team         | End of sprint |
+
 
 Go back to [Top ⬆️](#table-of-contents)
