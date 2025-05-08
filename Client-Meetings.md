@@ -10,10 +10,9 @@
   - [Week 8 (With Mark)](#2303)
   - [Week 8](#2404)
 - Sprint 3
- - [Week 10](#0905)
- - [Week 11](#1505)
- - [Week 12](#2205)
-
+  - [Week 10](#0905)
+  - [Week 11](#1505)
+  - [Week 12](#2205)
 
  ***
 <details><summary><strong> Meeting Template </strong></summary>
