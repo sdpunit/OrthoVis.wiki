@@ -8,6 +8,10 @@
    - [Week 7](#1604)
    - [Week 8](#2304)
    - [Week 9](#3004)
+ - Sprint 3
+   - [Week 10](#0705)
+   - [Week 11](#1405)
+   - [Week 12](#2105)
 
 ***
 <details><summary><strong> Meeting Minute Template </strong></summary>
@@ -172,7 +176,7 @@ The rest is all about backlog items, meeting deadlines and teamwork
 
 Location: HIVE
 
-Attendees: Punit, Avery, Roxy, Murph, Hanna, Aung
+Attendees: Punit, Avery, Ruohua, Murph, Hanna, Aung
 
 Absence: Zhiyuan (medical reason)
 
@@ -204,7 +208,7 @@ Absence: Zhiyuan (medical reason)
 
     🚫 No blockers
 
-- Roxy
+- Ruohua
 
     ✅ Checked 3D slicer
 
@@ -273,8 +277,8 @@ Absence: Zhiyuan (medical reason)
 |Setting up GitHub project |Punit, Aung, Avery | |
 |Playing around with TotalSegmentator | Avery, Punit | |
 |Doing research on IDE, language (python), tools for software development |Aung, Avery, Hanna, Zhiyuan | |
-|Doing research on local database |Zhiyuan, Roxy | |
-|Doing research on front-end part |Murph, Hanna, Roxy | |
+|Doing research on local database |Zhiyuan, Ruohua | |
+|Doing research on front-end part |Murph, Hanna, Ruohua | |
 |Read MATLAB codebase |Everyone | |
 |Read Papers (by Joe, Catherine, Mark) |Everyone | |
 
@@ -310,7 +314,7 @@ Attendance: whole team
 
     🚫 Missed the last meeting and catching up
 
-- Roxy
+- Ruohua
 
     ✅ Followed a Figma tutorial to build an interactive prototype
 
@@ -350,7 +354,7 @@ Attendance: whole team
 good - acceptance criteria made me think deeper  
 worst - migration
 
-- Roxy   
+- Ruohua   
 Best - github will reduce workload  
 Worst - long way to GUI
 
@@ -380,7 +384,7 @@ Worst - the amount of time it took but it would be beneficial. Github is more vi
 
 - Punit: 8
 - Aung, Murph: 4
-- Avery, Roxy: 5
+- Avery, Ruohua: 5
 - Zhiyuan, Hanna: 3
 
 ### Standup
@@ -393,7 +397,7 @@ Worst - the amount of time it took but it would be beneficial. Github is more vi
     - notion transition
     - figma, interactive GUI
     - english
-- Roxy
+- Ruohua
     - notion transition, read some materials about front-end
     - working on figma, research
     - no blocker
@@ -524,5 +528,105 @@ Attendance: whole team
     - GUI
     - Segmentation
     - Backend 
+
+# 07/05
+**Location:** HIVE
+**Attendees:** Hanna, Aung, Punit, Avery, Ruohua, Zhiyuan
+**Absence:** Murph (illness)
+
+## Discussion Points
+
+### Capacity Check-in (out of 10)
+- Aung: 7.5
+- Punit: 5
+- Avery: 7
+- Ruohua: 6
+- Zhiyuan: 7
+- Hanna: 7
+
+
+### Sprint Planning
+
+- Team composition
+    - GUI : Murph (techlead), Hanna
+    - Segmentation: Avery (teachlead), Ruohua
+    - Backend: Aung (techlead), Zhiyuan
+    - Connecting the dots: Punit
+    - Minuting: Hanna
+
+* Each team will work on a separate branch and merge them into the main branch at the end of the sprint
+
+- GUI
+    - Design the GUI skeleton of the app based on the Figma prototype
+
+- Segmentation
+    - Look at how to visualize the segmentation results
+    - Translate the code from Python to VTK
+
+- Backend
+    - Defining classes, integration of state design pattern
+
+### Stand-up
+- Aung
+    - what I did: confirm diagrams with the team
+    - what I will do: create class and state design pattern in the project
+    - blocker: implementing design pattern i Python is new
+- Avery
+    - what I did: working on segmentation in python
+    - what I will do: moving the segmentation code from python to VTK
+    - blocker: no blocker
+- Ruohua
+    - what I did: refine some issues in the UML, incorporate the feedback from client to the Figma prototype
+    - what I will do: moving the segmentation code from python to VTK
+    - blocker: need more understanding of the segmentation process and 3D Slicer
+- Punit
+    - what I did: organizing the remaining issues, helping with the UML diagrams
+    - what I will do: research on PySide and how to set up data combination with UML
+    - blocker: need more time for research
+- Zhiyuan
+    - what I did: working on UML diagrams
+    - what I will do: update new version of UML design pattern
+    - blocker: time for GP
+- Hanna
+    - what I did: doing tech stack research, testing out PySide framework
+    - what I will do: famaliarize with PySide, do more reasearch on GUI design in Python
+    - blocker: designing the GUI in Python is new
+
+### Reflection
+- Aung
+    - best part: nothing
+    - worst part: familiarizing with the Python OOP design pattern
+    - concerns: implementing the design pattern in Python needs more time
+- Avery
+    - best part: getting some features working in VTK
+    - worst part: having to fix the milestones
+    - concerns: no concerns
+- Ruohua
+    - best part: understanding the segmentation process 
+    - worst part: experiencing some issues with the VTK
+    - concerns: not very familiar with 3D Slicer and VTK
+- Zhiyuan
+    - best part: we have the very first draft of the code for backend
+    - worst part: I was only able to present in a very short time
+    - concerns: no concerns
+- Punit
+    - best part: seeing how PySide is easy to use and how it can be used to create a GUI
+    - worst part: not having Murph here
+    - concerns: people might lose motivation
+- Hanna
+    - best part:
+    - worst part:
+    - concerns:
+
+### Client Meeting Agenda
+- Project updates
+    - Sprint 3 goals
+    - Team composition
+    - VTK segmentation updates and asking about desired features
+    - Updates on the UML diagrams and backed coding
+    - GUI updates and asking about desired colors and design
+
+
+
 
 
