@@ -33,3 +33,12 @@ Make sure to create tests along with every code that you merge. Create unit test
 |Aung |Backend,Frontend,Python,UI | |Takeaway from the project more than grades. |
 |Punit |Backend,CV,Frontend | |Quite stressed this semester, want a good end result, really care about the team. |
 |Avery |Backend,Modelling,Python | |Working project, learning, developing algorithms. |
+
+
+Ruohua  - 11 Sept
+Avery   - 15 May
+Hanna   - 8 Apr
+Murph   - 24 July
+Aung    - 15 Oct
+Zhiyuan - 1 Dec
+Punit   - 24 Jan
