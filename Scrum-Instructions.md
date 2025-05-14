@@ -44,7 +44,6 @@ Start the day with answering the following three questions:
 # Scrum Instructions
 
 
-
 ## Sprint Planning Instructions
 1. **Sprint Goal:** Define what the team plans to achieve in terms that's understandable by the client.
 2. **Create Backlog:** List of all tasks that need to be implemented.
