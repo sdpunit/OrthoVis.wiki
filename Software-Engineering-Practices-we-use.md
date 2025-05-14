@@ -35,10 +35,10 @@ Make sure to create tests along with every code that you merge. Create unit test
 |Avery |Backend,Modelling,Python | |Working project, learning, developing algorithms. |
 
 
-Ruohua  - 11 Sept 
-Avery   - 15 May 
-Hanna   - 8 Apr 
-Murph   - 24 July 
-Aung    - 15 Oct 
-Zhiyuan - 1 Dec 
-Punit   - 24 Jan
+Ruohua  - 11 Sept  
+Avery   - 15 May  
+Hanna   - 8 Apr  
+Murph   - 24 July  
+Aung    - 15 Oct  
+Zhiyuan - 1 Dec  
+Punit   - 24 Jan 
