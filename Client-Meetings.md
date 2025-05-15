@@ -494,5 +494,48 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
 | Begin calibration module development with Mark                        | Team w/ Mark | End of sprint |
 | Allow manual calibration setting in calibration module                | Team         | End of sprint |
 
+# 15/05
+**Location**: HIVE
+
+**Attendance**: Joe, Catherine(online), Hanna, Aung, Murph, Zhiyuan, Punit
+
+**Absence**: Avery, Roxy
+
+## Agenda
+- GUI programming coming along well -> bit of a learning curve involved with our tooling etc
+- Backend programming (state management) also progressing in parallel to GUI work
+- Work continues with utilising VTK to visualise segmentation -> we are nearly there
+
+## Discussion points
+- Murph updated on the GUI progress
+  - The GUI is coming along well, but there is a learning curve with the tools being used
+  - The team got the complete homepage for the application
+- Murph asked about the feature to scan and get the exact file when importing data instead of user having to go through the file system
+  - Joe: It is hard tell which file is which and the CT includes a lot of files, so it is better to let the user choose the file
+- Aung updated on the progress of the backend team
+  - Went through the flow of the application
+  - Explained the state design pattern
+- Punit explained that to run the applicaiton on a laptop, many libraries need to be installed
+   $\rightarrow$ suggesting using Docker
+   - Joe: the key thing i that someone without any coding knowledge can run the application
+- Murph went through the segmentation progress on behalf of the segmentation team
+  - The segmentation is coming along well, but still woring on how to combine all views together to improve the visualization
+- Punit asked for suggestions on milestones
+  - Joe: it is hard to complete all the modules, maybe go with segementation, calibration
+  - Catherine: uploading the right file is important and hard
+  - Joe: there are soem big blocker, like getting the calibration code working in python and the actual machine learning aspect (having the fluro registered to the CT)
+  - Punit: is the algorithm of finding axis just the same as the one in the matlab code?
+  - Joe: we might twist it a bit
+  - Catherine: one milestone could be to get the coordinate system right, before moving on to the registration
+
+## Action items
+| **Action Item** | **Responsible** |
+| --------------- | --------------- |
+| Continue developing the GUI | GUI Team |
+| Decide final method for file import (auto-scan vs. manual selection) | Team |
+| Continue refining application flow and implement state design pattern | Backend Team | 
+| Investigate Docker setup for easy app deployment on laptops | Punit | 
+| Define and prioritize realistic milestones for the project | Team | 
+| Clarify and adapt the axis-finding algorithm (from Matlab to Python) | Segmentation Team?  | 
 
 Go back to [Top ⬆️](#table-of-contents)
