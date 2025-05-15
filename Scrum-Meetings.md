@@ -626,6 +626,69 @@ Attendance: whole team
     - Updates on the UML diagrams and backed coding
     - GUI updates and asking about desired colors and design
 
+# 14/05
+**Location:** HIVE
+
+**Attendees:** Hanna, Aung, Punit, Ruohua, Zhiyuan, Murph
+
+**Absence:** Avery (illness)
+
+## Discussion Points
+### Stand-up
+- Aung
+  - what I did: worked on the UML diagrams, set up the design pattern in the project
+  - what I will do: working with the GUI team and discussing with everyone about the UML diagrams
+  - blocker: Avery is not here
+- Punit
+  - what I did: worked with Aung on the UML diagrams, learnt about GUI and PySide
+  - what I will do: looking at Avery's code, trying to merge with the 'dev' branch, working with Aung on the UML diagrams
+  - blocker: Avery is not here
+- Ruohua
+  - what I did: worked on the segmentation with Avery
+  - what I will do: starting with the VTK official documentation
+  - blocker: none
+- Zhiyuan
+  - what I did: worked on the UML diagrams
+  - what I will do: creating the class diagram with Aung
+  - blocker: having health check-up so need to leave early
+- Murph
+  - what I did: 
+  - what I will do: catching up with Hanna and getting started with the GUI
+  - blocker: catching up with the team
+- Hanna
+  - what I did: PySide research and tutorials on designing the GUI in Python
+  - what I will do: continue with the GUI design and work with Murph
+  - blocker: none
+
+### Capacity Check-in (out of 10)
+- Aung: 5
+- Ruohua: 6
+- Zhiyuan: 5
+- Punit: 7
+- Hanna: 5
+- Murph: 7
+
+### Reflection
+- Aung
+  - best part: 3D rotation in the segmentation part
+  - worst part: physically present, but mentally not
+  - concerns: none
+- Ruohua
+  - best part: got 3 views for 3 angles and slicer for the segmentation
+  - worst part: Avery is not here 
+  - concerns: none
+- Punit
+  - best part: meeting with Avery shows that we are on the right track
+  - worst part: the amount of time it took to set up docker, absence of people
+  - concerns: no time to work on the project outside of the working day
+- Muph
+  - best part: started to write some code and got some actual work done, connecting everything together for the GUI
+  - worst part: didn't anticipate the learning curve for PySide 
+  - concerns: none
+- Hanna
+  - best part: got the complete opening page integrating the feedback from the client, worked toghether with Murph to figure out the project structure and GUI team workflow
+  - worst part: the learning curve for PySide
+  - concerns: none
 
 
 
