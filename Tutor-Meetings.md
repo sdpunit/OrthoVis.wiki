@@ -279,6 +279,15 @@
 - It's burndown chart, not burnout chart
 - When you have updates in your code, have a descriptive commit message, and make sure that the commit message is meaningful and descriptive, so that you can easily track the changes in the codebase
 
+# 14/05
+
+- Start to think about the reflection due in July
+- Help each other out with the reflection although it is an individual task
+- Next semester: Having 3 weeks to prepare the delivery
+  - The first week is for preparation (documentation, etc.)
+  - The second week is for execution
+  - The third week is for delivery (final submission)
+
 
 
 
