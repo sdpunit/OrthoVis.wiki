@@ -288,6 +288,40 @@
   - The second week is for execution
   - The third week is for delivery (final submission)
 
+# 21/05
+
+## Sprint 3 Review
+- Team communication and collaboration
+  - Faced some challenges because of unexpected absences (medical reasons) but managed to resolve them by having open discussions and reorganizing tasks
+  - Erika: it's common to encounter challenges in team dynamics, and it's great that you guys were able to overcome them
+  - Erika: think about what you want to do and what the next move is, and how to move forward
+- Stakeholder engagement
+    - Murph: Send the agenda to the client before the meeting, recording the meeting to keep track of the discussion, confirmed with the client that they are happy with that working protocol
+    - Punit (showed the meeting minutes): we extracted the feedback from the client and put them into action items and updating the backlog items
+    - Erika: if you received a feedback on something you have done, which is already a PBI, you can just make a note of it and update the PBI
+    - Erika: you should reference all the feedback items to the PBI
+- Planning and oganization
+  - Having comments in each issue to explain what the issue is about and the progress of the issue
+  - The team went through the proggess of each subteam and the goal by the end of the sprint
+  
+## Other Feedback
+- You documented everything well and have the links for everything, which is great
+- You learnt from your experience and improved your process
+- You are leveraging the team collaboration and working well together
+- Risks: overwriting comments, absences, hardware failure, not completing tasks on time
+
+## Questions
+- Punit: if we have an issue that have been closed in the previous sprint, but we need to modify it in the next sprint, we can just reopen it and update it?
+  - Erika: you should split up the tasks and don't have big tasks
+
+## Action Items
+|Action | Responsible |
+|--- | --- |
+|Referencing all the feedback items to the PBI |Team |
+|Update the feedback log to streamline the process |Team |
+|Update the rigk log |Team |
+
+
 
 
 
