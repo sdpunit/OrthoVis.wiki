@@ -5,16 +5,12 @@
 
 ## Sprint 1
 
-### Class Diagram
-![OrthoVis (Sprint 1) - Class](https://github.com/user-attachments/assets/f9d86134-f621-4acd-98a1-074824129c0e)
-
-### Use Case Diagram
-![OrthoVis (Sprint 1) - Use Case](https://github.com/user-attachments/assets/698eafa7-37c9-45d8-b667-bfe2046bd257)
+https://lucid.app/lucidchart/037bac59-0045-4843-be12-1aaec7e7fba6/edit?invitationId=inv_70728d00-e693-41dc-8436-5b0ad410d909
 
 ## Sprint 2
 
-### Class Diagram
-![OrthoVis (Sprint 2) - Class](https://github.com/user-attachments/assets/93eab444-1cee-4fb7-9be1-e1caf649f0c3)
+https://lucid.app/lucidchart/c58e3273-d35e-4a5e-8508-ed47fb03d6c9/edit?invitationId=inv_1025b8b0-a168-4e60-952a-072eaffaa458
 
-### Use Case Diagram
-![OrthoVis (Sprint 2) - Use Case](https://github.com/user-attachments/assets/89d07952-2e91-460a-9bd3-76402fc0e1ea)
+## Sprint 3
+
+https://lucid.app/lucidchart/297bf947-eca2-4459-8e70-0262dcae93a1/edit?invitationId=inv_58a29dad-7863-493a-ba12-6327a35f797e
