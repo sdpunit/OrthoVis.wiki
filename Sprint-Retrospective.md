@@ -137,3 +137,75 @@
 
 - [ ] Reviewing resources allocation every week at the beginning of the day
 
+# Sprint 3
+
+## Liked
+- Murph
+  - Fast paced developer environment, quite a collaborative sprint
+- Zhiyuan
+  - Good team composition (actioning the feedback from last sprint)
+- Ruohua
+  - Assigning tasks each week
+  - Working in pair was effective 
+- Avery
+  - More focused on delivering technical tasks
+  - Fast paced and tasks requires were more collaborative between sub-teams  
+- Punit
+  - Subteams allocation was good
+  - There were more tangible outputs 
+  - The team is doing well together
+- Aung
+  - Task allocation was much easier with the subteams
+- Hanna
+  - Moving towards a more technical sprint, so the output is more tangible and more things to learn
+  - The team allocation made the work more efficient
+
+## Lacked 
+- Murph
+  - We could still work on out effort estimation and breaking up tasks into sub-issues
+- Zhiyuan
+   - Not having tests (not sure if that's needed)
+- Ruohua
+  - Not uniformity with software engineering practices like naming conventions 
+- Avery
+  - Learning curve stalled progress a bit
+  - Repeating functions between different sub-teams 
+- Punit
+  - We should take Wednesday as compulsory working day and try to present    
+- Aung
+  - We tend to underestimate the time needed for tasks 
+- Hanna
+  - We tend to underestimate the effort needed for tasks
+
+## Learned
+- Murph
+  - Absences impact the team a bit more than anticipated - going forward we can be wary of this and have contingency plans for members who are unable to workHow to use GitHub projects and issues
+- Zhiyuan
+  - PySide, GUI
+- Ruohua
+  - VTK in Python 
+- Avery
+  - Need to spend more hours outside working days for learning
+  - Talking to other sub-teams is important
+- Punit
+  -  Docker
+- Aung
+  - Implementing design patterns in Python
+- Hanna
+  - Design GUI in Python
+  - Need to spend time learning outside of working days  
+
+## What we accomplished
+- Interactive GUI for Opening, New project and Segmentation pages
+  
+- Segmentation and 3D visualisation of CT images with 3 views combined
+  
+- Software documentation
+  
+- Backend framework with state pattern
+
+## Action items
+- [ ] Learn individually outside of working days, but work together during working days
+- [ ] Find a better way to log and action feedback
+- [ ] Mention the collaboration with relevant sub-teams in the acceptance criteria
+- [ ] Using planning poker for effort estimation over linear estimation to improve accuracy
