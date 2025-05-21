@@ -690,6 +690,74 @@ Attendance: whole team
   - worst part: the learning curve for PySide
   - concerns: none
 
+# 21/05
 
+## Capacity check-in (out of 10)
 
+- Ruohua: 6, 2 deadlines
+- Zhiyuan: 5/6, no deadlines
+- Murphy: 7, a lot of deadlines
+- Hanna: 5, 2 deadlines
+- Avery: 5, exams prep
+- Punit: 7/8, no urgent deadlines
+- Aung: 5, 1 deadline
 
+## Stand-up
+- Aung
+  - what I did: worked with Zhiyuan to fix the class diagram, learned about the click event in the GUI
+  - what I will do: implement the click event in the GUI
+  - blocker: none
+- Punit
+  - what I did: worked on Docker (it is working for segmentation part)
+  - what I will do: working on the GUI part with Docker
+  - blocker: none
+- Avery
+  - what I did: looked at what Ruohua worked
+  - what I will do: finishing the VTK visualization (doing the layout in 3D Slicer fashion)
+  - blocker: none
+- Murph
+  - what I did: caught up with the GUI team, learning PySide, setting up the framework for the GUI team
+  - what I will do: continue designing the GUI and linking it with the backend
+  - blocker: designing the GUI in the designer tool
+- Zhiyuan
+  - what I did: worked on the class diagram with Aung, worked on some functions in the backend
+  - what I will do: making the homepage working
+  - blocker: none
+- Ruohua
+  - what I did: worked on the 3D rendering and segmentation
+  - what I will do: finishing the VTK visualization
+  - blocker: none
+- Hanna
+  - what I did: worked on the GUI design and PySide
+  - what I will do: completing the GUI for Import feature
+  - blocker: learning curve for PySide
+  
+## End-of-Day Reflections
+- Murph
+  - best part: tangible output
+  - wort part: project management
+  - concerns: none
+- Avery
+  - best part: tangible output and accurate effort estimation
+  - wort part: learning curve for VTK
+  - concerns: the workload is much higher than expected
+- Ruohua
+  - best part: combined 3 views in the segmentation part
+  - wort part: not able to finish the mask
+  - concerns: none
+- Zhiyuan
+  - best part: interactive page working
+  - worst part: none
+  - concerns: learning PySide
+- Aung
+  - best part: the buttons are working
+  - worst part: none
+  - concerns: studying the MVC architecture
+- Hanna
+  - best part: working GUI, Aung not having the worst part
+  - wort part: layout in PySide designer 
+  - concerns: making the application look good takes more time than expected
+- Punit
+  - best part: creating a feedback template, getting things done
+  - wort part: discusisng the way we create an issue about the agenda item
+  - concerns: none
