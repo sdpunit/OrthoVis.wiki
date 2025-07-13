@@ -538,4 +538,22 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
 | Define and prioritize realistic milestones for the project | Team | 
 | Clarify and adapt the axis-finding algorithm (from Matlab to Python) | Segmentation Team?  | 
 
+# 22/05
+**Location**: Online - Teams
+**Attendance**: Joe, Catherine, Aung, Murph, Punit, Zhiyuan, Hanna, Avery, Ruohua
+
+## Agenda
+
+## Discussion points
+- Murph and Hanna showed the progress on the GUI (Opening page, New project page, and Segmentation page)
+  - Joe: The GUI is looking good, we can modernize the design later
+  - Joe: We would like to keep editing the project after created, like adding more description or imports
+  -
+- Avery showed the segmentation progress (the 3 combined views)
+  - Joe: The cross is good, to show the position where we are viewing
+  - Joe: Where is the next step of viewing?
+- Catherine's feedback: It looks nice, clean and easy to use, so that's very good
+
+## Action items
+
 Go back to [Top ⬆️](#table-of-contents)

@@ -761,3 +761,13 @@ Attendance: whole team
   - best part: creating a feedback template, getting things done
   - wort part: discusisng the way we create an issue about the agenda item
   - concerns: none
+
+# 10/07
+**Location:** Zoom
+**Attendees:** Hanna, Aung, Punit, Avery, Murph
+**Absence:** Ruohua, Zhiyuan
+
+## Discussion Points
+- The team checked in on current situations of each member, including their availability and workload, how they are feeling about the project, and next steps for the project in the coming semester
+- The team agreed to start wrapping up any remaining tasks from last sprint and prepare for the next sprint
+- The team decided to have a check-in meeting on Monday to check the progress of the project and plan for the next sprint
