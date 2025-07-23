@@ -771,3 +771,35 @@ Attendance: whole team
 - The team checked in on current situations of each member, including their availability and workload, how they are feeling about the project, and next steps for the project in the coming semester
 - The team agreed to start wrapping up any remaining tasks from last sprint and prepare for the next sprint
 - The team decided to have a check-in meeting on Monday to check the progress of the project and plan for the next sprint
+
+# 23/07
+**Location:** HIVE
+**Attendees:** Hanna, Aung, Punit, Avery, Murph, Zhiyuan, Ruohua (online)
+
+## Discussion Points
+- Checked in with everyone about their current situation, availability, and workload
+- Discussed the current status of the project and what needs to be done in the coming sprint
+- Getting to know the new tutor (notes taken)
+
+## End-of-Day Reflections
+- Murph
+  - best part: building relationship with the new tutor
+  - worst part: missing half of the team, difficult to make decisions
+  - concerns: catch-up work to do outside of the working day
+
+- Aung
+  - best part: figured out the structure of an OrthoVis project
+  - worst part: longer meeting than expected
+  - concerns: the workload might be higher than expected   
+
+- Zhiyuan
+  - best part: got the basic backend code for data import
+  - worst part: having problem with loading CT/fluoro into Python
+  - concerns: storage of the data
+
+- Hanna
+  - best part: figured out the structure of an OrthoVis project and created some PBIs for the sprint
+  - worst part: missing half of the team, difficult to make decisions
+  - concerns: a bit behind for this sprint, need to catch up
+
+
