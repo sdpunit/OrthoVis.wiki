@@ -84,3 +84,4 @@ Done with the team. Document it in [Sprint-Retrospective](Sprint-Retrospective).
 9. **Conflict Resolution:** In case of different opinions, must be resolved with the rest of the team by voting
 10. **Constructive Criticism:** Give constructive criticism. Rather than saying “this is bad”, say “this is bad because of this, and I think you can improve it by doing this”.
 11. **Ask before deciding** If you are doing something that affects everyone, please ask the rest of the team before doing it.
+12. **All disagreements stay within team**, try to resolve everything before going to the second person.
