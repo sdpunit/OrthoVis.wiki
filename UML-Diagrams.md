@@ -1,8 +1,3 @@
-### Table of Contents
-
-- [Sprint 1 - brainstorming](#sprint-1)
-- [Sprint 2 - currently in use](#sprint-2)
-
 ## Sprint 1
 
 [UML Use Case and Class diagrams](https://lucid.app/lucidchart/037bac59-0045-4843-be12-1aaec7e7fba6/edit?invitationId=inv_70728d00-e693-41dc-8436-5b0ad410d909)
