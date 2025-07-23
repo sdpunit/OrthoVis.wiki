@@ -321,9 +321,18 @@
 |Update the feedback log to streamline the process |Team |
 |Update the rigk log |Team |
 
+# 23/07
 
-
-
+- Need to have a balance between adding values to clients, getting good grades, and learning new things
+- Attendance will be checked every week and need to let the tutor know if you are not able to attend the work day
+- It's good to have all the documents like risk registries, feedback logs, etc. and also to use just one platform to keep everything organized
+- All discussions should be inclusive
+- Expectations from tutor:
+  - Meetings have an agend and purpose
+  - Show evidence of work done
+  - Team sensibly pick useful stuff from Agile and other models 
+- Team should have a stakeholder matrix to have a clear understanding of who the stakeholders are and what their roles are
+- Don't hold back if you have value-adding ideas
 
 
 
