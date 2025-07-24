@@ -13,6 +13,8 @@
   - [Week 10](#0805)
   - [Week 11](#1505)
   - [Week 12](#2205)
+- Sprint 4
+  - [Week 1](#2407)
 
  ***
 <details><summary><strong> Meeting Template </strong></summary>
@@ -554,6 +556,30 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
   - Joe: Where is the next step of viewing?
 - Catherine's feedback: It looks nice, clean and easy to use, so that's very good
 
-## Action items
+
+# 24/07
+**Location**: Online - Teams
+
+**Attendance**: Joe, Catherine, Aung, Murph, Ruohua, Zhiyuan, Hanna, Avery
+
+**Absence**: Punit (exam)
+
+## Agenda
+- Project updates and goals for the sprint
+  - Saving project data, imports and metadata -> titles, descriptions, timestamps
+  - Bringing the UI together -> segmentation pipeline updates
+- Goals for the semester ahead -> revisiting the MVP for end of year
+  - We should be able to get started on calibration shortly after finalising importing and data saving
+
+## Discussion points
+- Joe expressed optimism about the project, especially with Mark now available to support the team.
+- Mark mentioned he has already rewritten the 3D translation and rotation code in Python using PyQt and Matplotlib, which the team can now use.
+- Mark also noted the importance of resolving cross-platform mouse tracking, which remains a technical challenge.
+- Joe emphasized that integrating this functionality will require significant development effort.
+- Murph outlined the current sprint goals:
+  - Focus on the segmentation pipeline
+  - Clarify the project structure
+  - Implement data importing
+- Avery reported strong progress: segmentation using 3D Slicer is functioning well and completes in under 5 minutes.
 
 Go back to [Top ⬆️](#table-of-contents)
