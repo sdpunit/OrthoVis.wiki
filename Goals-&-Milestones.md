@@ -70,10 +70,12 @@ Sprint 2 focuses on developing the higher-level design of our software, aligning
     - Develop renderers in 3 split views (axial, coronal, sagittal)
 
 # Sprint 3
-* description
+Sprint 3 aims to refine and finalise the back-end framework of our application, as well as starting to build the skeleton framework for the first part of the GUI. As the application is linear in its operation, the team will focus on initial developments of the beginning parts of the application... start up, project creation, segmentation. The segmentation team will also work on creating visualisations using the VTK library.
 
 ## Sprint Deliverables
-* fill in
+1. Complete back-end project design including UML diagrams
+2. Produce initial interactive VTK visualisation for raw and segmented CT
+3. Finish skeleton framework for first 3 GUI pages -> Welcome, project setup and segmentation
 
 # Sprint 4
 Sprint 4 focuses on completing the pipeline of the first part of the application. After this sprint, we should be able to start the application, create a new project (or open an existing one), import CT data, and segment the raw CT. After this sprint we want to move forward from project setup and segmentation and further modules of the application.
