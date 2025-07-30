@@ -805,4 +805,64 @@ Attendance: whole team
   - worst part: missing half of the team, difficult to make decisions
   - concerns: a bit behind for this sprint, need to catch up
 
+# 30/07
+**Location:** HIVE
 
+## Capacity check-in (out of 10)
+- Punit, Murph: 10
+- Hanna, Ruohua: 8
+- Aung: 6.5
+- Zhiyuan, Avery: 7
+
+## Stand-up
+- Punit
+  - what I did: nothing much, just catching up with the team and busy with exams
+  - what I will do: discuss the project direction with the team
+  - blocker: unsurity about the sprint and the outcome
+- Murph
+  - what I did: sprint planning, PBI creation
+  - what I will do: clean up the UI, make sure the NavBar is working, helping Avery with VTK
+  - blocker: didn't have much progress last week
+- Aung
+  - what I did: metadata and folder structure for the project
+  - what I will do: finalize the folder structure, work on the backend with Zhiyuan
+  - blocker: not understanding segmentation process
+- Zhiyuan
+  - what I did: worked on the backend, folder structure, successfully imported CT and fluoroscopy data
+  - what I will do: work on the backend
+  - blocker: having an exam
+- Ruohua
+  - what I did: nothing much because of medical reason
+  - what I will do: catching up with the team, working on the segmentation with Avery
+  - blocker: none
+- Avery
+  - what I did: nothing much because of exams
+  - what I will do: work on segmentation interface with Ruohua and discuess with GUI team
+  - blocker: none
+
+## Tutor Meeting Debrief
+  
+- New risks realized: 
+  - there could be unknown expectations from the tutor
+  - non-value adding tasks may consume more time than value adding tasks
+- Stakeholder matrix
+    - Mark (client): high influence, low interest
+    - Joe, Catherine (clients): high influence, high interest
+    - Peter (tutor): high influence, high interest
+    - Alex, Penny (course convener): medium influence, low interest
+    - Team members: high influence, high interest
+  
+## Sprint Planning
+- Pipeline from data import to segmentation
+  - saving files and creating project
+  - getting the actual 3D visualization from VTK to GUI
+  - getting the GUI working properly
+- Research on Calibration
+
+## Agenda Items
+- Hanna: navigation bar, segmentation page
+- Avery: visualize the mask on top of CT and integration with the GUI
+- Aung: merge backend code with Zhiyuan's, display the VTK segmentation result in the GUI
+- Zhiyuan: Import and Save buttons, 
+- Murph: navigation through all pages, file system
+- Ruohua: mouse listener in the 3D visualization
