@@ -7,8 +7,9 @@
 - [Sprint 2](#sprint-2)
     - [Sprint Deliverables](#sprint-deliverables-1)
 - [Sprint 3](#sprint-3)
-- [Sprint 4](#sprint-4)
     - [Sprint Deliverables](#sprint-deliverables-2)
+- [Sprint 4](#sprint-4)
+    - [Sprint Deliverables](#sprint-deliverables-3)
 - [Sprint 5](#sprint-5)
 - [Sprint 6](#sprint-6)
 
@@ -69,6 +70,10 @@ Sprint 2 focuses on developing the higher-level design of our software, aligning
     - Develop renderers in 3 split views (axial, coronal, sagittal)
 
 # Sprint 3
+* description
+
+## Sprint Deliverables
+* fill in
 
 # Sprint 4
 Sprint 4 focuses on completing the pipeline of the first part of the application. After this sprint, we should be able to start the application, create a new project (or open an existing one), import CT data, and segment the raw CT. After this sprint we want to move forward from project setup and segmentation and further modules of the application.
