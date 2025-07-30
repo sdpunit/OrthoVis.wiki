@@ -1,12 +1,13 @@
-### Stakeholder Matrix
+## Stakeholder Matrix
 <img width="792" height="795" alt="image" src="https://github.com/user-attachments/assets/db17faae-3c7e-4460-9d9a-b62080603212" />
 
 Joe and Catherine - Clients  
 Peter - Tutor for Sem 2  
 Mark - Person who created OrthoVis 1.0
 
-This log captures stakeholder, user, and team feedback, documenting concerns, suggestions, and improvements over time. It ensures continuous improvement, alignment with stakeholder needs, and enhancement of project outcomes.
 ***
+This log captures stakeholder, user, and team feedback, documenting concerns, suggestions, and improvements over time. It ensures continuous improvement, alignment with stakeholder needs, and enhancement of project outcomes.
+
 ### Feedback Log Register 
 | Feedback Received | Provided By | Date Provided | Action Required | Action Items | Status | 
 | --- | --- | --- | --- | --- | --- |
