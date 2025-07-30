@@ -70,6 +70,13 @@ Sprint 2 focuses on developing the higher-level design of our software, aligning
 # Sprint 3
 
 # Sprint 4
+Sprint 4 focuses on completing the pipeline of the first part of the application. After this sprint, we should be able to start the application, create a new project (or open an existing one), import CT data, and segment the raw CT. After this sprint we want to move forward from project setup and segmentation and further modules of the application.
+
+## Sprint Deliverables
+1. Integrate VTK 3D CT visualisation into current GUI
+2. Create project, save project, and open existing projects
+3. Save a segmented CT to a project
+4. Undertaking and delivery of a body of research regarding the way forward with fluoroscopy calibration for next sprint
 
 # Sprint 5
 
