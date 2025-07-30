@@ -6,7 +6,8 @@ Peter - Tutor for Sem 2
 Mark - Person who created OrthoVis 1.0
 
 ***
-## Feedback Log Register 
+## Feedback Log Register (**Pre-Sprint 3 Artifact**)
+*Comment: We have moved transferred from this manual feedback logging system on Wiki to a actioning feedback tasks as a PBI.*
 This log captures stakeholder, user, and team feedback, documenting concerns, suggestions, and improvements over time. It ensures continuous improvement, alignment with stakeholder needs, and enhancement of project outcomes.
 
 | Feedback Received | Provided By | Date Provided | Action Required | Action Items | Status | 
