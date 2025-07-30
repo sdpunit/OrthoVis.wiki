@@ -33,8 +33,8 @@ The OrthoVis 2.0 2025 Student team defines the Minimum Viable Product (MVP), whi
 
 # Milestone 1
 
-1. Workflow protocol established ✅
-2. Feature requirements ✅
+1. Workflow protocol established
+2. Feature requirements
 3. CT segmentation (proof-of-concept) 
 4. GUI prototype implementation 
 5. Functional GUI implementation
