@@ -13,6 +13,7 @@
   - [Week 12](#2105)
 - Sprint 4
   - [Week 1](#2307)
+  - [Week 2](#3007)
 
 ***
 <details><summary><strong> Meeting Template </strong></summary>
@@ -334,6 +335,23 @@
   - Team sensibly pick useful stuff from Agile and other models 
 - Team should have a stakeholder matrix to have a clear understanding of who the stakeholders are and what their roles are
 - Don't hold back if you have value-adding ideas
+
+# 30/07
+
+- Stakeholder matrix: interest in the project and influence on the project
+- Murph expressed the confusion about doing the Sprint Grade Case at the end of the semester
+- Peter suggest to have Sprint Grade Case at the end of each sprint, so that the team can reflect on the sprint and improve the process
+- Peter has prepared a Team Self-Assessment form for the team to fill out at the end of each sprint, which will be used to assess the team performance and individual contributions
+- Peter: the average grade for Techlauncher teams is 70 and HD is flagged as exceptional, so if the team falls a bit down to high D, it is still a good grade and don't get disappointed
+- Punit: what could we do if we aim for HD?
+- Peter: we need to discuss what you are doing that are not quite well and fix them, try to make an exhaustive list of evidence of your work
+- Peter: get evidence for stakeholder engagement, like meeting minutes, emails, questionaires, etc. because it is one of the criteria, accounting for ~15-20% of the grade
+- Peter: you can use AI Tools as long as you declare it in the documentation
+- Murph showed the new work-day protocol, sprint backlog, and sprint tasks
+- Peter: it's good to have a work-day protocol, because it shows team's organization and planning
+- Peter: make sure to have all evidence available in the documentation so that in the marking process, the markers can easily find the evidence
+- Peter: thingking of how to handle non-value adding tasks
+- Peter asked for the evidence of our innovation => team has documented the tech research and the decision log
 
 
 
