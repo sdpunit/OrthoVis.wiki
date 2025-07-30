@@ -1,28 +1,29 @@
 ### Table of Contents
-- [Weekly Work-Day Protocol](#wednesday-work-day-protocol)
+- [Wednesday Work-Day Protocol](#wednesday-work-day-protocol)
   - [Capacity Check-in](#capacity-check-in)
   - [Standup Meeting](#standup-meeting)
-  - [End of Day - Team Reflection](#end-of-day-team-reflection)
-- [Sprint Instructions](#sprint-instructions)
-    - [Sprint Planning](#sprint-planning-instructions)
-    - [Sprint Review](#sprint-review-instructions)
-    - [Sprint Retrospective](#sprint-retrospective-instructions)
-- [Boundaries](#team-boundaries)
+  - [End of Day - Team Reflection:](#end-of-day---team-reflection)
+- [Scrum Instructions](#scrum-instructions)
+  - [Sprint Planning Instructions](#sprint-planning-instructions)
+  - [Sprint Review Instructions](#sprint-review-instructions)
+  - [Sprint Retrospective Instructions](#sprint-retrospective-instructions)
+- [Team Boundaries](#team-boundaries)
 
 
 # Wednesday Work-Day Protocol
 
-1. **9:30am** → Scrum meeting (40 minutes)
+1. **9:30am** → Scrum meeting (1 hour)
     - 10 mins - [Capacity check-in](#capacity-check-in) 
     - 15 mins - [Standup](#standup-meeting)  (Document the standup [here](Scrum-Meetings))
-2. **10:15am** → Meeting with Erika ([Document](Tutor-Meetings) any action items/feedback)
-3. **11am** → Break/Lunch/Classes
-4. **1:45pm** → Work on backlog items. Follow the Procedures and Templates.
-5. **5:45pm** → Create next [Client Meeting Agenda](Client-Meetings). 
+2. **10:30am** → Meeting with tutor ([Document](Tutor-Meetings) any action items/feedback)
+3. **11:30am** → Debrief
+4. **12am** → Break/Lunch/Classes
+5. **1:45pm** → Work on backlog items. Follow the Procedures and Templates.
+6. **5:45pm** → Create next [Client Meeting Agenda](Client-Meetings). 
     - Send to clients detailed updates (progress and challenges) (Murph)
     - Create [Next scrum tasks](Scrum-Meetings). Log progress, challenges for today.
-6. **6:10pm** → [Team reflection](#end-of-day-team-reflection)
-7. **6:20pm** → HOME!!
+7. **6:10pm** → [Team reflection](#end-of-day-team-reflection)
+8. **6:20pm** → HOME!!
 
 ## Capacity Check-in
 - How are you feeling today (rate your capacity out of 10)?
