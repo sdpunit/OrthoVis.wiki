@@ -6,8 +6,8 @@ Peter - Tutor for Sem 2
 Mark - Developer of OrthoVis 1.0
 
 ***
-## Feedback Log Register (**Pre-Sprint 3 Artifact**)
-*NOTE: We have moved transferred from this manual feedback logging system on Wiki to a actioning feedback tasks as a PBI.*
+## Feedback Log Register (**Pre-Sprint-3 Artifact**)
+**NOTE: To streamline the team's internal documentation process, we decided to move away from this manual feedback-logging system on Wiki from sprint 3 onwards. Starting from sprint 4, we are converting feedback into action items in our product backlog.**
 
 This log captures stakeholder, user, and team feedback, documenting concerns, suggestions, and improvements over time. It ensures continuous improvement, alignment with stakeholder needs, and enhancement of project outcomes.
 
