@@ -3,7 +3,7 @@
 
 Joe and Catherine - Clients  
 Peter - Tutor for Sem 2  
-Mark - Person who created OrthoVis 1.0
+Mark - Developer of OrthoVis 1.0
 
 ***
 ## Feedback Log Register (**Pre-Sprint 3 Artifact**)
