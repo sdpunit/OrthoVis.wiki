@@ -8,6 +8,7 @@
     - [Sprint Deliverables](#sprint-deliverables-1)
 - [Sprint 3](#sprint-3)
 - [Sprint 4](#sprint-4)
+    - [Sprint Deliverables](#sprint-deliverables-2)
 - [Sprint 5](#sprint-5)
 - [Sprint 6](#sprint-6)
 
