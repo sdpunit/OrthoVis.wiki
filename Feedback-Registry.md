@@ -1,5 +1,6 @@
 ## Feedback Registry 
-(**Pre-Sprint-3 Artifact**)
+(*Archived after Sprint 3**)
+
 **NOTE: To streamline the team's internal documentation process, we decided to move away from this manual feedback-logging system on Wiki from sprint 3 onwards. Starting from sprint 4, we are directly converting feedback into action items in our product backlog. This decision is logged in the registry [here](https://github.com/sdpunit/OrthoVis/wiki/Decision-Registry).**
 
 This log captures stakeholder, user, and team feedback, documenting concerns, suggestions, and improvements over time. It ensures continuous improvement, alignment with stakeholder needs, and enhancement of project outcomes.
