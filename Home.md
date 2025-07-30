@@ -27,7 +27,9 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
   - [Risk Registry](Risk-Registry) - To determine the risks of the project and how to mitigate them.
 
-  - [Stakeholder Matrix and Feedback Log](Stakeholder-Matrix-and-Feedback-Registry) - Analysis of Influence and Interest of different stakeholders and keeping track of any feedback received that need to be actioned.
+  - [Stakeholder Matrix and Feedback Log](Stakeholder-Matrix) - Analysis of Influence and Interest of different stakeholders. 
+
+  - [Feedback Registry (Archived after Sprint 3)](Feedback-Registry) - Keeping track of any feedback received that need to be actioned.
 
 ***
 
