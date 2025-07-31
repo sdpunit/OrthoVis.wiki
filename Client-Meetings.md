@@ -614,11 +614,12 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
 - Punit asks how to divide workload among team. Mark suggests that at most 1-2 people work on calibration, while the rest of the team work on other modules. 
 
 ## Action items
-|Action |Responsible |Due Date |
-|Research on fluoro calibration | Everyone | 06/08 |
-| Add feature to manually add/remove pixels to mask | Avery, Ruohua | 06/08 |
+| Action | Responsible | Due Date |
+|-------| ------------ | -------- |
+| Research on fluoro calibration | Everyone | 06/08 |
+| Add feature to manually add/remove pixels to mask | Segmentation team | 06/08 |
 | Run auto-segmentation on Joe's hip scans | Avery | 06/08 |
-| Backend integration with segmentation | Avery, Zhiyuan | 06/08 | 
+| Backend integration with segmentation | Backend and Segmentation team | 06/08 | 
 
 
 Go back to [Top ⬆️](#table-of-contents)
