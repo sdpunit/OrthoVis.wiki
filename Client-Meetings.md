@@ -582,4 +582,34 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
   - Implement data importing
 - Avery reported strong progress: segmentation using 3D Slicer is functioning well and completes in under 5 minutes.
 
+# 31/07
+**Location**: HIVE
+
+**Attendance**: Joe, Catherine, Aung, Murph, Ruohua, Zhiyuan, Avery, Mark (joined online via Teams)
+
+**Absence**: Hanna (sick)
+
+## Agenda
+- GUI demonstration, with a focus on the file system: project creation, adding a name/description, data import and saving. 
+- Research on fluoroscopy calibration 
+- Updates from the segmentation team: visualising the segmented masks on top of original CT scans, and progress in backend integration. 
+
+## Discussion points
+- Murph outlined the current sprint goals:
+  - Delivering a running pipeline from data importation to visualisation of segmented masks from the GUI. 
+  - Integration of backend with segmentation and GUI. 
+  - Starting research on fluoroscopy calibration.
+- GUI team:
+  - Murph presents the GUI, walks through the creating a project and saving a project.
+  - Mark approves of the front-end pages' aesthetic; Murph confirms that the look will continually be modernised in later iterations. 
+- Backend team:
+  - Aung asks where metadata is stored in CT files. Joe and Mark reply that there are Python packages that handle reading of metadata. 
+  - Aung asks if CT files and folders are structured similar to the test data we are given, i.e. 1 CT slice per DICOM file. Joe notes that file format of CT files is different for every sample: e.g. could be 1 CT slice per DICOM file, or as 1 .mha file. Joe confirms that it is up to user to identify correct files and folders for every import. 
+- Segmentation team:
+  - Avery and Ruohua report recent progress of visualising segmentation masks on top of original CT slices. Mark thinks this is sufficient to move on to calibration, and that the translucency of segmentations is a good to check if they align well with CT. 
+  - Avery asks if toggle on/off buttons and 3D rendering of slices is needed or a nice-to-have. Joe and Mark say that they are not necessary for visualisation of segmentation masks. 
+  - Joe and Mark advise that the feature to manually remove and add pixels to segmentation masks is a nice-to-have. 
+  - Joe will send a hip scan to test the reliability of auto-segmentation.
+- Punit asks how to divide workload among team. Mark suggests that at most 1-2 people work on calibration, while the rest of the team work on other modules. 
+
 Go back to [Top ⬆️](#table-of-contents)
