@@ -602,7 +602,7 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
   - Starting research on fluoroscopy calibration.
 - GUI team:
   - Murph presents the GUI, walks through the creating a project and saving a project.
-  - Mark approves of the front-end pages' aesthetic; Murph confirms that the look will continually be modernised in later iterations. 
+  - Mark approves of the GUI aesthetic; Murph confirms that the look will continually be modernised in later iterations. 
 - Backend team:
   - Aung asks where metadata is stored in CT files. Joe and Mark reply that there are Python packages that handle reading of metadata. 
   - Aung asks if CT files and folders are structured similar to the test data we are given, i.e. 1 CT slice per DICOM file. Joe notes that file format of CT files is different for every sample: e.g. could be 1 CT slice per DICOM file, or as 1 .mha file. Joe confirms that it is up to user to identify correct files and folders for every import. 
