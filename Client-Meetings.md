@@ -618,7 +618,7 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
 |Research on fluoro calibration | Everyone | 06/08 |
 | Add feature to manually add/remove pixels to mask | Avery, Ruohua | 06/08 |
 | Run auto-segmentation on Joe's hip scans | Avery | 06/08 |
-| Backend integration with segmentation |  | Avery, Zhiyuan |
+| Backend integration with segmentation | Avery, Zhiyuan | 06/08 | 
 
 
 Go back to [Top ⬆️](#table-of-contents)
