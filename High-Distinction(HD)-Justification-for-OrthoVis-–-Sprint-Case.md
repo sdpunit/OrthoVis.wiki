@@ -1,5 +1,3 @@
-# High Distinction(HD) Justification for OrthoVis – Sprint Case
-
 ## Stakeholder Engagement (20%)
 
 We have demonstrated **proactive engagement** with our key stakeholders throughout the sprint. This includes:
