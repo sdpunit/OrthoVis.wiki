@@ -10,6 +10,7 @@ We have demonstrated **proactive engagement** with our key stakeholders througho
 ## Planning and Organisation (20%)
 
 Our team has conducted **well-considered and strategic planning** by:
+- Planning sprints keeping the big picture in mind and aligning it with our milestones to ensure we are on track ([Sprint Planning](Goals-&-Milestones)).
 - Creating and regularly updating a detailed **Sprint Backlog** with clear estimates, priorities, and responsibilities ([Sprint Board](https://github.com/users/sdpunit/projects/3)).
 - Proactively monitoring progress, risks, and responsibilities with **issue tracking, risk logs, and burndown charts** ([Risk Register](https://github.com/sdpunit/OrthoVis/wiki/Risk-Registry)).
 - Conducting weekly Check-ins, stand-ups, end of day reflections and sprint retrospectives to refine our planning and estimation practices ([Weekly Standup and Reflections](Scrum-Meetings#3007), [Sprint Retrospectives](Sprint-Retrospective#Sprint3)).
