@@ -18,14 +18,14 @@ Our team has conducted **well-considered and strategic planning** by:
 ## Execution and Quality (40%)
 
 Tasks are executed with **exceptional quality** and completed on time or with clear justification by:
-- Adhering to **stringent code review and testing standards** ([Pull Requests](https://github.com/sdpunit/OrthoVis/pulls?q=is%3Apr+is%3Aclosed)), ensuring all features and fixes are peer-reviewed and pass CI/CD checks ([CI Actions](https://github.com/sdpunit/OrthoVis/actions)).
-- Delivering features and documentation that provide **exceptional value to stakeholders** ([Release Notes](https://github.com/sdpunit/OrthoVis/releases/tag/v1.0.0)), with steady progress visible in our sprint board ([Sprint Board](https://github.com/sdpunit/OrthoVis/projects/1)).
-- **Adapting effectively** to unforeseen issues, with quick pivots and transparent communication ([Incident Log](https://github.com/sdpunit/OrthoVis/issues/5)).
+- Adhering to **stringent coding and testing practices** ([Rules](Software-Engineering-Practices-we-use)).
+- Completing modules in timely manner, in track with our goals and milestones discussed with our clients ([Goals and Milestones](Goals-&-Milestones)), with steady progress visible in our sprint board ([Sprint Board](https://github.com/sdpunit/OrthoVis/projects/1)).
+- **Adapting effectively** to feedback, and reflections items, but turning them into action items and writing them in feedback log ([Feedback](https://github.com/users/sdpunit/projects/3/views/13)).
 
 ## Reflection and Improvement (20%)
 
 Our team engages in **insightful and critical reflection** by:
 - Proactively seeking feedback from stakeholders and team members, using it to drive meaningful improvements ([Feedback Issues](https://github.com/sdpunit/OrthoVis/issues?q=label%3Afeedback)).
 - Incorporating lessons learned into our workflow, which is documented in our retrospectives ([Retrospective Notes](https://github.com/sdpunit/OrthoVis/issues/4)).
-- Demonstrating **continuous improvement** in team practices, as shown by evolving workflow documentation ([Team Practices](https://github.com/sdpunit/OrthoVis/wiki/Team-Practices)) and improved sprint outcomes.
+- Demonstrating **continuous improvement** in team practices, as shown by evolving workflow documentation ([Team Practices](https://github.com/users/sdpunit/projects/3/views/13)) and improved sprint outcomes.
 
