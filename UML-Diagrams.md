@@ -9,3 +9,7 @@
 ## Sprint 3
 
 [UML Use Case and Class diagrams](https://lucid.app/lucidchart/297bf947-eca2-4459-8e70-0262dcae93a1/edit?invitationId=inv_58a29dad-7863-493a-ba12-6327a35f797e)
+
+## Sprint 4
+
+[UML Use Case and Class diagrams](https://lucid.app/lucidchart/216a9558-f397-4dc1-baa7-46bba46d9df9/edit?viewport_loc=-2247%2C-39%2C3836%2C1695%2C0_0&invitationId=inv_1fc24b88-6df7-44f0-b399-c4629b91a0d4)
