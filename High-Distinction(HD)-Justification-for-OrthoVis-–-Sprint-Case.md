@@ -29,7 +29,7 @@ Tasks are executed with **exceptional quality** and completed on time or with cl
 - Modular structure of feature implementations within the [Dev](https://github.com/sdpunit/OrthoVis/tree/Dev) branch: when implementing features, each subteam implements their module in a separate folder. This allows each subteam to save their work in an exclusive space, without the confusion that may otherwise come with 3 subteams working concurrently. 
 - Standard version control within Dev branch, where [merge requests and pull requests](https://github.com/sdpunit/OrthoVis/pulls?q=is%3Apr+is%3Aclosed) are lodged before changes are incorporated across subteams. 
 - Integration across modules is implemented and validated using [`test.py`](https://github.com/sdpunit/OrthoVis/blob/Dev/test.py). 
-- A [`README`](https://github.com/sdpunit/OrthoVis/blob/Dev/README.md) is written for instructions for any potential user to run our software locally, aligning with our stakeholders' vision that the OrthoVis should be platform-agnostic. 
+- [`README`](https://github.com/sdpunit/OrthoVis/blob/Dev/README.md) instructions are prepared for any potential user wishing to run our software locally. This aligns with our stakeholders' vision that OrthoVis should be platform-agnostic for users. 
 
 
 ## Reflection and Improvement (20%)
