@@ -27,8 +27,9 @@ Tasks are executed with **exceptional quality** and completed on time or with cl
 - Standardised templates for feedback and PBI streamline our workflow, as seen in how our PBIs are logged in our [sprint board](https://github.com/users/sdpunit/projects/3). This includes acceptance criteria (implementation method, and expected outputs) and label fields for each PBI relating each to sprint deliverables, milestones, due date, assignees, priority, other descriptive labels (e.g. actioning on feedback, feature enhancement, bug). 
 - Creation of two branches ([main](https://github.com/sdpunit/OrthoVis/tree/main) and [Dev](https://github.com/sdpunit/OrthoVis/tree/Dev)), where any work in progress is pushed onto the Dev branch, while finalised code is pushed into the main branch, after approval of all team members. 
 - Modular structure of feature implementations within the [Dev](https://github.com/sdpunit/OrthoVis/tree/Dev) branch: when implementing features, each subteam implements their module in a separate folder. This allows each subteam to save their work in an exclusive space, without the confusion that may otherwise come with 3 subteams working concurrently. 
-- Standard version control within Dev branch, where merge requests and pull requests are lodged before changes are incorporated across subteams. 
+- Standard version control within Dev branch, where [merge requests and pull requests](https://github.com/sdpunit/OrthoVis/pulls?q=is%3Apr+is%3Aclosed) are lodged before changes are incorporated across subteams. 
 - Integration across modules is implemented and validated using [`test.py`](https://github.com/sdpunit/OrthoVis/blob/Dev/test.py). 
+- A [`README`](https://github.com/sdpunit/OrthoVis/blob/Dev/README.md) is written for instructions for any potential user to run our software locally, aligning with our stakeholders' vision that the OrthoVis should be platform-agnostic. 
 
 
 ## Reflection and Improvement (20%)
