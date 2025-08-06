@@ -17,7 +17,7 @@
     - 15 mins - [Standup](#standup-meeting)  (Document the standup [here](Scrum-Meetings))
 2. **10:30am** → Meeting with tutor ([Document](Tutor-Meetings) any action items/feedback)
 3. **11:30am** → Debrief
-4. **12am** → Break/Lunch/Classes
+4. **12pm** → Break/Lunch/Classes
 5. **1:45pm** → Work on backlog items. Follow the Procedures and Templates.
 6. **5:45pm** → Create next [Client Meeting Agenda](Client-Meetings). 
     - Send to clients detailed updates (progress and challenges) (Murph)
