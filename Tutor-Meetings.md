@@ -354,15 +354,15 @@
 - Peter asked for the evidence of our innovation => team has documented the tech research and the decision log
 
 
+# 06/08
 
-
-
-
-
-
-
-
-
+Agenda Items
+1. 20-25 minutes ->  Sprint Review
+2. 5 minutes ->  PollEverywhere
+3. 20 minutes ->   Setting up boundaries going forward
+   -> Murph is the spokesperson who speak for all of us
+   -> Setting Agenda for tutor meeting due to time constraints
+   -> Is there expectation to reply after-hours
 
 
 
