@@ -23,6 +23,12 @@ Our team has conducted **well-considered and strategic planning** by:
 Tasks are executed with **exceptional quality** and completed on time or with clear justification by:
 - Adhering to **stringent coding and testing practices** ([Rules](Software-Engineering-Practices-we-use)).
 - Completing modules in timely manner, in track with our goals and milestones discussed with our clients ([Goals and Milestones](Goals-&-Milestones)), with steady progress visible in our sprint board ([Sprint Board](https://github.com/sdpunit/OrthoVis/projects/1)).
+- Explicit definition of acceptance criteria for each PBI, with focus on proposed implementation methods and expected outputs that can be cross-validated by another team member before ticking task as completed. 
+- Standardised templates for feedback and PBI streamline our workflow. This includes acceptance criteria (implementation method, and expected outputs) and label fields for each PBI relating each to sprint deliverables, milestones, due date, assignees, priority, other descriptive labels (e.g. actioning on feedback, feature enhancement, bug). 
+- Creation of two branches (main and Dev), where any work in progress is pushed onto the Dev branch, while finalised code is pushed into the main branch, after approval of all team members. 
+- Modular structure of feature implementations within the Dev branch: when implementing features, each subteam implements their module in a separate folder. This allows each subteam to save their work in an exclusive space, without the confusion that may otherwise come with 3 subteams working concurrently. 
+- Standard version control within Dev branch, where merge requests and pull requests are lodged before changes are incorporated across subteams. 
+- Integration across modules is implemented with a `test.py`, ensuring a functional pipeline. 
 
 ## Reflection and Improvement (20%)
 
