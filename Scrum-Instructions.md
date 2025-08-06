@@ -63,6 +63,8 @@ Should be done with the clients (if possible)
 
 *Focus only on the results, not the process!*
 
+*As of Sprint 4, the team is also now sending an end-of-sprint form to Joe, Catherine and Mark to gather actionable feedback in a written format.*
+
 ## Sprint Retrospective Instructions
 
 Done with the team. Document it in [Sprint-Retrospective](Sprint-Retrospective).
