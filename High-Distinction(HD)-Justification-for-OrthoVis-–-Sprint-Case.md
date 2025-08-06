@@ -10,8 +10,11 @@ We have demonstrated **proactive engagement** with our key stakeholders througho
 ## Planning and Organisation (20%)
 
 Our team has conducted **well-considered and strategic planning** by:
-- Planning sprints keeping the big picture in mind and aligning it with our milestones to ensure we are on track ([Sprint Planning](Goals-&-Milestones)).
-- Creating and regularly updating a detailed **Sprint Backlog** with clear estimates, priorities, and responsibilities ([Sprint Board](https://github.com/users/sdpunit/projects/3)).
+- Havign a Decision Registry to record all decisions made, the justification and how it would impact the project ([Decision Registry](Decision-Registry))
+- Planning sprints at the beginning of every sprint, with clear guidelines on how to do sprint planning, to keep the big picture in mind and aligning it with our milestones to ensure we are on track ([Sprint Planning](Goals-&-Milestones)).
+- Creating and regularly updating a detailed **Sprint Backlog**, after each tutor and client meeting, with clear estimates, priorities, and responsibilities ([Sprint Board](https://github.com/users/sdpunit/projects/3)).
+- Creating a Stakeholder Matrix to have a clear understand of our stakeholders and their impact on the project ([Stakeholder Matrix](Stakeholder-Matrix))
+- Creating and following a Workday Protocol ([Wednesday Protocol](Scrum-Instructions#Wednesday-Work-Day-Protocol))
 - Proactively monitoring progress, risks, and responsibilities with **issue tracking, risk logs, and burndown charts** ([Risk Register](https://github.com/sdpunit/OrthoVis/wiki/Risk-Registry)).
 - Conducting weekly Check-ins, stand-ups, end of day reflections and sprint retrospectives to refine our planning and estimation practices ([Weekly Standup and Reflections](Scrum-Meetings#3007), [Sprint Retrospectives](Sprint-Retrospective#Sprint3)).
 
