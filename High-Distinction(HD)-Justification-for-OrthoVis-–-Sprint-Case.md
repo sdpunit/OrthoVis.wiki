@@ -20,12 +20,11 @@ Our team has conducted **well-considered and strategic planning** by:
 Tasks are executed with **exceptional quality** and completed on time or with clear justification by:
 - Adhering to **stringent coding and testing practices** ([Rules](Software-Engineering-Practices-we-use)).
 - Completing modules in timely manner, in track with our goals and milestones discussed with our clients ([Goals and Milestones](Goals-&-Milestones)), with steady progress visible in our sprint board ([Sprint Board](https://github.com/sdpunit/OrthoVis/projects/1)).
-- **Adapting effectively** to feedback, and reflections items, but turning them into action items and writing them in feedback log ([Feedback](https://github.com/users/sdpunit/projects/3/views/13)).
 
 ## Reflection and Improvement (20%)
 
 Our team engages in **insightful and critical reflection** by:
-- Proactively seeking feedback from stakeholders and team members, using it to drive meaningful improvements ([Feedback Issues](https://github.com/sdpunit/OrthoVis/issues?q=label%3Afeedback)).
-- Incorporating lessons learned into our workflow, which is documented in our retrospectives ([Retrospective Notes](https://github.com/sdpunit/OrthoVis/issues/4)).
-- Demonstrating **continuous improvement** in team practices, as shown by evolving workflow documentation ([Team Practices](https://github.com/users/sdpunit/projects/3/views/13)) and improved sprint outcomes.
+- Proactively seeking feedback from stakeholders and team members, turning them into action items and tracking their progress in the feedback log ([Feedback](https://github.com/users/sdpunit/projects/3/views/13)).
+- Addressing all the blockers from standup, and doing compulsory team reflections at the end of each day ([End of Day Reflections](Scrum-Meetings#end-of-day-reflections-2)).
+
 
