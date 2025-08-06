@@ -80,7 +80,7 @@ Sprint 4 focuses on completing the pipeline of the first part of the application
 1. Integrate VTK 3D CT visualisation into current GUI
 2. Create project, save project, and open existing projects
 3. Save a segmented CT to a project
-4. Undertaking and delivery of a body of research regarding the way forward with fluoroscopy calibration for next sprint
+4. Discussing with the clients regarding the way forward with fluoroscopy calibration for next sprint
 
 # Sprint 5
 
