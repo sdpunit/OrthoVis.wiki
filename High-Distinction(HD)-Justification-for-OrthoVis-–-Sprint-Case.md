@@ -25,6 +25,9 @@ Tasks are executed with **exceptional quality** and completed on time or with cl
 
 Our team engages in **insightful and critical reflection** by:
 - Proactively seeking feedback from stakeholders and team members, turning them into action items and tracking their progress in the feedback log ([Feedback](https://github.com/users/sdpunit/projects/3/views/13)).
-- Addressing all the blockers from standup, and doing compulsory team reflections at the end of each day ([End of Day Reflections](Scrum-Meetings#end-of-day-reflections-2)).
+- Addressing all the blockers from standup, and doing compulsory team reflections at the end of each working day ([End of Day Reflections](Scrum-Meetings#end-of-day-reflections-2)).
+- Retrospectives are conducted at the end of every sprint to further reflect on the Sprint itself, as well and the progress and impact of the project [Sprint Retrospective](https://github.com/sdpunit/OrthoVis/wiki/Sprint-Retrospective).
+- End of Sprint feedback form has been implemented for Sprint 4 and will be send out to Joe, Catherine and Mark at the end of the Sprint.
+- Templates for reflective tasks to maintain consistent discussion and outcome [Reflection Instructions](https://github.com/sdpunit/OrthoVis/wiki/Scrum-Instructions#Wednesday-Work-Day-Protocol).
 
 
