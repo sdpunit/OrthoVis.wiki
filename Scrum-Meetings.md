@@ -866,3 +866,72 @@ Attendance: whole team
 - Zhiyuan: Import and Save buttons, 
 - Murph: navigation through all pages, file system
 - Ruohua: mouse listener in the 3D visualization
+
+## End-of-Day Reflections
+- Punit
+  - best part: everyone was working together and produced good output
+  - worst part: non-value adding tasks took more time than expected
+  - concerns: need to be on the same page with the tutor
+- Murph
+  - best part: first time actually collaborating across sub-teams, new work day protocol is good
+  - worst part: slow at the start of the day
+  - concerns: the ratio of non-value adding and value adding tasks
+- Aung
+  - best part: project directory is set up properly
+  - worst part: nothing
+  - concerns: nothing
+- Ruohua
+  - best part: completed the mask part
+  - worst part: nothing
+  - concerns: nothing
+- Zhiyuan
+  - best part: getting the backend working for save, data import and file structure
+  - worst part: nothing
+  - concerns: nothing
+- Avery
+  - best part: managed to get part of the integration with the backend done, good progress on the segmentation
+  - worst part: not clear how to integrate the segmentation with the GUI
+  - concerns: may need another approach for velocity tracking
+- Hanna
+  - best part: got tangible output and a lot of progress done regarding the GUI and backend
+  - worst part: nothing
+  - concerns: segmentation integration with GUI
+
+# 06/08
+**Location:** HIVE
+**Attendees:** Hanna, Aung, Punit, Avery, Murph, Ruohua, Zhiyuan
+
+## Capacity check-in (out of 10)
+- Punit, Murph, Ruohua, Avery, Hanna: 8
+- Aung: 6
+- Zhiyuan: 9
+
+## Stand-up
+- Avery
+  - what did I do: worked on the mask for segmentation, integrated with the backend team
+  - what will I do: continue working on the mask, integrate with the GUI team
+  - blocker: none
+- Ruohua
+  - what did I do: worked on the mask for segmentation
+  - what will I do: continue working on the mask, integrate with the GUI team, add some features
+  - blocker: none
+- Zhiyuan
+  - what did I do: worked on the backend
+  - what will I do: continue working with the GUI team to integrate the backend with the GUI
+  - blocker: showing error message for the program
+- Aung
+  - what did I do: worked on the metadata and folder structure for the project
+  - what will I do: continue working on the save and import features
+  - blocker: none
+- Murph
+  - what did I do: worked on the GUI and admin stuff, stakeholder matrix
+  - what will I do: continue working on the GUI and pick up any work that needs to be done or do research
+  - blocker: none
+- Punit
+  - what did I do: worked on admin stuff, non-value adding tasks
+  - what will I do: continue working on the CI/CD pipeline, admin stuff
+  - blocker: tutor meeting
+- Hanna
+  - what did I do: GUI for segmentation page and navigation bar
+  - what will I do: finish up anything left for the GUI team and integrate with the segmentation team
+  - blocker: none 
