@@ -935,3 +935,33 @@ Attendance: whole team
   - what did I do: GUI for segmentation page and navigation bar
   - what will I do: finish up anything left for the GUI team and integrate with the segmentation team
   - blocker: none 
+
+## End-of-Day Reflections
+- Zhiyuan
+  - best part: delete button for import lists and warning popup for errors
+  - worst part: merge conflicts
+  - concerns: VTK ingtegration
+- Avery
+  - best part: seeing all the features of the renderer done and getting towards integration
+  - worst part: dealing with VTK is frustrating
+  - concerns: compatilibty issues from different modules
+- Murph
+  - best part: nailed the sprint review
+  - worst part: VTK integration
+  - concerns: none
+- Aung
+  - best part: working within the backend team 
+  - worst part: VTK integration
+  - concerns: underestimation of resources for tasks
+- Ruohua
+  - best part: adding automatic legend feature to segmentation mask
+  - worst part: merge conflicts
+  - concerns: none
+- Hanna
+  - best part: completed the GUI for project setup page with all buttons working properly, sprint review went well
+  - worst part: learning curve for PyQt widgets designer
+  - concerns: the time we have for value adding tasks may not be enough
+- Punit
+  - best part: the new space has room for people to work both collaboratively and independently
+  - worst part: more than 2 hours time spent with tutor which took away significant time from reflection/work/sprint retrospective
+  - concerns: the amount of work that is remaining in limited days
