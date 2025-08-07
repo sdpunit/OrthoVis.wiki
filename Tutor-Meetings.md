@@ -356,7 +356,7 @@
 
 # 06/08
 
-Agenda Items
+## Agenda Items
 1. 20-25 minutes ->  Sprint Review
 2. 5 minutes ->  PollEverywhere
 3. 20 minutes ->   Setting up boundaries going forward
@@ -364,10 +364,21 @@ Agenda Items
    -> Setting Agenda for tutor meeting due to time constraints
    -> Is there expectation to reply after-hours
 
+## Sprint Review
+- Punit showed the ([Sprint Case](High-Distinction(HD)-Justification-for-OrthoVis-–-Sprint-Case)) with evidence of how we performed for each criteria in the rubric
+- Stakeholder engagement
+  - Peter: Is having the client meeting agenda and the way you are communicating with the client working effectively? $\rightarrow$ Yes, we get the feedback from the client and we are able to address the issues raised by the client, and the client is happy with the way we are communicating
+  - Peter: It is the right decision to make tasks addressing the feedback into PBI
+- Planning and organization
+  - Peter: Having a sprint planning document is good, but what does a milestone look like? 
+- Execution and Quality
+  - Peter: Do the screenshots in PBI have any personal information? $\rightarrow$ No
+  - Peter: Since your repository is public, people may see some personal stuff like you reflection, is everyone okay with that? $\rightarrow$ Yes, we are okay with that, but we will be careful about what we put in the repository and will discuss about it in the team
+- General Feedback
+  - Peter: It is good that gathering evidence of your work is not a difficult task for you guys
 
-
-
-
+## Action Items
+- [ ] Discuss about the risk of privacy and personal information in the repository
 
 
 
