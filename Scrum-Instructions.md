@@ -17,7 +17,7 @@
     - 15 mins - [Standup](#standup-meeting)  (Document the standup [here](Scrum-Meetings))
 2. **10:30am** → Meeting with tutor ([Document](Tutor-Meetings) any action items/feedback)
 3. **11:30am** → Debrief
-4. **12pm** → Break/Lunch/Classes
+4. **12:00pm** → Break/Lunch/Classes
 5. **1:45pm** → Work on backlog items. Follow the Procedures and Templates.
 6. **5:45pm** → Create next [Client Meeting Agenda](Client-Meetings). 
     - Send to clients detailed updates (progress and challenges) (Murph)
@@ -62,6 +62,8 @@ Should be done with the clients (if possible)
 4. **Review Effort:** Check if the effort estimates were accurate.
 
 *Focus only on the results, not the process!*
+
+*As of Sprint 4, the team is also now sending an end-of-sprint form to Joe, Catherine and Mark to gather actionable feedback in a written format.*
 
 ## Sprint Retrospective Instructions
 
