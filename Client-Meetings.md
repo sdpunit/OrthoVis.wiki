@@ -16,6 +16,7 @@
 - Sprint 4
   - [Week 1](#2407)
   - [Week 2 (With Mark)](#3107)
+  - [Week 3](#008)
 
  ***
 <details><summary><strong> Meeting Template </strong></summary>
@@ -621,5 +622,30 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
 | Run auto-segmentation on Joe's hip scans | Avery | 06/08 |
 | Backend integration with segmentation | Backend and Segmentation team | 06/08 | 
 
+# 07/08
+**Location**: HIVE
 
+**Attendance**: Joe, Aung, Murph, Ruohua, Zhiyuan, Avery, Hanna
+
+**Absence**: Zhiyuan
+
+## Agenda
+- Update on discussions with the conveners throughout the week regarding some non-value add tasks, setting boundaries for our time in the remaining two sprints
+- Sprint review
+  - Creating, saving and opening
+  - Functional GUI pipeline
+  - Updates on producing a segmented CT
+- Looking ahead to next sprint -> dividing tasks as per our discussion last week.
+## Discussion points
+- Murph went through the goals for the sprint and what we have accomplished
+- Aung: Is it better to have the user manually select the CT and the fluoro 
+  - Joe: it will be easier for the backend to handle the data if the user selects the CT and fluoro 
+- Murph and Avery updated Joe on the problem we encountered when integrating the segmentation pipeline with the GUI: now we only have the segmentation renderer as a pop-up window but not integrated in our GUI, which is because of various factors like the compability between the renderer and the GUI, the little time we had and the complexity of the segmentation pipeline
+- Avery showed the update from the segmentation team
+  - new automatically extracted legends
+  - colors for the segmented bones
+- Joe: Think about if the pop-up window is that bad? Because we already have a working segmentation renderer, which is good --> maybe give it another day and then move on if it is not working
+- Avery: Will Mark be able to give us the source code for the calibration module?
+    - Joe: He hasn't worked on the new version, so now we only have the MATLAB version, which you guys already have, in the OrthoVis codebase
+  
 Go back to [Top ⬆️](#table-of-contents)
