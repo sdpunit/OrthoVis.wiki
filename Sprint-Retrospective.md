@@ -211,3 +211,44 @@
 - [ ] Find a better way to log and action feedback
 - [ ] Mention the collaboration with relevant sub-teams in the acceptance criteria
 - [ ] Using planning poker for effort estimation over linear estimation to improve accuracy
+
+# Sprint 4
+
+## Liked
+- Punit: The second day was good
+- Hanna: Collaboration between sub-teams was good, got a lot of progress
+- Ruohua: Having a lot of progress, the team is working well together
+- Aung: The backend sub-team is working well together
+- Murph: The progress in the software is tangible, and the team is working well together
+- Zhiyuan: The team is doing well and getting good feedback from the tutor
+- Avery: Getting to work with different sub-teams, seeing the working coming together
+
+## Lacked
+- Punit: The first day was not so good as we were missing half of the team
+- Hanna: We understimated the time and resources needed for the segmentation ingtegration
+- Ruohua: Many team members were absent on the first day, which slowed down the progress
+- Aung: Knowledge regarding using VTK API is not enough
+- Murph: There are some issues that we are stucked on and there is little information on how to resolve
+- Zhiyuan: Conflicts in merging branches
+- Avery: Merging branches is not easy, and there are some conflicts that we need to resolve, we were so focused on our own part that didn't really know about how the whole pipeline works
+
+## Learned
+- Hanna: Design using PyQt and conflicts resolution in GitHub
+- Ruohua: how to integrate the VTK with backend and frontend
+- Aung: Reading and writing JSON files in Python
+- Murph: There is a lot that we didn't know and need to continue to learn
+- Zhiyuan: Technical skills regarding GitHub, VTK, and PySide
+- Avery: Getting to know other parts of the project, and how to work with other sub-teams
+
+## What we accomplished
+1. Integrate VTK 3D CT visualisation into the backend code
+2. Create project, save project, and open existing projects
+3. Discussing with the clients regarding the way forward with fluoroscopy calibration for next sprint
+
+## Action items
+- [ ] Breaking down tasks into smaller chunks
+- [ ] Reconsider the definition of done vs acceptance criteria
+- [ ] Discuss about the risk of privacy and personal information in the repository (add to feedback)
+
+
+
