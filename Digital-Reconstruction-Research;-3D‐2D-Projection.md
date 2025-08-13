@@ -1,4 +1,4 @@
-This page serves as research documentation for one of the final modules of the application. The 'digital reconstruction' module is essential for final image registration at the end of the application. 
+This page serves as research documentation for one of the final modules of the application. The 'digital reconstruction' module is essential for final image registration at the end of the application and involves projecting a flattened CT over the 2D fluoroscopy, and matching the scans. This should be done with the first frame of the fluoroscopy, and ideally an ML model then proceeds to match the flattened CT masks to the rest of the frames from the fluoroscopy. 
 
 # How it works in the old OrthoVis
 
