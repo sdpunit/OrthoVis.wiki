@@ -44,5 +44,5 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
 - [Front-end Tech Stack Research](Tech-Stack-Research) - Research for front-end tech-stack.
 
-- [Digital Reconstruction Research](https://github.com/sdpunit/OrthoVis/wiki/Digital-Reconstruction-Research;-3D%E2%80%902D-Projection) - Research for digital reconstruction for image registration.
+- [Digital Reconstruction Research; 3D-2D Projection](https://github.com/sdpunit/OrthoVis/wiki/Digital-Reconstruction-Research;-3D%E2%80%902D-Projection) - Research for digital reconstruction for image registration.
 
