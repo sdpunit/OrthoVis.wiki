@@ -8,7 +8,7 @@ In the original OrthoVis, the user opens a window showing the first frame of a f
 
 By harnessing the 6 DoF offered by the CT, the user is able to rotate and translate the flattened CT to fit snug over the 2D fluoroscopy neatly, as seen below.
 
-<img width="980" height="529" alt="Screenshot 2025-08-13 at 3 38 58 pm" src="https://github.com/user-attachments/assets/8f7c3fd8-e782-435b-930a-86219b414ea3" />
+<img width="534" height="299" alt="Screenshot 2025-08-13 at 3 57 05 pm" src="https://github.com/user-attachments/assets/68bbb694-b59a-4aaf-9f0b-da77a95023d9" />
 
 From here, the user can proceed to register the sequence, where by the matlab code would then use edge detection algorithms to match the two images on the successive image frames. In the original OrthoVis, it appears that each of the four bones associated with the knee would be individually projected and then registered in a sequential manner. However, for our new version of OrthoVis, we are hopeful to simply match each bone simultaneously in the first frame of the fluoroscopy and press a button to initiate a machine learning process to match the mask and fluoroscopy for all bones simultaneously for the rest of the frames in the fluoroscopy.
 
