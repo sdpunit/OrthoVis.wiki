@@ -4,9 +4,13 @@ This page serves as research documentation for one of the final modules of the a
 
 In the original OrthoVis, the user opens a window showing the first frame of a fluoroscopy scan, and selects a bone to overlay. If, for example, the user selects femur, a 2D version of a 3D segmented bone mask appears on the screen. The user is to match the two images over each other as best possible, as seen in the screen shot below.
 
+<img width="984" height="543" alt="Screenshot 2025-08-13 at 3 52 06 pm" src="https://github.com/user-attachments/assets/84787e0c-b8ba-4ec8-ad8e-7c5ae933ef0f" />
+
+By harnessing the 6 DoF offered by the CT, the user is able to rotate and translate the flattened CT to fit snug over the 2D fluoroscopy neatly, as seen below.
+
 <img width="980" height="529" alt="Screenshot 2025-08-13 at 3 38 58 pm" src="https://github.com/user-attachments/assets/8f7c3fd8-e782-435b-930a-86219b414ea3" />
 
-From here, the user can proceed to register the sequence, where by the matlab code would then use edge detection algorithms to match the two images on the successive image frames. However, for out new version of OrthoVis, we are likely to simply match each bone to the first frame of the fluoroscopy and press a button to initiate a machine learning process.
+From here, the user can proceed to register the sequence, where by the matlab code would then use edge detection algorithms to match the two images on the successive image frames. In the original OrthoVis, it appears that each of the four bones associated with the knee would be individually projected and then registered in a sequential manner. However, for our new version of OrthoVis, we are hopeful to simply match each bone simultaneously in the first frame of the fluoroscopy and press a button to initiate a machine learning process to match the mask and fluoroscopy for all bones simultaneously for the rest of the frames in the fluoroscopy.
 
 # Studies, papers and similar works
 
