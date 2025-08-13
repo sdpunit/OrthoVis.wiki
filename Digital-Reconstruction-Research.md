@@ -4,7 +4,7 @@ This page serves as research documentation for one of the final modules of the a
 
 In the original OrthoVis, the user opens a window showing the first frame of a fluoroscopy scan, and selects a bone to overlay. If, for example, the user selects femur, a 2D version of a 3D segmented bone mask appears on the screen. The user is to match the two images over each other as best possible, as seen in the screen shot below.
 
-<img width="2086" height="1258" alt="image" src="https://github.com/user-attachments/assets/2d11970d-47a7-475f-98bd-92cb84377072" />
+<img width="2086" height="1258" alt="image" src="https://github.com/user-attachments/assets/70621662-c0f5-4661-8fe7-9cc00879b5a2" />
 
 From here, the user can proceed to register the sequence, where by the matlab code would then use edge detection algorithms to match the two images on the successive image frames. However, for out new version of OrthoVis, we are likely to simply match each bone to the first frame of the fluoroscopy and press a button to initiate a machine learning process.
 
