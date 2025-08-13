@@ -7,19 +7,19 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
 # Team Guidelines
 
-- ⭐ [Wednesday Work-Day Protocol](Scrum-Instructions#Wednesday-Work-Day-Protocol)
-
-- Procedures and Templates
+⭐ [Wednesday Work-Day Protocol](Scrum-Instructions#Wednesday-Work-Day-Protocol) - Outlines workday protocol, including meeting instructions and template
 
 - [Team Boundaries](Scrum-Instructions#Team-Boundaries)
+
+- [Software Development Guidelines](Software-Engineering-Practices-we-use)
 
 ***
 
 # Project Management
-  - ⭐️ Minutes:
-    - [Client Meetings](Client-Meetings) - Meeting Agenda, Responses, Action Items and Feedback from the clients.
-    - [Scrum Meetings](Scrum-Meetings) - Sprint Planning, Standup Meetings, Things to do, End-of-day reflections.
-    - [Tutor Meetings](Tutor-Meetings) - Feedback and any action items from the tutor.
+  - ⭐️ Minutes:  
+      - [Client Meetings](Client-Meetings) - Meeting Agenda, Responses, Action Items and Feedback from the clients.  
+      - [Scrum Meetings](Scrum-Meetings) - Sprint Planning, Standup Meetings, Things to do, End-of-day reflections.  
+      - [Tutor Meetings](Tutor-Meetings) - Feedback and any action items from the tutor.
 
   - ⭐ [Goals and Milestones](Goals-&-Milestones) - Minimum Viable Product (MVP) and the goals and milestones of the project including all the sprint deliverables and retrospectives.
 
