@@ -8,10 +8,19 @@ In the original OrthoVis, the user opens a window showing the first frame of a f
 
 By harnessing the 6 DoF offered by the CT, the user is able to rotate and translate the flattened CT to fit snug over the 2D fluoroscopy neatly, as seen below.
 
-<img width="534" height="299" alt="Screenshot 2025-08-13 at 3 57 05 pm" src="https://github.com/user-attachments/assets/68bbb694-b59a-4aaf-9f0b-da77a95023d9" />
+<img width="983" height="530" alt="Screenshot 2025-08-13 at 3 57 47 pm" src="https://github.com/user-attachments/assets/681b08ad-c986-41a4-bc92-d2e8479c605a" />
 
-From here, the user can proceed to register the sequence, where by the matlab code would then use edge detection algorithms to match the two images on the successive image frames. In the original OrthoVis, it appears that each of the four bones associated with the knee would be individually projected and then registered in a sequential manner. However, for our new version of OrthoVis, we are hopeful to simply match each bone simultaneously in the first frame of the fluoroscopy and press a button to initiate a machine learning process to match the mask and fluoroscopy for all bones simultaneously for the rest of the frames in the fluoroscopy.
+From here, the user can proceed to register the sequence, where by the Matlab code would then use edge detection algorithms to match the two images on the successive image frames. In the original OrthoVis, it appears that each of the four bones associated with the knee would be individually projected and then registered in a sequential manner. However, for our new version of OrthoVis, we are hopeful to simply match each bone simultaneously in the first frame of the fluoroscopy and press a button to initiate a machine learning process to match the mask and fluoroscopy for all bones simultaneously for the rest of the frames in the fluoroscopy.
 
 # Studies, papers and similar works
 
 # How we could implement the feature
+
+The path forward involves:
+- Finding out how to flatten a CT mask
+- Figuring out how to display the fluoroscopy in a VTK (?) window
+- Displaying flattened CT masks in the fluoroscopy window
+- enabling controls for translating and rotating the CT mask in 2D space
+
+We also must assume that the CT and fluoroscopy are both calibrated and therefor can be matched relatively accurately in 3D/2D space.
+
