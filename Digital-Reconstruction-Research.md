@@ -1,1 +1,13 @@
-This page serves as research documentation for making tech-stack decisions. This research is essential in understanding what front-end frameworks will be most applicable to the backend of the application (python). It is worth noting that in reliminary research, and discussion with the stakeholders, a python frontend package (like PyQT or similar) in conjunction with a visualisation library like VTK would probably align best to the project, as well as aligning to the experience of Mark Pickering, the creator of the original application.
+This page serves as research documentation for one of the final modules of the application. The 'digital reconstruction' module is essential for final image registration at the end of the application. 
+
+# How it works in the old OrthoVis
+
+In the original OrthoVis, the user opens a window showing the first frame of a fluoroscopy scan, and selects a bone to overlay. If, for example, the user selects femur, a 2D version of a 3D segmented bone mask appears on the screen. The user is to match the two images over each other as best possible, as seen in the screen shot below.
+
+<img width="2086" height="1258" alt="image" src="https://github.com/user-attachments/assets/2d11970d-47a7-475f-98bd-92cb84377072" />
+
+From here, the user can proceed to register the sequence, where by the matlab code would then use edge detection algorithms to match the two images on the successive image frames. However, for out new version of OrthoVis, we are likely to simply match each bone to the first frame of the fluoroscopy and press a button to initiate a machine learning process.
+
+# Studies, papers and similar works
+
+# How we could implement the feature
