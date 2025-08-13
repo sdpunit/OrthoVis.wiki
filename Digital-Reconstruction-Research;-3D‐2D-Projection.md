@@ -6,7 +6,12 @@ In the original OrthoVis, the user opens a window showing the first frame of a f
 
 <img width="984" height="543" alt="Screenshot 2025-08-13 at 3 52 06 pm" src="https://github.com/user-attachments/assets/84787e0c-b8ba-4ec8-ad8e-7c5ae933ef0f" />
 
+
+***
+
 By harnessing the 6 DoF offered by the CT, the user is able to rotate and translate the flattened CT to fit snug over the 2D fluoroscopy neatly, as seen below.
+
+***
 
 <img width="983" height="530" alt="Screenshot 2025-08-13 at 3 57 47 pm" src="https://github.com/user-attachments/assets/681b08ad-c986-41a4-bc92-d2e8479c605a" />
 
