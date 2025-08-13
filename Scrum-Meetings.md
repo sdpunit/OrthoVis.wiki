@@ -965,3 +965,25 @@ Attendance: whole team
   - best part: the new space has room for people to work both collaboratively and independently
   - worst part: more than 2 hours time spent with tutor which took away significant time from reflection/work/sprint retrospective
   - concerns: the amount of work that is remaining in limited days
+
+# 13/08
+**Location:** HIVE
+**Attendees:** Hanna, Aung, Punit, Avery, Murph, Ruohua, Zhiyuan
+
+## Capacity check-in (out of 10)
+- Hanna, Ruohua, Murph, Avery: 6
+- Aung: 8
+- Punit: 4
+- Zhiyuan: 0
+
+## Sprint Planning
+- Deliverables
+  - Fully integrated segmentation and GUI
+  - Functional manual brush feature
+  - 3D reconstruction of fluoroscopy and CT data
+  - Decomposed calibration into smaller modules to implement (formula, etc.)
+- Team composition
+  - Avery, Aung: segmentation intergration
+  - Zhiyuan, Punit: calibration research
+  - Murph, Hanna: digital reconstruction
+  - Ruohua: manual brush 

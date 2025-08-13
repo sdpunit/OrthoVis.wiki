@@ -1,12 +1,17 @@
 ### Table of Contents
-- [Minimum Viable Product](#minimum-viable-product-mvp-description)
+- [Minimum Viable Product (MVP) Description](#minimum-viable-product-mvp-description)
 - [Goals](#goals)
-- [Milestones 1](#milestone-1)
-- [Sprint 1](#sprint-1) -> [Sprint Deliverables](#sprint-deliverables)
-- [Sprint 2](#sprint-2) -> [Sprint Deliverables](#sprint-deliverables-1)
-- [Sprint 3](#sprint-3) -> [Sprint Deliverables](#sprint-deliverables-2)
-- [Sprint 4](#sprint-4) -> [Sprint Deliverables](#sprint-deliverables-3)
+- [Milestone 1 - Segmentation](#milestone-1---segmentation)
+- [Sprint 1](#sprint-1)
+  - [Sprint Deliverables](#sprint-deliverables)
+- [Sprint 2](#sprint-2)
+  - [Sprint Deliverables](#sprint-deliverables-1)
+- [Sprint 3](#sprint-3)
+  - [Sprint Deliverables](#sprint-deliverables-2)
+- [Sprint 4](#sprint-4)
+  - [Sprint Deliverables](#sprint-deliverables-3)
 - [Sprint 5](#sprint-5)
+  - [Sprint Deliverables](#sprint-deliverables-4)
 - [Sprint 6](#sprint-6)
 
 # Minimum Viable Product (MVP) Description
@@ -27,13 +32,14 @@ The OrthoVis 2.0 2025 Student team defines the Minimum Viable Product (MVP), whi
 
 # Goals
 
-# Milestone 1
+# Milestone 1 - Segmentation
 
 1. Workflow protocol established
 2. Feature requirements
 3. CT segmentation (proof-of-concept) 
 4. GUI prototype implementation 
 5. Functional GUI implementation
+6. High-level design of the software
 
 # Sprint 1
 
@@ -83,5 +89,12 @@ Sprint 4 focuses on completing the pipeline of the first part of the application
 4. Discussing with the clients regarding the way forward with fluoroscopy calibration for next sprint
 
 # Sprint 5
+Sprint 5 focuses on the fluoroscopy calibration module, which is a critical part of the OrthoVis application. The team will wrap up the Segmentation part and do research for the calibration process
+
+## Sprint Deliverables
+1. Fully integrated segmentation
+2. Functional manual brush feature 
+3. 3D reconstruction of fluoroscopy and CT data 
+4. Decomposed calibration into smaller modules to implement (formula, etc.)
 
 # Sprint 6
