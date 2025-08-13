@@ -25,10 +25,11 @@ From here, the user can proceed to register the sequence, where by the Matlab co
 # How we could implement the feature
 
 The path forward involves:
-- Finding out how to flatten a CT mask
+- Finding out how to flatten a CT mask... at what slice should the CT be shown, the midpoint of the bone (sagittal plane)? 
 - Figuring out how to display the fluoroscopy in a VTK (?) window
 - Displaying flattened CT masks in the fluoroscopy window
 - enabling controls for translating and rotating the CT mask in 2D space
+- What is the desired output of the projection - some sort of composite DICOM?
 
 We also must assume that the CT and fluoroscopy are both calibrated and therefor can be matched relatively accurately in 3D/2D space.
 
