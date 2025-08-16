@@ -15,8 +15,10 @@
   - [Week 12](#2205)
 - Sprint 4
   - [Week 1](#2407)
-  - [Week 2 (With Mark)](#3107)
-  - [Week 3](#008)
+  - [Week 2](#3107)
+  - [Week 3](#0708)
+- Sprint 5
+  - [Week 1](#1408)
 
  ***
 <details><summary><strong> Meeting Template </strong></summary>
@@ -625,7 +627,7 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
 # 07/08
 **Location**: HIVE
 
-**Attendance**: Joe, Aung, Murph, Ruohua, Zhiyuan, Avery, Hanna
+**Attendance**: Joe, Aung, Murph, Ruohua, Zhiyuan, Avery, Hanna, Punit 
 
 **Absence**: Zhiyuan
 
@@ -647,5 +649,30 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
 - Joe: Think about if the pop-up window is that bad? Because we already have a working segmentation renderer, which is good --> maybe give it another day and then move on if it is not working
 - Avery: Will Mark be able to give us the source code for the calibration module?
     - Joe: He hasn't worked on the new version, so now we only have the MATLAB version, which you guys already have, in the OrthoVis codebase
-  
-Go back to [Top ⬆️](#table-of-contents)
+
+# 14/08
+**Location**: HIVE
+
+**Attendance**: Joe, Catherine, Mark, Aung, Murph, Ruohua, Avery, Hanna
+
+**Absence**: Zhiyuan and Punit 
+
+## Agenda
+- Update on our tutor situation
+- Sprint planning, including goals and deliverables 
+- GUI updates
+- Progress on embedding VTK into the PySide application
+- Starting research on Calibration
+- Starting research on 3D-2D projection
+
+## Discussion points
+- Murph informs clients of tutor changeover, with positive outlook of reduced non-value-add workload and more hours committed to value-add work 
+- Avery did a live demo of the data import and existing project process, reporting successful integration between project setup and segmentation pages
+- Ruohua showed solid progress towards manual brush for segmentation: 
+  - can switch between browse/editing mode on segmentation page by mouse click 
+  - can toggle on/off selected masks 
+  - Mark: interface very intuitive
+- Murph seeks clarification from Mark on technical details of calibration, 3D-2D projection transforms and digital reconstruction 
+- Mark: if you have access to GPU, Python code for the calibration module can be shared to the OrthoVis team
+
+Go back to [Top ⬆️](#table-of-contents)> 
