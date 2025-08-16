@@ -668,7 +668,7 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
 ## Discussion points
 - Murph informs clients of tutor changeover, with positive outlook of reduced non-value-add workload and more hours committed to value-add work 
 - Avery did a live demo of the data import and existing project process, reporting successful integration between project setup and segmentation pages
-- Ruohua showed solid progress towards manual brush for segmentation: 
+- Ruohua showed solid progress towards implementation of manual brush feature for segmentation: 
   - can switch between browse/editing mode on segmentation page by mouse click 
   - can toggle on/off selected masks 
   - Mark: interface very intuitive
