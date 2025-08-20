@@ -24,17 +24,15 @@ From here, the user can proceed to register the sequence, where by the Matlab co
 
 # Questions & how we could implement the feature
 
-The path forward involves:
-
-- Finding out how to flatten a CT mask... at what slice should the CT be shown, the midpoint of the bone (sagittal plane)? 
+_- Finding out how to flatten a CT mask... at what slice should the CT be shown, the midpoint of the bone (sagittal plane)? _
 
 The CT is essentially flattened by summing the slices of the CT in any given direction. From meeting [insert link] it is understood that the the CT slices closer to the camera are also of stronger weight to counteract distortion of the fluoroscopy cone beam.
 
-- Figuring out how to display the fluoroscopy in a VTK (?) window
-- Displaying flattened CT masks in the fluoroscopy window
-- enabling controls for translating and rotating the CT mask in 2D space
+_- Figuring out how to display the fluoroscopy in a VTK (?) window_
+_- Displaying flattened CT masks in the fluoroscopy window_
+_- enabling controls for translating and rotating the CT mask in 2D space_
 
 It is suggested that the team starts with implementing simple movement of a flattened simple 3D object (ie cube) on a 2D plane, and allowing for the projection to be manipulated with 6 DoF as per the original OrthoVis. Building this base will then allow us to move forward with implementing a flattened bone mask as the object, projected onto the 2D plane of the fluoroscopy frame.
 
-- What is the desired output of the projection - some sort of composite DICOM?
+_- What is the desired output of the projection - some sort of composite DICOM?_
 
