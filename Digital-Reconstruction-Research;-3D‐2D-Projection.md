@@ -24,7 +24,7 @@ From here, the user can proceed to register the sequence, where by the Matlab co
 
 # Questions & how we could implement the feature
 
-_- Finding out how to flatten a CT mask... at what slice should the CT be shown, the midpoint of the bone (sagittal plane)? _
+_- Finding out how to flatten a CT mask... at what slice should the CT be shown, the midpoint of the bone (sagittal plane)?_
 
 The CT is essentially flattened by summing the slices of the CT in any given direction. From meeting [insert link] it is understood that the the CT slices closer to the camera are also of stronger weight to counteract distortion of the fluoroscopy cone beam.
 
