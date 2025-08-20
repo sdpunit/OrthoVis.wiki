@@ -46,8 +46,8 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
  3. **Research:**
     - [Front-end Tech Stack](Tech-Stack-Research) - Research for front-end tech-stack.
+    - [Calibration](#Calibration-Research) - Research for Calibration
     - [Digital Reconstruction: 3D-2D Projection](https://github.com/sdpunit/OrthoVis/wiki/Digital-Reconstruction-Research;-3D%E2%80%902D-Projection) - Research for digital reconstruction for image registration.
-    - [Calibration](#Calibration-Research)
 
   4. **Resources:**
      - [Readings](#Resources)
