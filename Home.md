@@ -15,40 +15,41 @@ For medical researchers and clinicians who need an accurate and efficient way to
 
 ***
 
-# Project Management
-  - ⭐️ Minutes:  
-      - [Client Meetings](Client-Meetings) - Meeting Agenda, Responses, Action Items and Feedback from the clients.  
-      - [Scrum Meetings](Scrum-Meetings) - Sprint Planning, Standup Meetings, Things to do, End-of-day reflections.  
-      - [Tutor Meetings](Tutor-Meetings) - Feedback and any action items from the tutor.
+## 📌 Project Management  
 
-  - ⭐ [Goals and Milestones](Goals-&-Milestones) - Minimum Viable Product (MVP) and the goals and milestones of the project including all the sprint deliverables and retrospectives.
+### ⭐️ Minutes  
+- [Client Meetings](Client-Meetings) – Agendas, responses, action items, client feedback  
+- [Scrum Meetings](Scrum-Meetings) – Sprint planning, standups, to-dos, reflections  
+- [Tutor Meetings](Tutor-Meetings) – Feedback and follow-up actions  
 
-  - [Decision Log](Decision-Registry) - Logging reasons for use of a particular tool and the viewpoint of the team.
+### ⭐ Goals & Milestones  
+- [Goals & Milestones](Goals-&-Milestones) – MVP, sprint deliverables, retrospectives  
 
-  - [Risk Registry](Risk-Registry) - To determine the risks of the project and how to mitigate them.
-
-  - [Stakeholder Matrix](Stakeholder-Matrix) - Analysis of Influence and Interest of different stakeholders. 
-
-  - [Feedback Registry (Archived after Sprint 3)](Feedback-Registry) - Keeping track of any feedback received that need to be actioned.
+### 📑 Logs & Registries  
+- [Decision Log](Decision-Registry) – Rationale behind tool/process choices  
+- [Risk Registry](Risk-Registry) – Risks and mitigation strategies  
+- [Stakeholder Matrix](Stakeholder-Matrix) – Influence/interest analysis  
+- [Feedback Registry (Archived after Sprint 3)](Feedback-Registry) – Record of feedback and actions  
 
 ***
 
-# Project Documentation
- 1. **Agile Artifacts:** 
-    - [User Stories](Agile-Artifacts#User-Stories)
-    - [Personas](Agile-Artifacts#Personas)
-    - [Scenarios](Agile-Artifacts#Scenarios)
-    - [Features](Agile-Artifacts#Features)
+## 📂 Project Documentation  
 
- 2. **Designs and Diagrams:**
-    - [UML Diagrams](UML-Diagrams) - High Level Conceptual Design of the project.
-    - [Figma Designs](https://www.figma.com/design/uXwJnKzy2dTSG4ZkMkYiNC/OrthoVis-2.0?node-id=0-1&p=f&t=HQfRgvCzLF4P4E4W-0) - Conceptual GUI Designs.
+### 1. Agile Artifacts  
+- [User Stories](Agile-Artifacts#User-Stories)  
+- [Personas](Agile-Artifacts#Personas)  
+- [Scenarios](Agile-Artifacts#Scenarios)  
+- [Features](Agile-Artifacts#Features)  
 
- 3. **Research:**
-    - [Front-end Tech Stack](Tech-Stack-Research) - Research for front-end tech-stack.
-    - [Calibration](#Calibration-Research) - Research for Calibration
-    - [Digital Reconstruction: 3D-2D Projection](https://github.com/sdpunit/OrthoVis/wiki/Digital-Reconstruction-Research;-3D%E2%80%902D-Projection) - Research for digital reconstruction for image registration.
+### 2. Designs & Diagrams  
+- [UML Diagrams](UML-Diagrams) – High-level conceptual design  
+- [Figma Designs](https://www.figma.com/design/uXwJnKzy2dTSG4ZkMkYiNC/OrthoVis-2.0?node-id=0-1&p=f&t=HQfRgvCzLF4P4E4W-0) – Conceptual GUI mockups  
 
-  4. **Resources:**
-     - [Readings](#Resources)
+### 3. Research  
+- [Front-end Tech Stack](Tech-Stack-Research) – Front-end tools & frameworks  
+- [Calibration](#Calibration-Research) – Methods and findings for calibration  
+- [Digital Reconstruction: 3D–2D Projection](https://github.com/sdpunit/OrthoVis/wiki/Digital-Reconstruction-Research;-3D%E2%80%902D-Projection) – Image registration research  
+
+### 4. Resources  
+- [Readings](#Resources) – Additional references and supporting materials  
 
