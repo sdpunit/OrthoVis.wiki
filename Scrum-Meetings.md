@@ -987,3 +987,171 @@ Attendance: whole team
   - Zhiyuan, Punit: calibration research
   - Murph, Hanna: digital reconstruction
   - Ruohua: manual brush 
+
+## End-of-day reflections
+- Aung
+  - best part: managed to fix project creation part
+  - worst part: struggling with the CT diplay in the GUI
+  - concerns: none
+- Punit
+  - best part: meeting with the new tutor, knowing that the team is on the right track
+  - worst part: not in the best state to do research
+  - concerns: if there will be any last minute issues pop up 
+- Ruohua
+  - best part: implemented two modes for segmentation mask (edit and browse)
+  - worst part: the manual brush feature is hard and learning curve is steep, removing and adding pixel
+  - concerns: difficulty of the manual brush feature
+- Hanna
+  - best part: meeting with the new tutor
+  - worst part: confusion regarding the digital reconstruction
+  - concerns:
+- Avery
+  - best part: getting the imported CT from project setup page to the segmentation page
+  - worst part: dealing with the integration 
+  - concerns: the progress is a bit too slow
+- Murph
+  - best part: tutor meeting, getting started with the digital reconstruction research, have questions to ask the client
+  - worst part: low energy level
+  - concerns: none
+- Zhiyuan
+  - best part: 
+  - worst part: 
+  - concerns:
+
+# 20/08
+**Location:** HIVE
+**Attendees:** Hanna, Aung, Punit, Avery, Murph, Ruohua, Zhiyuan
+
+## Capacity check-in
+- Hanna: 6
+- Ruohua, Zhiyuan, Avery: 7
+- Murph, Punit: 8
+- Aung: 4
+
+## Stand-up
+- Ruohua
+  - what I did: added a feature to show the current mode the user is working in
+  - what I will do: manual brush feature
+  - blocker: none
+- Zhiyuan
+  - what I did: did some research on the calibration 
+  - what I will do: continue working on the calibration part 
+  - blocker: changed laptop so need to set up the environment again
+- Hanna
+  - what I did: started the research on 3D to 2D projection
+  - what I will do: continue working on the 3D to 2D projection
+  - blocker: worried about the difficulty of the part I'm working on
+- Murph
+  - what I did: started researching on 3D to 2D projection, got some findings
+  - what I will do: starting to do the projection, thinking about the reversed 
+  - blocker: none 
+- Punit
+  - what I did: research on calibration techniques
+  - what I will do: continue working on the calibration research
+  - blocker: a long working day 
+- Avery
+  - what I did: the integration of the segmentation into GUI, it's partly working
+  - what I will do: debugging the segmentation part
+  - blocker: none
+- Aung
+  - what I did: fixed the import and hard coded part
+  - what I will do: fix the merge conflict and fix bugs in the segmentation part
+  - blocker: none
+
+## End-of-Day Reflections
+- Zhiyuan
+  - best part: figured out how the fluoroscopy look, good start for calibration
+  - worst part: might need to change the existing data structure
+  - concerns: difficulty of the calibration
+- Ruohua
+  - best part: finished the manual brush feature
+  - worst part: did not have much progress in the morning
+  - concerns: none
+- Aung
+  - best part: completed some parts of the refactoring, debugged the segmentation
+  - worst part: there are a lot more refactoring to be done
+  - concern: how to start with calibration
+- Avery
+  - best part: finished the manual brush feature
+  - worst part: a lot of refactoring to be done
+  - concern: unsure about the calibration
+- Punit
+  - best part:getting more work done than last week
+  - worst part: calibration is a blocker, CI/CD pipeline is frustrating
+  - concern: the amount of work that is left to do
+- Murph
+  - best part: the pathway for the 3D to 2D projection is becoming clearer
+  - worst part: none
+  - concern: there might be more work to do
+- Hanna
+  - best part: got some progress for the 3D to 2D projection
+  - worst part: still facing challenges with the implementation
+  - concern: there will be much more work as moving forward with 3D to 2D projection
+
+# 27/08
+**Location:** HIVE
+**Attendees:** Hanna, Aung, Avery, Murph, Ruohua, Zhiyuan, Punit (online)
+
+## Capacity Check-in
+- Hanna, Punit: 4
+- Aung: 2
+- Zhiyuan, Murph, Ruohua: 6
+- Avery: 3
+
+## Stand-up
+- Ruohua
+  - what I did: manual brush feature
+  - what I will do: add a feature for resizing the brush
+  - blocker: none
+- Zhiyuan
+  - what I did: caught up with the client meeting, calibration research
+  - what I will do: obtain the calibration grid
+  - blocker: none
+- Hanna
+  - what I did: first step for the 3D to 2D projection
+  - what I will do: 
+  - blocker: 
+- Murph
+  - what I did: 3D to 2D projection 
+  - what I will do: get the first frame of the CT, get the CT flattened
+  - blocker: none
+- Punit
+  - what I did: calibration research, got the questions answered by Joe and Mark
+  - what I will do: CI/CD pipeline, docker setup
+  - blocker: being tired today, so may not be very productive
+- Avery
+  - what I did: refacotring (mainly for segmentation page)
+  - what I will do: doing the ROI for the user to choose the region of segmenented bones
+  - blocker: steep learning curve
+- Aung
+  - what I did: refactoring, debugging
+  - what I will do: join the 3D to 2D projection sub-team to help
+  - blocker: learning curve for the projection
+
+## End-of-Day Reflections
+- Hanna:
+  - best part: made progress on the 3D to 2D projection
+- Avery:
+  - best part: implemented the brush size feature and ROI, seeing the progress from Registration subteam
+  - worst part: steep learning curve
+  - concerns: unsure about the calibration
+- Punit:
+  - best part: got some closure for CI/CD
+  - worst part: none
+  - concern: none
+- Ruohua:
+  - best part: all features of segmentation are done
+  - worst part: none
+  - concern: unsure about calibration
+- Zhiyuan
+  - best part: learned more about the calibration part
+  - worst part: wasted time on finding the grid parameter
+  - concern: none
+- Aung
+  - best part: brush feature in segmentation done
+  - worst part: low capacity and productivity
+  - concern: none
+- Murph
+  - best part: integrate the fluoro into the module and extract the first frame
+  - worst part: none
+  - concern: none
