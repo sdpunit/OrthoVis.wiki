@@ -250,5 +250,45 @@
 - [ ] Reconsider the definition of done vs acceptance criteria
 - [ ] Discuss about the risk of privacy and personal information in the repository (add to feedback)
 
+# Sprint 5
 
+![alt text](image.png)
 
+## Liked
+- Murph: Less admin work, a lot of learning done
+- Aung: The Segmentation module is completed
+- Zhiyuan: The new brush feature in the segmentation module is nice
+- Ruohua: All goals and milestones have been achieved
+- Punit: The team spirit on the last day of the sprint is much better than in previous, team still work well no matter the challenges
+- Avery: Good experience using Claude as an agent while coding
+- Hanna: Good progress, the project is on track, less admin work
+
+## Lacked
+- Murph: The complexity of the project requires a lot of research time
+- Aung: The productivity wasn't as expected
+- Zhiyuan: The brush feature is manual, which is a huge amount of work
+- Ruohua: Haven't done research on calibration
+- Punit: Discussing action items as a team after meetings
+- Avery: Haven't spent much time researching on Calibration
+- Hanna: Research work was not very productive
+
+## Learned
+- Murph: Medical engineering, reconstruct DICOM file
+- Aung: Refactoring
+- Zhiyuan: Calibration from camera
+- Ruohua: Integration between segmentation and frontend and backend
+- Punit: Calibration module, medical knowledge
+- Avery: How to best implement the client's feedback, making decisions
+- Hanna: Medical imaging, CT and fluoroscopy, dealing with 3D elements in Qt
+
+## What we accomplished
+1. Fully integrated segmentation
+2. Functional manual brush feature 
+3. 3D reconstruction of fluoroscopy and CT data 
+4. Decomposed calibration into smaller modules to implement (formula, etc.)
+5. Fully accomplished milestone 1 (Segmentation)
+
+## Action items
+- [ ] Research on calibration techniques
+- [ ] Discuss action items as a team after meetings
+- [ ] Presentation on research findings
