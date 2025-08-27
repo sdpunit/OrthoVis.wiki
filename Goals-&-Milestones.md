@@ -94,7 +94,7 @@ Sprint 5 focuses on the fluoroscopy calibration module, which is a critical part
 ## Sprint Deliverables
 1. Fully integrated segmentation
 2. Functional manual brush feature 
-3. 3D reconstruction of fluoroscopy and CT data 
+3. Early prototyping for 3D reconstruction of fluoroscopy and CT data 
 4. Decomposed calibration into smaller modules to implement (formula, etc.)
 
 # Sprint 6
