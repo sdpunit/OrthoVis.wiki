@@ -380,9 +380,34 @@
 ## Action Items
 - [ ] Discuss about the risk of privacy and personal information in the repository
 
+# 27/08
 
+- Murph went through all the criteria in the rubric and demonstrate where we are and what we have done
+- Stakeholder engagement
+  - Tutor: Do you have the meeting with client every week? -> Yes
+  - Tutor: Do the clients have any feedback? -> Yes, and we capture the client's feed through a survey form, which will be sent to the tutor 
+  - Tutor: Do you discuss any risk with the client? -> Yes, we discuss any concerns we have with clients and the solutions we could get
+- Planning
+  - Murph showed the tutor the sprint backlog
+  - Tutor: Usually how do you divide the work? -> Normally we have around 3 subteams, in this sprint subteam 1 (Hanna and Murph) works on 2D to 3D projection, subteam 2 (Aung and Avery and Ruohua) works on finishing the segmentation features and refactoring and subteam 3 (Punit and Zhiyuan) works on the calibration research
+- Execution and Quality
+  - Each subteam showed their progress 
+- Reflection
+  - Murph showed how we do the reflection at the end of every working day and how it helps us
 
-
+# 17/09
+- The tutor asked the team to think about whether the project is going to continue next semester and prepare their delivery documentation accordingly
+- Week 8: no tutorial session
+- Week 9: normal sprint review, all project work should be done by the end of week 9
+- Week 10: poster should be ready, starting to prepare for the final delivery
+- Week 11: no tutorial session, team can work on documentation and reflection
+- Week 12: final delivery presentation, Project Showcase (at least one of the team members should attend)
+- Handing over documentation: there is no specific checklist, but the team should think about how your app can support researchers and everyone else, what the next team would need to continue the project, what the client need to use the software, and prepare the documentation accordingly
+  - The team's current repository is already quite comprehensive, so the team just need to make sure that everything is up to date and polish it a bit, add more details for readme
+- Herman might attend some of the future tutorial sessions on behalf of Lisi
+- The tutor asked for permission to share the team's repository with other start teams to demonstrate a good example of teamwork and project management
+- The team should confirm with the client if the project is continuing next semester as soon as possible so that the tutor can guide them accordingly in week 10
+- Poster, pitch and reflection are marked separately by other tutors
 
 
 
