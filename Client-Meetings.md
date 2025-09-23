@@ -675,4 +675,39 @@ Provide input to Aung for refining UML diagram | All team members | Before next 
 - Murph seeks clarification from Mark on technical details of calibration, 3D-2D projection transforms and digital reconstruction 
 - Mark: if you have access to GPU, Python code for the calibration module can be shared to the OrthoVis team
 
+# 21/08
+**Location**: HIVE
+
+**Attendance**: Joe, Catherine, Mark, Aung, Murph, Ruohua, Avery, Hanna
+
+## Agenda
+- Updates for the 3D-2D projection team -> simple 3D display demo, 6 DoF manipulation, plan going forward
+- Questions and concerns from the calibration team -> technical aspects of the calibration process
+- Demonstration of the segmentation pipeline & updates on the manual brush feature
+
+## Discussion points
+- Punit asked some questions from the calibration team
+
+# 28/08
+**Location**: HIVE
+
+**Attendance**: Joe, Catherine, Aung, Murph, Ruohua, Hanna, Punit
+
+## Agenda
+Project updates, end of sprint wrap up:
+- Calibration: Research undertaken, work to continue during the mid term break
+- Registration: Extracting frames from Fluoroscopy, next step to flatten and pull in CT masks
+- Segmentation team: 
+  - Implementing feedback points
+  - GUI updates: pipeline pretty much complete
+- Looking ahead to the final sprint starting in week 7
+
+## Discussion points
+- Murph demonstrated the progress from the Registration subteam (Murph and Hanna): first frame of fluoroscopy integrated into the view, the 3D model can be manipulated in real-time to match the fluoroscopy image
+  -> Feedback: looks nice, got the needed features, maybe hide the instructions using a question mark icon or something (make it collapsable) but just leave it for now
+- Ruohua and Avery showed the progress on the brush cursor and ROI in Segmentation
+  -> Feedback: looks good, keep up the good work and move on!
+- Punit and Zhiyuan gave updates on the calibration reasearch
+
+
 Go back to [Top ⬆️](#table-of-contents)> 
