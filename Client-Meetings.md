@@ -19,6 +19,12 @@
   - [Week 3](#0708)
 - Sprint 5
   - [Week 1](#1408)
+  - [Week 2](#2108)
+  - [Week 3](#2808)
+- Sprint 6
+  - [Week 1](#1809)
+  - [Week 2](#2509)
+  - [Week 3](#0210)
 
  ***
 <details><summary><strong> Meeting Template </strong></summary>
@@ -709,5 +715,71 @@ Project updates, end of sprint wrap up:
   -> Feedback: looks good, keep up the good work and move on!
 - Punit and Zhiyuan gave updates on the calibration reasearch
 
+# 18/09
+**Location**: Online - Teams
+**Attendance**: Catherine, Aung, Murph, Avery
 
-Go back to [Top ⬆️](#table-of-contents)> 
+## Agenda
+- Addressing feedback on registration page
+- Team composition for Sprint 6
+  - Continuing and completing calibration
+  - Registration components
+  - Flattening bone masks
+  - Applying transforms
+  - Testing our code
+  - Possibly polishing GUI elements
+- Handover period after this sprint
+  - Will the project be part of Techlauncher next year?
+
+## Discussion points
+- Updates from Previous Feedback
+
+  - Registration Page: now improved by directly indexing frames from the DICOM, users can scroll through frames normally and see which frame they’re on, aligning with old system functionality and helps when bones are faint or out of frame.
+  - Helper: Added a cleaner, less wordy interface with helper guidance that can be toggled on/off.
+
+- Next Steps for Development
+
+  - Replace the placeholder cube with an actual bone mask and register it to the correct bone.
+  - Focus on calibration and extracting the mathematical transform to apply to masks in the registration process.
+
+- Two main workstreams for the sprint:
+
+  - Calibration
+  - Registration
+  - Additional tasks:
+    - Implement code testing to support project handover.
+    - Polish the GUI.
+
+- Technical Clarifications
+
+  - Calibration uses a perspex box with bead layers for alignment.
+  - Fluoroscopic images are taken in 2D (sagittal view); CT scans remain the 3D reference.
+  - Box positioning was aligned approximately with the knee during imaging, though some beads have fallen out over time.
+
+- Additional Notes
+
+  - Joe will be absent for the whole sprint due to travel (Rome conference and Canada).
+  - Catherine emphasized the non-trivial complexity of recalculating projections when rotating bone masks in 2D.
+
+# 25/09
+**Location**: Online - Teams
+**Attendance**: Catherine, Aung, Murph, Avery, Hanna, Ruohua, Zhiyuan
+
+## Agenda
+
+- Calibration side of things, hopefully some demos of our work so far
+- We’ve made some progress on flattening
+- Finalising the final sprint next week, handover work to begin
+
+## Discussion points
+
+- Project updates
+  - Progress made on displaying CT bone masks for use in the 2D/3D projection page.
+  - Initial issue: masks were too smooth, missing bone detail.
+  - Solution: Extract bone regions from CT using the mask, then apply edge detection → results now capture finer bone details for matching to fluoroscopy frames.
+  - Next step: flattening (currently a sum without projective transform). Applying the transform should be straightforward with the existing pipeline.
+- Goals for Next Week
+  - Flattening Team: be able to call the flattening function within the app, import flattened masks into the registration page, and enable movement of the flattened object, enable movement of the flattened object.
+- Calibration Team: aim to derive a usable projective relationship for registration.
+
+Go back to [Top ⬆️](#table-of-contents)
