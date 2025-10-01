@@ -14,7 +14,16 @@
    - [Week 12](#2105)
  - Sprint 4
    - [Week 1](#2307)
+   - [Week 2](#3007)
+   - [Week 3](#0608)
  - Sprint 5
+   - [Week 4](#1308)
+   - [Week 5](#2008)
+   - [Week 6](#2708)
+ - Sprint 6
+   - [Week 7](#1709)
+   - [Week 8](#2409)
+   - [Week 9](#0110)
 
 ***
 <details><summary><strong> Meeting Minute Template </strong></summary>
@@ -1155,3 +1164,134 @@ Attendance: whole team
   - best part: integrate the fluoro into the module and extract the first frame
   - worst part: none
   - concern: none
+
+# 17/09
+**Location:** HIVE
+**Attendees:** Hanna, Aung, Punit, Avery, Ruohua, Zhiyuan, Murph(online)
+
+## Capacity check-in (out of 10)
+- Punit: 8
+- Aung, Muph: 4  
+- Zhiyuan: 7
+- Ruohua, Avery: 5
+- Hanna: 6
+
+## Sprint Planning
+- Deliverables
+  - Completed and functional calibration module
+  - Flattened and draggable bone mask for 3D-2D reconstruction
+  - Projection of 3D bone onto 2D fluoroscopy
+  - Unit tests for all completed modules
+- Pipeline process
+  1. Calibration
+     - Input: calibration grid, fluoroscopy data
+     - Output: calibration parameters (intrinsic and extrinsic)
+  2. Flattening the bone mask (Joe mentioned in demo video)
+     - Input: CT data, segmentation mask
+     - Output: flattened 2D bone mask
+  3. 3D-2D Reconstruction
+     - Input: flattened bone mask, fluoroscopy data, calibration parameters
+     - Output: projected 2D bone mask on fluoroscopy images
+- Team composition
+  - Calibration: Zhiyuan, Punit
+  - Flattening bone mask: Avery, Ruohua
+  - 3D-2D reconstruction: Hanna, Murph 
+  - Testing: Aung
+
+## End-of-Day Reflections
+- Aung
+  - best part: got a talking session with the team to boost my mood, finished displaying recent projects, partially done with the tests
+  - worst part: none
+  - concerns: none
+- Murph
+  - best part: 
+  - worst part: 
+  - concerns:
+- Zhiyuan
+  - best part: had some progress on the calibration part
+  - worst part: missing Murph
+  - concerns: none
+- Ruohua
+  - best part: on the same page with team members about calibration and flattening bone mask
+  - worst part: not very productive and unsure about the projection part
+  - concerns: unsure about the ability to complete the calibration in time
+- Avery
+  - best part: set goals for the sprint
+  - worst part: not very productive
+  - concerns: unsure about the ability to complete the calibration in time
+- Hanna
+  - best part: got clear goals for the sprint and compliments from tutor
+  - worst part: unsure about the projection part
+  - concerns: the difficulty of the flattening bone mask and projection part
+
+# 24/09
+**Location:** HIVE
+**Attendees:** Hanna, Aung, Punit, Avery, Ruohua, Zhiyuan, Murph
+
+## Capacity check-in (out of 10)
+- Hanna, Ruohua: 6
+- Avery, Zhiyuan, Murph: 7
+- Aung: 5
+- Punit: 6.5
+
+## Stand-up
+- Murph
+  - what I did: catching up with the team, fixing the registration UI
+  - what I will do: look at the flattening bone mask part 
+  - blocker: none
+- Zhiyuan
+  - what I did: reproduced the Matlab code for calibration in Python
+  - what I will do: continue working on the beads detection part
+  - blocker: not sure about the results
+- Aung
+  - what I did: recent projects part, unit tests
+  - what I will do: complete unit tests
+  - blocker: none 
+- Punit
+  - what I did: working on calibration part
+  - what I will do: continue working on calibration part
+  - blocker: none
+- Hanna
+  - what I did: nothing much, fixed the UI for registration
+  - what I will do: continue working on the registration UI and jump into the flattening bone mask part
+  - blocker: none
+- Avery
+  - what I did: discussed with the team about the flattening bone mask
+  - what I will do: continue working on the flattening bone mask
+  - blocker: none
+- Ruohua
+  - what I did: on the same page with team members about calibration and flattening bone mask
+  - what I will do: looking at the flattening bone mask part
+  - blocker: having assignment due today
+
+## End-of-Day Reflections
+- Aung
+  - best part: finished the unit tests
+  - worst part: none
+  - concerns: none
+- Murph
+  - best part: got the prototype for flattening bone mask
+  - worst part: feeling tired
+  - concerns: nothing much for the client meeting agenda
+- Zhiyuan
+  - best part: made the calibration part work seperately
+  - worst part: none
+  - concerns: none
+- Ruohua
+  - best part: bonding with the team
+  - worst part: only one work day left to complete the calibration
+  - concerns: unsure about the ability to complete the calibration in time
+- Avery
+  - best part: bonding with the team, bone edges detection by Murph
+  - worst part: everything has not been integrated yet
+  - concerns: unsure about next week
+- Punit
+  - best part: ready to complete the calibration window
+  - worst part: the productivity is low
+  - concerns: nothing
+- Hanna
+  - best part: fixed the mouse interaction for the 3D view
+  - worst part: not very productive
+  - concerns: the motivation is going down
+
+[$\Uparrow$ Up to top](#top)
