@@ -13,6 +13,7 @@
 - [Sprint 5](#sprint-5)
   - [Sprint Deliverables](#sprint-deliverables-4)
 - [Sprint 6](#sprint-6)
+  - [Sprint Deliverables](#sprint-deliverables-5)
 
 # Minimum Viable Product (MVP) Description
 
@@ -98,3 +99,10 @@ Sprint 5 focuses on the fluoroscopy calibration module, which is a critical part
 4. Decomposed calibration into smaller modules to implement (formula, etc.)
 
 # Sprint 6
+This is the final sprint of the project. The team will focus on completing the calibration and registration modules, as well as polishing the GUI and overall user experience. The team will also prepare for the final presentation and documentation.
+
+## Sprint Deliverables
+1. Completed and functional calibration module
+2. Flattened and draggable bone mask for 3D-2D reconstruction
+3. Projection of 3D bone onto 2D fluoroscopy
+4. Unit tests for all completed modules
