@@ -409,9 +409,25 @@
 - The team should confirm with the client if the project is continuing next semester as soon as possible so that the tutor can guide them accordingly in week 10
 - Poster, pitch and reflection are marked separately by other tutors
 
+# 01/10
 
-
-
+- Stakeholder engagement:
+  - Tutor asks what we discuss with clients during meetings.
+  - Murph walks through Teams group chat with clients, mentioning that 2 of our clients are away so meetings are conducted online. 
+  - Highlights include: meeting agendas before each weekly client meeting; follow-up messages by the team actioning on feedback and discussion points raised; and sending weekly survey forms to clients for them to share feedback on team performance.
+  - 
+- Planning:
+  - Sprint 6 deliverables were laid out during the first work day of the sprint.
+  - The deliverables were broken down into tasks, which were populated in sprint board.
+    
+- Execution:
+  - Significant progress was made for the 3D-2D projection module, where a 3D bone mask segmented from the CT is flattened to overlay with 2D fluoroscopy. For precise overlaying, fine landmarks on the bone are identified using Canny edge detection algorithm.
+  - Progress made on automatic identification of beads in calibration grid.
+- Reflection:
+  - End-of-day reflections are done after every work day. Minutes are pushed onto Wiki.
+  - End-of-sprint reflections done on final work day, with each member commenting on what they liked/learned/lacked working on the project.
+- Feedback from tutor:
+  - README on GitHub should be updated across ALL branches. Ideally, it should include screenshots of GUI, not just text.
 
 
 
