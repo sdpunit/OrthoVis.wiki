@@ -292,3 +292,37 @@
 - [ ] Research on calibration techniques
 - [ ] Discuss action items as a team after meetings
 - [ ] Presentation on research findings
+
+# Sprint 6
+
+![Burndown Chart](sprint6.png)
+
+## Liked
+
+- Avery: Reaching the end of a long project, finalising modules
+- Punit: Teamwork was enjoyable towards the end of the sprint
+- Zhiyuan: Likes everything to do with this group
+- Ruohua: The project is finalising, next stage delivery
+- Aung: The poster is cute, as well as the overlaying of the bone mask
+- Hanna:  although volume of output for the sprint might not be as high as others, some outcomes were very impressive
+- Murph: I’ve almost achieved everything I set out to achieve in this sprint
+
+## Lacked
+
+- Avery: Not spending enough time on learning intricacies of calibration and registration
+- Punit: Some unproductive days in the last sprint, burnout
+- Zhiyuan: Worried that calibration might not get done by the end of this sprint
+- Ruohua: Until now, calibration is still hard to understand
+- Aung: nothing known on the calibration
+- Hanna: all our work in week 6 is very technical and hard to understand, knowledge gap and limited time made things difficult for the team
+- Murph: Still not sure if what I have done will actually work with AI registration model
+
+## Learned
+
+- Avery: Starting to learn to use Canva for the poster design
+- Punit: Spent time learning GUI side of things… pyqt etc
+- Zhiyuan: Matlab, computer vision techniques etc
+- Ruohua: Poster design principles
+- Aung: not much learned this sprint
+- Hanna: learned a lot more about the 3D-2D projection module, what is actually happening
+- Murph:I have been learning how to prompt my AI tooling much better
